@@ -1,0 +1,248 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-11-29",
+  "sezioni": {
+    "tecnologia": {
+      "articoli": [
+        {
+          "titolo": "Glicemia: un sensore da iniettare sotto la pelle che costa un decimo, grazie a uno zucchero più economico",
+          "testo": "Un gruppo della Texas A&M University guidato da Gérard Coté, con primo autore Sayantan Tripathy del laboratorio di biosensori ottici, ha presentato una versione molto più economica di un sensore di glucosio che si inietta sotto la pelle. Il lavoro è pubblicato, dopo revisione, sulla rivista ACS Measurement Science Au ed è stato rilanciato questa settimana dalle agenzie scientifiche.\n\nIl sensore non usa enzimi, come fanno quasi tutti i misuratori continui di oggi, ma una gara chimica. Una proteina di origine vegetale, la concanavalina A, ha dei «posti» a cui si possono legare sia il glucosio sia uno zucchero reso fluorescente. Quando nel liquido sotto la pelle il glucosio aumenta, scaccia lo zucchero fluorescente da quei posti e la luce emessa cambia; leggendo questa luce nel vicino infrarosso, che attraversa bene la pelle, si risale alla glicemia. Tutto è chiuso in un piccolo gel (idrogel) che resta sotto la pelle e lascia passare il glucosio.\n\nLa novità sta nello zucchero fluorescente. Le versioni precedenti usavano una molecola chiamata alfa-mannopentaosio, costosa da produrre; il gruppo l'ha sostituita con la forma «beta» della stessa molecola, molto più economica. Secondo gli autori le prestazioni sono paragonabili e il costo del materiale scende a circa un decimo. Dopo sette giorni, oltre il 94% della parte chimica era ancora dentro il gel, e le prove in un liquido artificiale che imita quello sotto la pelle hanno dato buoni risultati.\n\nSiamo però alla prova di principio, in laboratorio: non ci sono ancora prove sugli animali né sulle persone, e il gruppo non ha misurato quanto a lungo il sensore resti affidabile nel corpo, cosa che intende studiare. Il progetto è finanziato dalla fondazione americana per la scienza (NSF) con l'obiettivo di rendere il controllo continuo della glicemia accessibile anche a chi oggi non può permetterselo.",
+          "perche": "I misuratori continui di glicemia cambiano la vita di chi ha il diabete, ma costano: un sensore molto più economico potrebbe allargarne l'uso, se supererà le prove sull'uomo.",
+          "fonti": [
+            {
+              "nome": "ScienceDaily (comunicato Texas A&M)",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261125045256.htm"
+            }
+          ],
+          "parole": [
+            "glicemia",
+            "diabete",
+            "sensore iniettabile",
+            "CGM",
+            "monitoraggio continuo glucosio",
+            "Texas A&M"
+          ]
+        },
+        {
+          "titolo": "Un impianto senza batteria che si scioglie nel corpo, si ricarica con gli ultrasuoni e si illumina per mostrare se è integro",
+          "testo": "Un gruppo dell'Università Politecnica di Hong Kong guidato da Raymond Wai-Yeung Wong, insieme alla Yonsei University in Corea del Sud, ha descritto sulla rivista Nature Nanotechnology un piccolo impianto medico che non ha bisogno di batteria, si riassorbe da solo nel corpo e può essere «controllato» dall'esterno con una semplice lampada ultravioletta.\n\nL'energia arriva dagli ultrasuoni, le stesse onde delle ecografie. L'impianto funziona come un generatore «triboelettrico»: due materiali che si sfregano o si toccano e si staccano producono cariche elettriche, un po' come un maglione che fa scintille. Le onde sonore mettono in vibrazione gli strati del dispositivo, che così genera corrente. Dentro il polimero biodegradabile di cui è fatto, il gruppo ha disperso minuscole particelle di composti dell'iridio che brillano sotto la luce ultravioletta. Questa luce serve a due cose: aumenta la corrente prodotta e permette di vedere la sagoma dell'impianto. Se il contorno appare intero, il dispositivo è integro; se appare spezzettato, si sta rompendo o sciogliendo.\n\nPer scegliere i composti giusti gli autori hanno costruito una banca dati di 1.667 complessi dell'iridio e hanno usato modelli di apprendimento automatico per valutare oltre 270.000 molecole ipotetiche, cercando quelle che emettono il colore giusto con la maggiore efficienza. Nei topi, con l'impianto sotto la pelle, il dispositivo è stato localizzato con la luce, ha prodotto elettricità sotto ultrasuoni e il suo riassorbimento è stato seguito per 38 settimane.\n\nLe prove riguardano solo topi, e la definizione di «primo al mondo» è degli autori. Restano da dimostrare la sicurezza e l'utilità in impianti veri, per esempio stimolatori temporanei o sensori da usare dopo un intervento, che oggi vanno rimossi con una seconda operazione.",
+          "perche": "Gli impianti temporanei che si sciolgono da soli evitano un secondo intervento; poterli alimentare senza fili e controllarne lo stato dall'esterno risolve due dei loro problemi principali.",
+          "fonti": [
+            {
+              "nome": "GSM Global News (sintesi dello studio)",
+              "url": "https://gsmglobalnews.com/article/d20261127-sub7671-implant1.html"
+            }
+          ],
+          "parole": [
+            "impianto biodegradabile",
+            "impianti riassorbibili",
+            "ultrasuoni",
+            "triboelettrico",
+            "iridio",
+            "Nature Nanotechnology",
+            "PolyU"
+          ]
+        }
+      ]
+    },
+    "medicina": {
+      "articoli": [
+        {
+          "titolo": "Depressione: una sola dose di psilocibina riduce i sintomi già in due giorni in uno studio svedese di fase 2 su 35 pazienti",
+          "testo": "Al Karolinska Institutet di Stoccolma un gruppo guidato da Johan Lundberg, con primo autore lo psichiatra Hampus Yngwe, ha provato la psilocibina, la sostanza attiva dei cosiddetti funghi allucinogeni, in adulti con depressione maggiore ricorrente, di gravità da moderata a severa. Lo studio è pubblicato sulla rivista JAMA Network Open.\n\nSi tratta di uno studio di fase 2, randomizzato e in doppio cieco: 35 persone tra i 20 e i 65 anni hanno ricevuto a caso o una sola dose da 25 milligrammi di psilocibina o un placebo «attivo», la niacina (una vitamina che dà vampate, per rendere meno ovvio chi avesse ricevuto cosa). Tutti hanno avuto cinque incontri di sostegno psicologico prima, durante e dopo la dose.\n\nIl miglioramento è arrivato presto: secondo il comunicato, i sintomi calavano già entro 48 ore. All'ottavo giorno, sulla scala della depressione MADRS, il punteggio era sceso di 9,7 punti con la psilocibina e di 2,4 con il placebo. Dopo sei settimane era in remissione, cioè quasi senza sintomi, il 53% di chi aveva preso psilocibina contro il 6% del gruppo placebo. A un anno il 53% del gruppo psilocibina era ancora in remissione, ma a quel punto la differenza con l'altro gruppo non era più statisticamente significativa.\n\nI limiti sono importanti. I pazienti sono pochi. Quasi tutti hanno capito che cosa avevano ricevuto, perché gli effetti della psilocibina sono evidenti, e questo può aver gonfiato i risultati. Due persone del gruppo psilocibina hanno avuto un'ansia forte e persistente che ha richiesto cure mediche. Gli autori dicono che servono studi più grandi e che forse occorrono dosi ripetute per un effetto duraturo. Non è una terapia approvata e va usata solo in sperimentazioni controllate.",
+          "perche": "Conferma, con uno studio controllato, che la psilocibina può agire in fretta sulla depressione, ma mostra anche i suoi limiti: effetto che si attenua, rischio di ansia grave, difficoltà a fare un vero «cieco».",
+          "fonti": [
+            {
+              "nome": "ScienceDaily (comunicato Karolinska Institutet)",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm"
+            }
+          ],
+          "parole": [
+            "depressione",
+            "psilocibina",
+            "psichedelici",
+            "Karolinska",
+            "fase 2",
+            "depressione resistente"
+          ]
+        },
+        {
+          "titolo": "Tumore del fegato: due «inquinanti eterni» poco studiati legati a un rischio fino a 2,5 volte più alto",
+          "testo": "Ricercatori della Keck School of Medicine della University of Southern California, con primo autore Jesse Goodrich e autrici senior Lida Chatzi e Wendy Setiawan, hanno trovato un legame tra due PFAS poco studiati e il carcinoma epatocellulare, la forma più comune di tumore del fegato. Lo studio è pubblicato, dopo revisione, su Environmental Health Perspectives.\n\nI PFAS sono migliaia di sostanze chimiche usate per rendere oggetti antiaderenti, impermeabili o resistenti alle macchie; si chiamano «eterni» perché nell'ambiente e nel corpo si degradano pochissimo. Il gruppo ha usato i campioni di sangue di una grande coorte americana con persone di diverse origini (la Multiethnic Cohort). Ha preso 223 persone che anni dopo il prelievo hanno sviluppato il tumore e le ha confrontate con 223 persone simili che non l'hanno avuto. In media il sangue era stato raccolto 7,8 anni prima della diagnosi, e sono stati misurati 12 PFAS.\n\nDue sostanze spiccano: l'acido perfluoroeptanoico (PFHpA) e l'acido perfluorononanoico (PFNA). Chi aveva i livelli più alti, nel quarto superiore, aveva una probabilità da 2 a 2,5 volte più alta di sviluppare il tumore rispetto a chi aveva i livelli più bassi. Per il PFHpA il legame era molto più forte nelle persone con una predisposizione genetica al fegato grasso, e non significativo in quelle a basso rischio genetico: un indizio che inquinante e geni agiscano insieme sul modo in cui il fegato tratta i grassi.\n\nÈ uno studio osservazionale con poche centinaia di persone: mostra un'associazione, non prova che siano queste sostanze a causare il tumore. Si basa su un solo prelievo di sangue e su sostanze per cui i dati sono ancora scarsi. Gli autori vogliono ora studiare l'esposizione lungo tutta la vita.",
+          "perche": "Le regole sui PFAS si sono concentrate su poche sostanze famose: questo lavoro indica che anche altre, meno controllate, meritano attenzione, soprattutto per chi ha un fegato già fragile.",
+          "fonti": [
+            {
+              "nome": "ScienceDaily (comunicato USC)",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm"
+            }
+          ],
+          "parole": [
+            "PFAS",
+            "inquinanti eterni",
+            "tumore del fegato",
+            "carcinoma epatocellulare",
+            "fegato grasso",
+            "forever chemicals"
+          ]
+        },
+        {
+          "titolo": "Respirare meno ossigeno triplica la vita di topi con una grave malattia dei neuroni: lo studio dei Gladstone Institutes",
+          "testo": "Un gruppo dei Gladstone Institutes di San Francisco, guidato da Isha Jain con primo autore Ankur Garg e con la University of Pennsylvania e la UC San Francisco, ha mostrato che respirare aria con meno ossigeno allunga molto la vita di topi con una malattia neurodegenerativa grave. Lo studio è pubblicato su Nature Metabolism; è una ricerca sugli animali.\n\nI topi avevano un difetto nel gene HTRA2, che serve a tenere in ordine le proteine dentro i mitocondri, le «centrali elettriche» delle cellule. Senza questo controllo si danneggia in particolare il complesso I, il primo anello della catena che produce energia, e i neuroni che comandano il movimento degenerano. Il gruppo di Jain aveva già visto che poco ossigeno aiuta in altre malattie dei mitocondri: l'idea è che, quando la catena energetica funziona male, l'ossigeno in eccesso diventi dannoso.\n\nI topi tenuti in aria impoverita di ossigeno, invece del normale 21%, sono vissuti tre volte più a lungo di quelli che respiravano aria normale, e nel loro cervello, nello striato, c'era meno infiammazione. Rianalizzando un grande archivio di esperimenti sulla crescita delle cellule, gli autori hanno poi indicato 75 geni legati a malattie che potrebbero rispondere allo stesso approccio.\n\nIl risultato vale per ora solo nei topi, e il comunicato non indica quanti animali sono stati usati. Respirare poco ossigeno non è una cura: è pericoloso e nessuno deve provarlo da sé. Il gruppo sta sviluppando un farmaco, chiamato HypoxyStat, che dovrebbe imitare l'effetto della scarsità di ossigeno senza doverla davvero imporre.",
+          "perche": "Indica una strada nuova e inattesa per un gruppo di malattie dei mitocondri oggi senza cure, anche se il passaggio all'uomo è lontano.",
+          "fonti": [
+            {
+              "nome": "ScienceDaily (comunicato Gladstone Institutes)",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261125045304.htm"
+            }
+          ],
+          "parole": [
+            "mitocondri",
+            "ipossia",
+            "HTRA2",
+            "neurodegenerazione",
+            "Gladstone",
+            "HypoxyStat",
+            "complesso I"
+          ]
+        }
+      ]
+    },
+    "scienza": {
+      "articoli": [
+        {
+          "titolo": "Il telescopio Webb trova la galassia più «pura» mai vista: quasi senza elementi pesanti, 800 milioni di anni dopo il Big Bang",
+          "testo": "Un gruppo internazionale guidato da Kimihiko Nakajima dell'Università di Kanazawa, in Giappone, con Masami Ouchi e Yuichi Harikane, ha descritto su Nature una galassia minuscola chiamata LAP1-B. La vediamo com'era circa 800 milioni di anni dopo il Big Bang, e risulta la galassia con formazione di stelle chimicamente più primitiva trovata finora.\n\nÈ così debole che di solito sarebbe invisibile. Ad aiutare è stata una lente gravitazionale: un ammasso di galassie che si trova tra noi e LAP1-B curva e ingrandisce la sua luce di circa 100 volte. Il gruppo l'ha osservata per oltre 30 ore con lo spettrografo NIRSpec del telescopio spaziale James Webb, leggendo le righe di luce emesse dal suo gas di idrogeno e ossigeno.\n\nI numeri sono estremi. L'ossigeno è appena lo 0,42% di quello del Sole, circa un 240esimo. Le stelle insieme pesano meno di 3.300 volte il Sole, pochissimo per una galassia. Il carbonio è insolitamente abbondante rispetto all'ossigeno, e la radiazione che illumina il gas è molto «dura». Questa combinazione è proprio quella prevista per le stelle di prima generazione, dette di Popolazione III, nate da gas fatto solo di idrogeno ed elio. Il movimento del gas mostra inoltre che la massa totale è molto più grande di quella di stelle e gas: la galassia sta dentro un alone di materia oscura.\n\nGli autori sono prudenti: dicono che LAP1-B potrebbe conservare le tracce delle prime stelle, non che lo dimostri, e la massa delle stelle è solo un limite superiore. Propongono che galassie come questa siano le antenate delle galassie nane debolissime che oggi girano intorno alla Via Lattea, e vogliono cercarne di ancora più primitive con Webb.",
+          "perche": "Le stelle di prima generazione non sono mai state viste direttamente: questa galassia è uno dei migliori indizi finora del loro passaggio e dei primi passi nella formazione delle galassie.",
+          "fonti": [
+            {
+              "nome": "ScienceDaily (comunicato Università di Kanazawa)",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm"
+            }
+          ],
+          "parole": [
+            "James Webb",
+            "JWST",
+            "galassie primordiali",
+            "Popolazione III",
+            "prime stelle",
+            "LAP1-B",
+            "lente gravitazionale"
+          ]
+        },
+        {
+          "titolo": "Event Horizon Telescope: il getto del quasar 3C 279 visto da vicinissimo si piega verso di noi e accelera già alla base",
+          "testo": "La collaborazione Event Horizon Telescope (EHT), la rete di radiotelescopi sparsi sulla Terra che nel 2019 ha mostrato la prima immagine di un buco nero, ha pubblicato su Astronomy & Astrophysics le immagini più dettagliate finora della base del getto di 3C 279. Primo autore è Hendrik Müller; tra i gruppi coinvolti c'è il Max Planck per la radioastronomia di Bonn. La notizia è stata diffusa questa settimana; l'articolo era uscito in rete l'11 novembre.\n\n3C 279 è un «blazar»: un quasar lontano miliardi di anni luce con un buco nero di circa 800 milioni di masse solari, che spara un getto di particelle quasi alla velocità della luce puntato quasi dritto verso la Terra. Le osservazioni, fatte nell'aprile 2021 a 230 gigahertz con la configurazione più grande mai usata dall'EHT (inclusi i telescopi di Kitt Peak e NOEMA), arrivano a scale inferiori a un parsec, cioè a meno di tre anni luce dal motore centrale. Il gruppo ha confrontato le immagini con tre programmi diversi di ricostruzione e con osservazioni del 2011 e del 2017.\n\nIl getto non è dritto: vicino alla base la regione più compatta è allungata quasi di traverso rispetto al getto grande, e il flusso si piega verso di noi. La zona più brillante si trova più a valle, dove il getto punta più direttamente verso la Terra: un effetto di prospettiva e di relatività che amplifica la luce. Le parti del getto si muovono in apparenza fino a circa 10 volte la velocità della luce (un'illusione dovuta all'angolo di vista, inferiore a un grado), il che indica particelle con un «fattore di Lorentz» di almeno 10. C'è anche un segno di accelerazione rapida vicino alla base.\n\nGli autori ammettono i limiti: i dati sono ancora troppo radi per le parti deboli, l'identificazione del punto di partenza del getto è un'interpretazione e con sole tre epoche non si possono verificare cause come la precessione. Altre annate di osservazioni sono in analisi.",
+          "perche": "Capire come i buchi neri lanciano e accelerano questi getti è una delle grandi domande dell'astrofisica, e l'EHT comincia a vederlo direttamente vicino al motore.",
+          "fonti": [
+            {
+              "nome": "arXiv (articolo, versione preprint)",
+              "url": "https://arxiv.org/pdf/2607.16104"
+            },
+            {
+              "nome": "Heriot-Watt University (scheda della pubblicazione)",
+              "url": "https://researchportal.hw.ac.uk/en/publications/dynamics-and-geometry-of-the-inner-sub-parsec-scale-jet-in-3c-279/"
+            },
+            {
+              "nome": "News Minimalist (sintesi della notizia)",
+              "url": "https://www.newsminimalist.com/articles/event-horizon-telescope-reveals-the-geometry-and-dynamics-of-the-3c-279-jet-84d0f2bb"
+            }
+          ],
+          "parole": [
+            "Event Horizon Telescope",
+            "EHT",
+            "buco nero",
+            "blazar",
+            "3C 279",
+            "getti relativistici",
+            "quasar"
+          ]
+        },
+        {
+          "titolo": "Magneti nascosti nei materiali: una scorciatoia basata sulla simmetria indovina l'ordine magnetico nella maggior parte dei casi",
+          "testo": "Due gruppi indipendenti, uno in Cina guidato da Qihang Liu e uno in Giappone guidato da Takuya Nomoto, hanno pubblicato su Physical Review X due metodi per prevedere come si dispongono i magneti atomici (gli «spin») dentro un materiale, partendo solo dalla sua struttura cristallina.\n\nIl problema è pratico. In un materiale magnetico gli spin degli atomi possono allinearsi in moltissimi modi diversi: tutti paralleli, alternati, a spirale e così via. Sapere quale disposizione si forma davvero è essenziale per capirne le proprietà, ma di solito richiede esperimenti di diffrazione dei neutroni, costosi e disponibili in pochi centri. Calcolare tutte le possibilità al computer, d'altra parte, è lentissimo perché sono troppe.\n\nL'idea comune ai due gruppi è usare le regole di simmetria del cristallo per ridurre drasticamente le possibilità e metterle in classifica, e poi verificare le migliori con simulazioni al computer. Il gruppo di Liu ha esaminato 1.178 materiali di cui l'ordine magnetico era già noto e il metodo ha trovato la disposizione giusta nel 73% dei casi. Il gruppo di Nomoto, su 271 casi in cui era nota la lunghezza dopo cui lo schema si ripete, è arrivato all'83%.\n\nPer ora i metodi sono stati provati su materiali già noti, cioè a «risposta conosciuta». Il passo successivo, che i gruppi hanno in programma, è prevedere l'ordine magnetico di materiali nuovi e confrontarlo poi con le misure di diffrazione. Se funzionerà, il metodo potrebbe accelerare la ricerca di materiali per memorie e componenti elettronici basati sullo spin (spintronica).",
+          "perche": "Ridurre il lavoro sperimentale necessario a capire un magnete può accelerare molto la scoperta di materiali nuovi, anche per l'elettronica del futuro.",
+          "fonti": [
+            {
+              "nome": "News Minimalist (sintesi della notizia)",
+              "url": "https://www.newsminimalist.com/articles/symmetry-based-method-speeds-discovery-of-hidden-magnetic-patterns-1ae541be"
+            }
+          ],
+          "parole": [
+            "magnetismo",
+            "spin",
+            "simmetria",
+            "spintronica",
+            "materiali magnetici",
+            "Physical Review X"
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "articoli": [
+        {
+          "titolo": "OS-Omni: le AI che usano il computer al posto nostro confrontate su sei sistemi, e su iPhone e Mac restano molto indietro rispetto alle persone",
+          "testo": "Un gruppo di circa 45 ricercatori, tra cui Ping Luo, Wenhu Chen e Ngai Wong, ha presentato OS-Omni, una prova per misurare quanto bene gli «agenti» di intelligenza artificiale riescono a usare un computer o un telefono come farebbe una persona: aprire programmi, cliccare, compilare, passare da un'app all'altra. Il lavoro è stato accettato alla conferenza NeurIPS 2026, dove sarà presentato a dicembre.\n\nA differenza di prove precedenti come OSWorld, che riguardano un solo sistema, OS-Omni copre sei ambienti: Windows, Ubuntu (Linux), macOS, iOS, Android e il web. La prima versione ha 48 compiti per ciascuna piattaforma più 12 attività che richiedono di lavorare insieme su un computer e un telefono Android. Le app usate conservano uno stato reale (account, carrello, bilancio, calendario, messaggi) e il risultato si giudica controllando lo stato finale del sistema, non le parole dell'agente. Sono compiti lunghi: alle persone servono in media 67,5 azioni, contro le 15 di OSWorld. I compiti saranno pubblicati a ondate di 300.\n\nIl miglior agente provato è Claude Opus 5.5 di Anthropic, con un successo medio intorno al 69%, contro il 77,3% delle persone che hanno fatto la stessa prova. Tra gli altri modelli confrontati ci sono GPT-6 Astra, Gemini 4 Argon e Kimi K3. Il quadro cambia molto da un sistema all'altro: su Linux i modelli migliori fanno meglio degli esseri umani, mentre su iOS e macOS restano indietro di oltre 25 punti.\n\nGli autori concludono che gli agenti sono ancora lontani dall'usare in modo affidabile qualunque sistema per compiti lunghi, soprattutto quando devono tenere a mente lo stato delle cose nel tempo. Questa è solo la prima versione, con relativamente pochi compiti per piattaforma.",
+          "perche": "Gli assistenti AI che agiscono sul computer al nostro posto sono la grande scommessa dei laboratori: questa prova mostra dove funzionano già e dove sbagliano ancora troppo.",
+          "fonti": [
+            {
+              "nome": "NeurIPS 2026 (scheda del lavoro)",
+              "url": "https://neurips.cc/virtual/2026/poster/139359"
+            },
+            {
+              "nome": "DEV Community, AI Daily Digest del 28 novembre",
+              "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-28-2026-claude-watermarks-draw-cancellations-os-omni-scores-computer-36bk"
+            }
+          ],
+          "parole": [
+            "agenti AI",
+            "computer use",
+            "OS-Omni",
+            "benchmark",
+            "Claude Opus 5.5",
+            "NeurIPS"
+          ]
+        },
+        {
+          "titolo": "Ipotesi di Riemann, il seguito: la dimostrazione fatta con Claude riscritta in forma 150 volte più corta e accettata dai controlli al computer",
+          "testo": "Il 21 novembre avevamo raccontato l'annuncio di Levent Alpöge, matematico di Anthropic, di una dimostrazione dell'ipotesi di Riemann ottenuta lavorando con Claude e scritta interamente nel linguaggio di verifica Lean: circa 17 milioni di righe, impossibili da leggere per una persona. In questi giorni è arrivato un passo avanti importante.\n\nIl 25 novembre è comparsa su GitHub una riscrittura attribuita a Luke Sernau, che lavora con colleghi di Anthropic; secondo le note del progetto il testo in Lean e i documenti di accompagnamento li ha scritti Claude. Le versioni sono due: una «leggibile» di circa 300.000 righe con una guida alla lettura, e una «compatta» di circa 76.000 righe (113.000 con commenti e righe vuote). Da qui il titolo «più di 150 volte più corta», calcolato sulle righe; contando le singole dichiarazioni matematiche la riduzione è di circa sette volte. Il tempo per far verificare tutto al computer è sceso da circa 21 ore a una o due.\n\nI controlli indipendenti sono arrivati subito. Michael Rubinstein dell'Università di Waterloo riferisce che il 26 novembre tutti i 794 moduli della versione compatta sono stati compilati e accettati da sei diversi verificatori, e che uno strumento di confronto ha confermato i cinque enunciati principali. Andrew Sutherland del MIT riporta lo stesso esito per entrambe le versioni. Il progetto della comunità Lean dedicato all'ipotesi di Riemann ha adottato la versione leggibile.\n\nResta però molto da fare. La dimostrazione ha superato solo controlli automatici: nessun matematico l'ha ancora letta da capo a fondo, non c'è un articolo e Anthropic non ha annunciato ufficialmente il risultato. La validità dipende dalla correttezza del verificatore Lean e delle definizioni della libreria Mathlib, e gli enunciati nella nuova versione non sono ancora stati confrontati formalmente con quelli originali.",
+          "perche": "Se la dimostrazione reggerà, risolverebbe il più famoso problema aperto della matematica; la versione più corta è il primo passo per renderla comprensibile alle persone, non solo ai computer.",
+          "fonti": [
+            {
+              "nome": "MACCUS (resoconto dettagliato)",
+              "url": "https://maccus.fr/en/riemann-proof-76000-lines/"
+            }
+          ],
+          "parole": [
+            "ipotesi di Riemann",
+            "Claude",
+            "Anthropic",
+            "Lean",
+            "dimostrazione formale",
+            "matematica e AI"
+          ]
+        },
+        {
+          "titolo": "Anthropic spiega come «firma» in modo invisibile i testi scritti da Claude, per rispettare le regole europee sull'AI",
+          "testo": "Anthropic ha pubblicato come funziona la filigrana invisibile che inserisce nei testi prodotti da Claude. Lo fa per rispettare il codice di trasparenza legato al regolamento europeo sull'intelligenza artificiale (AI Act), che l'azienda ha firmato: chi aderisce deve rendere riconoscibili i contenuti generati dall'AI.\n\nSecondo il resoconto, il metodo è una variante di SynthID-Text, la tecnica presentata da Google DeepMind su Nature nel 2024. L'idea è sottile: quando il modello sceglie la parola successiva tra molte possibili quasi equivalenti, le sue scelte vengono spinte leggermente secondo uno schema segreto. Chi legge non nota nulla, ma un programma che conosce lo schema può riconoscere la statistica delle parole e dire che il testo viene probabilmente dall'AI.\n\nLa filigrana resiste al copia e incolla e a piccole modifiche, ma non a una riscrittura completa. Nel codice informatico la marcatura è più debole che nella prosa, perché lì le scelte possibili sono poche e cambiarle rischierebbe di introdurre errori. I modelli usciti dopo il 2 agosto 2026 la includono. Lo strumento per riconoscerla è per ora in anteprima privata, riservato ad autorità di controllo, ricercatori e aziende; chi ha firmato il codice europeo deve avere un sistema di rilevamento funzionante entro febbraio 2027.\n\nLa notizia ha suscitato malumori: secondo Business Insider alcuni utenti hanno disdetto l'abbonamento, mentre Anthropic dice di non aver visto un aumento apprezzabile delle disdette. Le filigrane di questo tipo hanno limiti noti: si possono aggirare riscrivendo il testo e non danno mai una certezza assoluta.",
+          "perche": "È uno dei primi casi concreti in cui una legge europea cambia il funzionamento di un grande modello di AI usato in tutto il mondo.",
+          "fonti": [
+            {
+              "nome": "DEV Community, AI Daily Digest del 28 novembre",
+              "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-28-2026-claude-watermarks-draw-cancellations-os-omni-scores-computer-36bk"
+            }
+          ],
+          "parole": [
+            "filigrana",
+            "watermark",
+            "Claude",
+            "Anthropic",
+            "AI Act",
+            "SynthID",
+            "testi generati dall'AI"
+          ]
+        }
+      ]
+    }
+  }
+}
