@@ -1,0 +1,539 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-05",
+  "aggiornamenti": [
+    "07:34"
+  ],
+  "sezioni": {
+    "italia": {
+      "articoli": [
+        {
+          "titolo": "Condono edilizio nella manovra: la maggioranza tratta ancora, il testo atteso il 9 o 10 dicembre",
+          "testo": "I partiti di governo hanno deciso di inserire nella legge di bilancio un condono edilizio, ma venerdì 4 dicembre il testo non era ancora pronto. Secondo l'ANSA la maggioranza si è presa altri giorni: l'emendamento, probabilmente firmato dai quattro relatori della manovra, dovrebbe arrivare alla commissione Bilancio della Camera mercoledì 9 o giovedì 10 dicembre. Al Quirinale, nemmeno in via informale, non è ancora arrivato nulla.\n\nL'idea, chiamata informalmente «condono dei condoni», è chiudere le domande di sanatoria rimaste in sospeso dai condoni del 1985, del 1994 e del 2003. Quante siano non è chiaro: circa 3 milioni secondo il Sole 24 Ore citato dal Post, 4,2 milioni secondo una stima del governo basata su dati del 2019. Chi vuole chiudere la pratica dovrebbe riattivarla e pagare un contributo; l'ANSA parla di una media di circa 2.000 euro a domanda, metà dei quali andrebbe ai comuni. Il punto più discusso è il silenzio-assenso: se il comune non risponde in tempo (ottobre 2027 per gli immobili senza vincoli, aprile 2028 per quelli vincolati), la domanda si considera accettata. Il Post fa notare che i comuni non ricevono personale in più e che così potrebbero passare anche pratiche incomplete.\n\nNella maggioranza restano differenze. Il leghista Matteo Salvini vuole una sanatoria rapida; Fratelli d'Italia dice di voler chiudere le vecchie pratiche senza aprire a nuovi condoni, ma ha presentato emendamenti che lo allargherebbero, anche sulla Campania. Per Angelo Bonelli (Avs) alcune di queste misure mettono a rischio la sicurezza.\n\nLa legge di bilancio va approvata entro fine dicembre. Secondo il Post, l'unico ostacolo reale potrebbe venire dal presidente della Repubblica, che potrebbe chiedere di togliere il condono perché estraneo ai temi della manovra.",
+          "perche": "Perché conta: riguarda milioni di case con abusi edilizi mai sanati, soprattutto al Centro e al Sud, e decide se le domande ferme da decenni verranno accolte anche senza un vero controllo.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/manovra-maggioranza-ancora-al-lavoro-sul-condono-emendamento-in-arrivo-a-meta-settimana_e8e2df79-6faf-47ba-a1dc-46dd737c8a00.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/04/governo-accordo-condono-silenzio-assenso-legge-di-bilancio-2027/"
+            }
+          ],
+          "parole": [
+            "condono edilizio",
+            "legge di bilancio",
+            "silenzio-assenso",
+            "Salvini",
+            "Fratelli d'Italia",
+            "comuni",
+            "Quirinale"
+          ]
+        },
+        {
+          "titolo": "Rapporto Censis: italiani preoccupati per la crisi, giovani più soli e ansiosi degli anziani",
+          "testo": "Il Censis ha presentato a Roma il suo sessantesimo rapporto annuale sulla situazione sociale del Paese. Il quadro è di forte preoccupazione: l'81,8% degli italiani pensa che l'Italia stia andando verso una crisi economica e sociale molto grave, e quasi un italiano su cinque dice di aver già tagliato perfino gli alimenti di prima necessità.\n\nUna parte importante del rapporto riguarda i giovani. Tra chi ha da 18 a 34 anni, il 35,2% dice di soffrire di ansia o depressione (tra gli over 65 è il 23,5%) e quasi uno su tre si sente solo. Sono anche sempre meno: oggi sono il 17,8% della popolazione, contro il 21,5% di vent'anni fa. Per molti di loro il lavoro non è più il centro della vita ma una parte del proprio benessere.\n\nSui soldi, il Censis ricorda che tra il 2019 e il 2025 gli stipendi medi hanno perso il 3,1% del loro valore reale, che le famiglie risparmiano molto meno di trent'anni fa e che il 5% delle famiglie più ricche possiede metà di tutta la ricchezza. Le donne nel settore privato guadagnano in media il 29% in meno degli uomini.\n\nIl rapporto misura anche la fiducia nella politica: il 71,6% la considera uno spettacolo in cui i politici sono tutti uguali, e il 41,4% preferirebbe un governo che decide senza passare dal Parlamento. Solo un italiano su quattro è d'accordo ad aumentare le spese militari se questo vuol dire tagliare sanità, scuola e pensioni. L'articolo dell'ANSA riporta i dati del rapporto, senza reazioni del governo o dei partiti.",
+          "perche": "Perché conta: è la fotografia più completa dell'umore del Paese e mostra, con numeri, il peso dei salari bassi, della solitudine dei giovani e della sfiducia nella politica a pochi mesi dalle elezioni.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/04/censis-i-giovani-una-generazione-perduta-soli-in-ansia-e-sempre-meno.-crescono_ffa05209-c0d7-4097-adec-3526c457d3e8.html"
+            }
+          ],
+          "parole": [
+            "Censis",
+            "giovani",
+            "salute mentale",
+            "salari",
+            "disuguaglianze",
+            "fiducia nella politica"
+          ]
+        },
+        {
+          "titolo": "Sanità: il governo approva il contratto per 590 mila lavoratori, oggi a Roma il corteo per più fondi",
+          "testo": "Il Consiglio dei ministri ha dato il via libera al rinnovo del contratto 2025-2027 del comparto Sanità, che riguarda oltre 590 mila lavoratori del servizio pubblico. Secondo i numeri diffusi dalla presidente del Consiglio Giorgia Meloni, l'aumento medio è di 209 euro al mese, con circa 1.226 euro di arretrati; per gli infermieri si sale a 235 euro al mese e 2.300 euro di arretrati. Meloni lo ha definito un altro passo avanti e ha detto che a parlare sono i numeri.\n\nIl mondo della sanità però torna in piazza. Oggi, sabato 5 dicembre, a Roma è previsto un corteo nazionale che parte alle 15 da piazza Vittorio Emanuele II e arriva in via dei Fori Imperiali. Lo promuovono 62 tra sindacati, associazioni e ordini professionali: medici, infermieri, studenti, specializzandi, ricercatori e pazienti da tutte le regioni. In prima fila c'è il sindacato dei medici ospedalieri Anaao Assomed, guidato da Pierino Di Silverio, secondo cui la manovra dà pochi soldi alla salute e li spende male. Annunciata anche la presenza del segretario della Cgil Maurizio Landini.\n\nGli organizzatori chiedono più fondi per il Fondo sanitario nazionale e dicono che la protesta non è contro qualcuno ma in difesa della sanità pubblica. La segretaria del Pd Elly Schlein ha invitato Meloni a incontrare i medici in piazza invece di parlare dal palco di Atreju, la festa di Fratelli d'Italia. Il ministro della Salute Orazio Schillaci ha risposto di essere il primo difensore del servizio sanitario.\n\nRestano aperte altre vertenze: i circa 300 mila dipendenti della sanità privata convenzionata e delle Rsa aspettano il rinnovo del contratto da anni, e i vigili del fuoco hanno annunciato uno sciopero per il 19 dicembre.",
+          "perche": "Perché conta: decide quanto guadagnano infermieri e personale degli ospedali e quante risorse avrà la sanità pubblica, da cui dipendono liste d'attesa e servizi per tutti.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/politica/2026/12/04/meloni-da-cdm-altro-passo-avanti-per-chi-lavora-nella-sanita._90a61fe8-1f84-4e4d-8abf-1cfc579549fe.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/04/torna-in-piazza-il-mondo-della-sanita-chiediamo-piu-risorse_4926cff4-734a-4198-befc-c8a9cf557628.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/marche/notizie/2026/12/04/anaao-assomed-marche-in-piazza-a-roma-per-difendere-la-sanita-pubblica_e885cff2-9b6e-48e4-8b5f-ba857d7e61a0.html"
+            }
+          ],
+          "parole": [
+            "sanità pubblica",
+            "contratto",
+            "infermieri",
+            "Anaao Assomed",
+            "Meloni",
+            "Schlein",
+            "Schillaci",
+            "manifestazione"
+          ]
+        },
+        {
+          "titolo": "Corte costituzionale: i detenuti che lavorano non possono essere pagati un terzo in meno",
+          "testo": "La Corte costituzionale ha deciso che i detenuti che lavorano per l'amministrazione penitenziaria non possono ricevere automaticamente una paga ridotta di un terzo rispetto a quella prevista dai contratti collettivi, quando il loro lavoro vale quanto quello di un lavoratore libero. La sentenza è stata depositata venerdì 4 dicembre.\n\nFinora l'ordinamento penitenziario stabiliva che il detenuto alle dipendenze del carcere ricevesse due terzi dello stipendio contrattuale. A sollevare il dubbio è stata la sezione lavoro del Tribunale di Roma, secondo cui, a parità di lavoro, questa regola metteva il detenuto in una condizione peggiore senza un motivo valido.\n\nLa Corte ha dato ragione al tribunale. Ha richiamato l'articolo 36 della Costituzione, che chiede una paga proporzionata al lavoro e sufficiente per vivere, e ha spiegato che una retribuzione troppo bassa fa sentire il detenuto escluso, rende più difficile il suo ritorno nella società e va contro lo scopo rieducativo della pena. Per i giudici, trovare un lavoro e inserirsi riduce il rischio di tornare a commettere reati. La Corte ammette una paga più bassa solo per un periodo iniziale di formazione; dopo, o per chi ha già un mestiere imparato prima o durante la detenzione, la riduzione non è più giustificata.\n\nGli articoli dell'ANSA non dicono quanti detenuti siano coinvolti, quanto costerà allo Stato né come cambieranno in pratica le buste paga, e non riportano reazioni del governo o delle associazioni.",
+          "perche": "Perché conta: cambia le regole del lavoro in carcere e rafforza uno degli strumenti considerati più utili per evitare che chi esce torni a delinquere, con effetti sulla sicurezza di tutti.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/la-consulta-non-si-puo-pagare-meno-il-detenuto-che-lavora_5ad17acf-cbf1-4e39-aa1c-5d57892b9bf7.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/lavoro-in-carcere-al-detenuto-spetta-lo-stesso-compenso-del-lavoratore-libero_9bf81116-d4b0-48a6-a6e9-98c742a3f793.html"
+            }
+          ],
+          "parole": [
+            "Corte costituzionale",
+            "detenuti",
+            "lavoro in carcere",
+            "salario",
+            "Tribunale di Roma",
+            "rieducazione"
+          ]
+        }
+      ]
+    },
+    "mondo": {
+      "articoli": [
+        {
+          "titolo": "Un caccia F-16 americano precipita vicino allo Stretto di Hormuz, il pilota è salvo",
+          "testo": "Un aereo da caccia F-16 dell'aviazione degli Stati Uniti è caduto venerdì 4 dicembre, in serata, vicino allo Stretto di Hormuz, il passaggio di mare tra Iran e penisola arabica da cui transita una parte importante del petrolio mondiale. Il pilota è finito in acqua ed è stato recuperato: il presidente Donald Trump ha detto che sta bene.\n\nIl salvataggio è stato insolito. Secondo fonti citate dai giornali americani, a raccogliere per primo il pilota è stata una piccola nave senza equipaggio, una specie di drone del mare, e poi una squadra di soccorso dell'aviazione lo ha preso in consegna. Il New York Times scrive che è rimasto in acqua meno di un'ora.\n\nNon è ancora chiaro perché l'aereo sia caduto. Trump ha detto di non saperlo: potrebbe essere stato colpito oppure aver avuto un guasto. L'ANSA riporta però che, secondo il Washington Post, al Pentagono si pensa che sia stato abbattuto dalle forze iraniane con un missile lanciato da terra. È in corso un'indagine.\n\nGli aerei americani in quella zona aiutano a far rispettare il blocco navale contro le navi iraniane e proteggono le navi che attraversano lo stretto. Gli Stati Uniti hanno già perso altri aerei in questa guerra, tra cui un F-15 abbattuto sopra l'Iran ad aprile. Al Jazeera ricorda che in passato un aereo americano abbattuto dall'Iran ha portato a bombardamenti di risposta: per ora non si sa come reagirà Washington.",
+          "perche": "Perché conta: se fosse confermato l'abbattimento da parte dell'Iran, la guerra nel Golfo potrebbe inasprirsi ancora, con effetti sul prezzo del petrolio e quindi su carburanti e bollette anche in Italia.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/caccia-f-16-usa-precipita-vicino-a-hormuz-pilota-salvato-da-nave-drone-americana_cafde545-e202-47e4-9b41-da6a46105394.html"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
+            }
+          ],
+          "parole": [
+            "Stati Uniti",
+            "Iran",
+            "Stretto di Hormuz",
+            "F-16",
+            "Donald Trump",
+            "Pentagono"
+          ]
+        },
+        {
+          "titolo": "Esplosione nel centro nucleare russo di Sarov, cinque morti",
+          "testo": "Un'esplosione ha colpito il principale centro di ricerca sulle armi nucleari della Russia, a Sarov, circa 360 chilometri a est di Mosca. Sono morti cinque dipendenti; la società statale per il nucleare Rosatom parla anche di feriti, senza dire quanti. Secondo Al Jazeera lo scoppio è avvenuto la sera di giovedì 3 dicembre, mentre l'ANSA parla della notte; la notizia è stata data dall'istituto stesso venerdì mattina.\n\nLe autorità russe dicono che l'incidente è avvenuto in un reparto che lavora su munizioni normali, non nucleari: una carica esplosiva sarebbe scoppiata da sola durante un lavoro di montaggio. Il reparto era isolato e l'incendio è stato spento in fretta. Secondo Mosca non c'è stata nessuna fuga di radioattività e il fuoco non ha raggiunto i materiali nucleari. Il portavoce del Cremlino ha detto che la situazione è sotto controllo.\n\nSarov è una città chiusa, dove nel 1949 fu costruita la prima bomba atomica sovietica. Le stazioni di controllo in Italia e in Germania non hanno registrato anomalie, e l'Unione europea segue la situazione con l'agenzia internazionale per l'energia atomica. Al Jazeera segnala però che le due stazioni internazionali più vicine hanno smesso di trasmettere dati e che non ci sono ancora misure indipendenti.\n\nNella stessa notte la regione è stata attaccata da decine di droni ucraini, ma Kiev dice di aver colpito altri impianti, lontani da Sarov. La Germania ha chiesto a Mosca la massima trasparenza; la Farnesina segue il caso per i circa 70 italiani che vivono nella regione.",
+          "perche": "Perché conta: un incidente in un sito delle armi nucleari russe, in piena guerra, preoccupa tutta l'Europa; per ora in Italia non sono state rilevate anomalie radioattive.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/incidente-al-centro-nucleare-di-sarov-almeno-5-morti-nello-staff.-lue-monitoriamo_82847e36-d60e-4565-af03-2e7f164ea46c.html"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme"
+            }
+          ],
+          "parole": [
+            "Russia",
+            "Sarov",
+            "nucleare",
+            "Rosatom",
+            "Ucraina",
+            "radioattività"
+          ]
+        },
+        {
+          "titolo": "Naufragio al largo della Tunisia, morti almeno 23 migranti tra cui quattro bambini",
+          "testo": "Una barca di migranti è affondata venerdì 4 dicembre al largo della costa orientale della Tunisia. Sono morte almeno 23 persone, tra cui quattro bambini. Le autorità tunisine hanno salvato almeno 14 persone e hanno continuato le ricerche anche durante la notte. Non si sa ancora quante persone ci fossero a bordo, né se ci siano dispersi.\n\nLa barca era partita dalla zona di Mahdia. Secondo la procura locale, tutte le vittime venivano dall'Africa a sud del Sahara. La Tunisia si trova a circa 145 chilometri da Lampedusa ed è uno dei principali punti di partenza per chi cerca di arrivare in Europa via mare, spesso su barche sovraccariche o poco sicure.\n\nSecondo l'Organizzazione internazionale per le migrazioni, nel 2026 almeno 1.133 persone sono morte o scomparse sulla rotta del Mediterraneo centrale, quella verso l'Italia, che l'agenzia considera la più pericolosa al mondo. In tutto il Mediterraneo le vittime registrate quest'anno sono più di 2.000, e il numero vero potrebbe essere più alto, perché molti naufragi non vengono mai scoperti.\n\nAl Jazeera ricorda che nel 2023 l'Unione europea ha firmato con la Tunisia un accordo da 255 milioni di euro, in buona parte destinati a fermare le partenze irregolari. L'accordo era stato sostenuto con forza dal governo italiano.",
+          "perche": "Perché conta: la rotta dalla Tunisia porta direttamente in Italia, e il naufragio riapre la discussione sugli accordi con Tunisi voluti anche da Roma per fermare le partenze.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia"
+            }
+          ],
+          "parole": [
+            "Tunisia",
+            "migranti",
+            "naufragio",
+            "Mediterraneo",
+            "Lampedusa",
+            "OIM"
+          ]
+        },
+        {
+          "titolo": "John Bolton, ex consigliere di Trump, condannato a sei mesi di carcere",
+          "testo": "John Bolton, che fu consigliere per la sicurezza nazionale di Donald Trump tra il 2018 e il 2019, è stato condannato venerdì 4 dicembre a sei mesi di carcere da un tribunale federale del Maryland. Dovrà pagare anche una multa di 2,25 milioni di dollari, come previsto dall'accordo con l'accusa. Bolton ha 78 anni.\n\nIl caso riguarda gli appunti che Bolton teneva mentre lavorava alla Casa Bianca. Preparando un libro di memorie, li aveva mandati per email alla moglie e alla figlia, che non avevano il permesso di leggere informazioni segrete. Secondo l'accusa quegli appunti contenevano dati riservati, e la sua posta elettronica fu poi violata da un hacker ritenuto vicino all'Iran. All'inizio era accusato di 18 reati; a giugno si è dichiarato colpevole di uno solo, l'aver conservato illegalmente informazioni sulla difesa.\n\nL'accusa chiedeva cinque anni, la difesa chiedeva di evitargli il carcere, sostenendo che in prigione sarebbe esposto alle minacce di morte iraniane. In aula Bolton ha ammesso di aver sbagliato e ha detto di non aver mai voluto danneggiare il suo paese. Trump, con cui Bolton aveva rotto lasciando la Casa Bianca nel 2019, lo ha attaccato duramente sui social anche dopo la sentenza.\n\nI critici accusano Trump di usare la giustizia contro gli avversari politici. Per diversi esperti, però, questo caso è diverso, perché l'indagine è continuata anche sotto il presidente Biden. Non si sa ancora quando Bolton entrerà in carcere né se farà ricorso.",
+          "perche": "Perché conta: la condanna di uno dei critici più noti di Trump alimenta il dibattito negli Stati Uniti sull'uso politico della giustizia e sulla gestione dei segreti di Stato.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/04/stati-uniti-john-bolton-condannato-informazioni-riservate/"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison"
+            }
+          ],
+          "parole": [
+            "John Bolton",
+            "Donald Trump",
+            "Stati Uniti",
+            "informazioni riservate",
+            "giustizia",
+            "Maryland"
+          ]
+        },
+        {
+          "titolo": "Camion in fiamme in una galleria in Cina, almeno 22 morti",
+          "testo": "Almeno 22 persone sono morte venerdì sera in un incendio scoppiato dentro una galleria autostradale nella provincia del Fujian, nella Cina orientale. Lo riferiscono i media di Stato cinesi, citati dall'ANSA. Il fuoco è partito da un grosso camion articolato, che ha preso fuoco nella galleria di Jinkeng, sull'autostrada che collega Shenyang e Haikou.\n\nSecondo la televisione di Stato CCTV, l'incendio ha bloccato altri veicoli e le persone che si trovavano nel tunnel. I soccorritori hanno trovato 26 persone intrappolate: 22 di loro erano già morte. Non si sa ancora quante siano le persone ferite né in che condizioni siano i sopravvissuti.\n\nLe autorità non hanno ancora detto che cosa abbia causato l'incendio del camion. Le gallerie sono tra i luoghi più pericolosi in caso di incendio, perché il fumo si accumula in fretta e le vie di fuga sono poche: per questo gli incidenti di questo tipo provocano spesso molte vittime anche quando coinvolgono un solo mezzo.\n\nNelle prossime ore sono attese informazioni sulle indagini e un bilancio più preciso. Per ora le notizie arrivano solo dai media ufficiali cinesi.",
+          "perche": "Perché conta: un bilancio così pesante per un solo incendio riporta l'attenzione sulla sicurezza delle gallerie, un tema che riguarda da vicino anche un paese pieno di tunnel come l'Italia.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/camion-prende-fuoco-in-una-galleria-autostradale-almeno-22-morti-in-cina_201e5274-997a-431a-a407-38ab2aa3dd7e.html"
+            }
+          ],
+          "parole": [
+            "Cina",
+            "Fujian",
+            "galleria",
+            "incendio",
+            "incidente stradale"
+          ]
+        }
+      ]
+    },
+    "economia": {
+      "articoli": [
+        {
+          "titolo": "Stati Uniti, a novembre persi 6.000 posti di lavoro: gli esperti ne aspettavano 90.000 in più",
+          "testo": "Venerdì 4 dicembre sono usciti i dati ufficiali sul lavoro negli Stati Uniti: a novembre l'economia americana ha chiuso con 6.000 posti di lavoro in meno, mentre gli analisti si aspettavano circa 90.000 nuovi posti. È una sorpresa negativa, perché il mercato del lavoro americano è uno dei termometri più seguiti della salute dell'economia mondiale.\n\nIl dato è però contraddittorio: nello stesso mese il tasso di disoccupazione è sceso al 4%, contro il 4,1% di ottobre e il 4,1% che era previsto. In pratica le aziende hanno assunto meno, ma la quota di persone che cercano lavoro senza trovarlo è un po' calata. Gli articoli consultati non spiegano in quali settori si siano persi i posti.\n\nSecondo il notiziario finanziario Teleborsa, pubblicato sul sito dell'ANSA, gli operatori continuano ad aspettarsi che la Federal Reserve, la banca centrale americana, alzi i tassi di interesse la settimana prossima, ma dopo questi numeri hanno ridotto le scommesse su ulteriori aumenti nei mesi successivi. Nella stessa giornata Wall Street ha chiuso in calo: il Nasdaq, l'indice delle società tecnologiche, ha perso il 2,4% per nuovi dubbi sulla sostenibilità degli investimenti nell'intelligenza artificiale, mentre il Dow Jones è rimasto fermo.\n\nIn Europa le borse hanno chiuso in ordine sparso e Milano ha perso lo 0,4%. Molti investitori si sono spostati dalle azioni ai titoli di Stato: il rendimento del Btp a dieci anni è sceso a circa il 4,2%. Ora l'attenzione è tutta sulla decisione della Fed della prossima settimana.",
+          "perche": "Perché conta: le decisioni della banca centrale americana sui tassi influenzano anche il costo dei prestiti, i mutui e le borse in Europa; un'economia americana più debole pesa anche sulle esportazioni italiane.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/leconomia-usa-ha-perso-6.000-posti-a-novembre-disoccupazione-al-4_8c922c6d-4447-40fe-adbb-4396d0016116.html"
+            },
+            {
+              "nome": "ANSA (Teleborsa)",
+              "url": "https://teleborsa.ansa.it/notiziario/finanza/europa-chiude-mista-con-milano-sotto-la-parita/"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/borsa-europa-contrastata-nel-finale-effetto-nasdaq-milano-035_20123a44-7201-479d-9aad-0f7b8268ab82.html"
+            }
+          ],
+          "parole": [
+            "Stati Uniti",
+            "lavoro",
+            "disoccupazione",
+            "Federal Reserve",
+            "tassi",
+            "Wall Street",
+            "borse"
+          ]
+        },
+        {
+          "titolo": "Christine Lagarde lascerà la Bce per guidare il Forum di Davos",
+          "testo": "Il World Economic Forum, l'organizzazione che ogni gennaio riunisce a Davos, in Svizzera, capi di Stato, banchieri e grandi imprenditori, ha proposto Christine Lagarde come sua nuova presidente. Lo ha annunciato il 4 dicembre dopo un voto all'unanimità del suo consiglio di amministrazione. L'incarico dovrebbe cominciare dalla seconda metà di marzo 2027.\n\nOggi Lagarde è presidente della Banca centrale europea, l'istituzione che decide i tassi di interesse per i paesi che usano l'euro, e il suo mandato scade a febbraio 2027: il nuovo incarico comincerebbe quindi subito dopo. I due attuali co-presidenti del Forum, Larry Fink e André Hoffmann, l'hanno descritta come una leader di grande esperienza e con uno sguardo globale, adatta ad aprire una nuova fase per l'organizzazione. Hanno detto di contare sul suo aiuto già durante l'incontro annuale di gennaio.\n\nIn una lettera interna ai dipendenti della Bce, letta dall'ANSA, Lagarde si è detta molto onorata e ha ricordato che il mondo affronta grandi sfide in politica internazionale, economia, tecnologia e clima. Ha anche spiegato di aver informato il comitato etico della Bce, come richiedono le regole di comportamento per i suoi dirigenti, per evitare conflitti tra il vecchio e il nuovo incarico.\n\nPer la Bce si avvicina quindi un cambio al vertice. L'articolo non indica la durata dell'incarico al Forum né altri dettagli, e non riporta reazioni oltre a quelle del Forum e della stessa Lagarde.",
+          "perche": "Perché conta: il cambio al vertice della Bce arriva in un momento di inflazione alta e prezzi dell'energia in salita, e chi guida la banca centrale influenza direttamente il costo di mutui e prestiti per le famiglie italiane.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/christine-lagarde-nominata-per-la-guida-del-forum-di-davos_429a008e-6c31-4571-a7f2-4b8aa53f435a.html"
+            }
+          ],
+          "parole": [
+            "Christine Lagarde",
+            "Bce",
+            "Davos",
+            "World Economic Forum",
+            "banche centrali"
+          ]
+        },
+        {
+          "titolo": "Censis: un italiano su cinque ha già tagliato il cibo e non ha più margini per risparmiare",
+          "testo": "Il 4 dicembre il Censis, istituto di ricerca che ogni anno fotografa la società italiana, ha presentato a Roma il suo sessantesimo rapporto. Il quadro economico è cupo: quasi il 20% degli italiani dice di aver già ridotto la spesa per il cibo essenziale e di non avere altri modi per risparmiare, e il 21% ha già tagliato al massimo l'uso dell'auto e dei mezzi privati. Più di otto persone su dieci (81,8%) pensano che il paese stia andando verso una crisi economica e sociale molto grave.\n\nIl rapporto mette in fila anche alcuni dati di lungo periodo. Le famiglie risparmiano molto meno di un tempo: la quota di reddito messa da parte è scesa dal 19,4% del 1995 all'8% del 2025. I salari medi, tolta l'inflazione, sono calati del 3,1% tra il 2019 e il 2025, e il 5% delle famiglie più ricche possiede metà di tutta la ricchezza. L'industria continua a perdere peso: tra il 2015 e il 2024 hanno chiuso oltre 33.000 imprese manifatturiere.\n\nLo stesso giorno l'Istat ha confermato la difficoltà dei consumi: a ottobre le vendite di alimentari nei negozi sono scese dello 0,9% in quantità rispetto a settembre, dopo un calo già registrato il mese prima. Crescono solo la grande distribuzione e il commercio online.\n\nGli articoli non riportano commenti del governo o dei sindacati. Il rapporto arriva mentre il Parlamento discute la legge di bilancio per il 2027.",
+          "perche": "Perché conta: i dati mostrano che molte famiglie italiane hanno esaurito i margini di risparmio di fronte al caro vita, un tema che pesa sulle scelte della legge di bilancio in discussione.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/censis-20-italiani-taglia-il-cibo-per-82-italia-va-verso-crisi-molto-grave_208a8058-59a1-46a9-8095-8769cd7ae589.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/04/censis-i-giovani-una-generazione-perduta-soli-in-ansia-e-sempre-meno.-crescono_ffa05209-c0d7-4097-adec-3526c457d3e8.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/04/istat-a-ottobre-ancora-in-calo-i-consumi-alimentari-09-su-settembre_8ead7e94-15f2-4f97-b90f-f5fa823ed5af.html"
+            }
+          ],
+          "parole": [
+            "Censis",
+            "Istat",
+            "consumi",
+            "salari",
+            "risparmio",
+            "caro vita",
+            "famiglie"
+          ]
+        },
+        {
+          "titolo": "Il governo non usa il golden power: via libera all'offerta di Intesa Sanpaolo su Mps",
+          "testo": "La Presidenza del Consiglio ha deciso di non usare il cosiddetto golden power sull'offerta con cui Intesa Sanpaolo, la più grande banca italiana, vuole comprare il Monte dei Paschi di Siena. Lo ha comunicato la stessa Intesa la sera del 4 dicembre. Il golden power è il potere speciale che permette al governo di bloccare o mettere condizioni a operazioni su aziende considerate strategiche per il paese.\n\nÈ il seguito del via libera arrivato nei giorni scorsi dall'Antitrust, l'autorità che controlla la concorrenza. Intesa, guidata da Carlo Messina, dice ora di avere tutte le autorizzazioni necessarie sul fronte della concorrenza: considera le misure chieste dall'Antitrust compatibili con gli obiettivi dell'operazione e, per sicurezza, ha rinunciato alla condizione che legava l'offerta a quel via libera.\n\nL'offerta è un'Opas, cioè un'offerta pubblica di acquisto e scambio: agli azionisti di Mps vengono offerti in parte soldi e in parte azioni di Intesa. Non è ancora conclusa, perché restano da verificare le altre condizioni previste dal documento dell'offerta. L'articolo non riporta commenti di Mps né del governo.\n\nIn Borsa la notizia è arrivata dopo la chiusura. Durante la giornata le azioni di Intesa avevano perso lo 0,87% e quelle di Mps lo 0,77%, in una seduta debole per tutte le banche.",
+          "perche": "Perché conta: con il sì del governo si avvicina la nascita di un gruppo bancario ancora più grande, che cambierebbe la concorrenza tra le banche italiane e riguarderebbe milioni di correntisti di Intesa e Mps.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/palazzo-chigi-non-esercita-il-golden-power-sullopas-di-intesa-per-mps_bd45d297-08b2-4e8e-b918-804f742d9806.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/borsa-milano-chiude-debole-04-pesano-technoprobe-e-prysmian_4dde2718-a528-4c56-8465-1ac99d7238dc.html"
+            }
+          ],
+          "parole": [
+            "Intesa Sanpaolo",
+            "Mps",
+            "golden power",
+            "banche",
+            "governo",
+            "Opas"
+          ]
+        },
+        {
+          "titolo": "Stellantis, i grandi azionisti difendono l'amministratore delegato Antonio Filosa",
+          "testo": "I tre principali azionisti di Stellantis, il gruppo automobilistico nato dall'unione di Fiat Chrysler e Peugeot, hanno confermato pubblicamente la fiducia nell'amministratore delegato Antonio Filosa, nella sua squadra e nel piano dell'azienda fino al 2030. A farlo, la sera del 4 dicembre, sono stati Exor, la società della famiglia Agnelli guidata da John Elkann e primo azionista, la famiglia Peugeot, che ha il 7,7%, e Bpifrance, la banca pubblica francese, che ha il 6,6%.\n\nLe dichiarazioni arrivano dopo che, nei giorni precedenti, Thierry Peugeot, ex presidente del gruppo PSA, aveva detto in un'intervista che serve un cambiamento urgente ai vertici di Stellantis. Thierry Peugeot non fa parte del consiglio di amministrazione. Gli ha risposto di fatto Robert Peugeot, vicepresidente di Stellantis, che parlando con l'agenzia Bloomberg ha detto che Filosa ha il compito chiaro di far tornare l'azienda a risultati migliori e che consiglio e azionisti sono uniti nel sostenerlo.\n\nAnche Exor, attraverso il vicedirettore generale Benoit Ribadeau-Dumas, ha detto che un rilancio di questo tipo ha bisogno di continuità, mentre il capo di Bpifrance Nicolas Dufourcq ha definito il piano quello giusto.\n\nNella stessa giornata il titolo Stellantis ha perso lo 0,89% in Borsa, anche perché un tribunale di Torino ha ordinato all'azienda di risarcire i proprietari di auto ex PSA montate con airbag Takata difettosi.",
+          "perche": "Perché conta: Stellantis è il principale produttore di auto in Italia; la stabilità della sua guida pesa sul futuro degli stabilimenti e di decine di migliaia di lavoratori italiani.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/stellantis-exor-famiglia-peugeot-e-bpifrance-confermano-la-fiducia-in-filosa_2af98f5c-704c-4791-ae96-8fba763c6ef6.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/borsa-milano-chiude-debole-04-pesano-technoprobe-e-prysmian_4dde2718-a528-4c56-8465-1ac99d7238dc.html"
+            }
+          ],
+          "parole": [
+            "Stellantis",
+            "Antonio Filosa",
+            "Exor",
+            "Peugeot",
+            "auto",
+            "Takata"
+          ]
+        }
+      ]
+    },
+    "tech": {
+      "articoli": [
+        {
+          "titolo": "Allarme sulla crittografia: Cloudflare anticipa le nuove difese al 2027, Bitcoin sotto i 50.000 dollari",
+          "testo": "Continua la corsa a rafforzare le difese che proteggono i dati su internet. Il 4 dicembre Cloudflare, una delle grandi aziende che gestiscono il traffico della rete, ha annunciato che passerà alla cosiddetta crittografia post-quantistica entro il 2027, due anni prima di quanto previsto (il piano era il 2029). L'azienda dice che già il 73% delle connessioni fatte da persone sulla sua rete usa questa protezione, e che i progressi della ricerca spinta dall'intelligenza artificiale hanno cambiato il quadro.\n\nIl motivo dell'urgenza è semplice: chi vuole spiare può registrare oggi dati cifrati e conservarli, in attesa di riuscire a leggerli domani. Per questo le informazioni che devono restare segrete per anni vanno protette subito. L'allarme è cresciuto dopo i risultati recenti di OpenAI e Anthropic, che secondo l'ANSA mostrano come l'IA possa presto mettere in difficoltà i sistemi di sicurezza attuali.\n\nLe conseguenze arrivano anche nella finanza. Il Bitcoin è sceso sotto i 50.000 dollari per la prima volta dal 2024, e alcuni esperti sentiti dal Financial Times parlano di rischio «esistenziale» per la criptovaluta se la sua crittografia non verrà aggiornata. Sempre secondo indiscrezioni del Financial Times, la Banca centrale europea prepara una lettera ai vertici delle grandi banche europee per chiedere di accelerare. Le autorità avevano fissato il 2035 come scadenza per le banche; Boston Consulting Group stima che un passaggio accelerato costerebbe circa 25 miliardi di dollari, contro 12 per uno più graduale.\n\nAnche Bill Gates, intervenuto a un incontro organizzato da Axios, ha detto che nei prossimi anni si potrebbe arrivare a un attacco informatico importante ogni settimana.",
+          "perche": "Perché conta: la sicurezza di conti bancari, pagamenti e messaggi dipende da questi sistemi; se la Bce spingerà davvero le banche europee ad accelerare, l'aggiornamento riguarderà anche gli istituti italiani e i loro clienti.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/04/cloudflare-anticipa-al-2027-il-passaggio-alla-crittografia-post-quantistica_b7e3e979-e6c0-41e3-acfe-c8a67ed9a73f.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/04/lindustria-cripto-sullallarme-crittografia-per-bitcoin-rischio-esistenziale_7b6bb9b1-0869-4f0b-8264-b7a35931cafe.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/04/gates-avverte-nei-prossimi-anni-cyberattacchi-tutte-le-settimane_bb58af07-7285-4058-bb22-9e22adbdcd68.html"
+            }
+          ],
+          "parole": [
+            "crittografia post-quantistica",
+            "Cloudflare",
+            "Bitcoin",
+            "Bce",
+            "banche",
+            "sicurezza informatica",
+            "Bill Gates"
+          ]
+        },
+        {
+          "titolo": "La Cina propone regole etiche per i robot umanoidi: niente dipendenza emotiva e consenso per il contatto fisico",
+          "testo": "Il ministero cinese dell'Industria e dell'informatica ha proposto una nuova norma nazionale obbligatoria su come vanno progettati i robot dall'aspetto umano. La notizia, ripresa dall'ANSA il 4 dicembre dall'agenzia cinese Xinhua, riguarda macchine che in Cina vengono usate sempre di più in casa, nell'assistenza agli anziani, nella sorveglianza dei bambini e nei servizi pubblici.\n\nLa proposta contiene alcune regole precise. Il robot, mentre lavora, deve far capire chiaramente di essere una macchina. Non deve spingere chi lo usa a legarsi emotivamente a lui, e le funzioni di «compagnia affettiva» devono potersi spegnere subito con un comando. Deve rispettare in automatico gli spazi privati, conservare in forma cifrata i dati del corpo come volto o voce, cancellare periodicamente i dati raccolti e distruggerli del tutto quando viene dismesso. Infine, serve un consenso esplicito prima di qualunque contatto fisico intimo.\n\nNon è ancora una legge in vigore: il testo è in consultazione pubblica dal 3 al 9 dicembre, insieme ad altre otto proposte di norme obbligatorie, tra cui alcune sulla sicurezza elettrica e meccanica delle macchine. L'articolo non riporta reazioni di aziende o esperti e non dice quando le regole potrebbero diventare definitive.\n\nIl tema della dipendenza emotiva è lo stesso che in altri paesi si discute per i programmi di conversazione con l'intelligenza artificiale: qui però le regole riguardano macchine che entrano fisicamente nelle case.",
+          "perche": "Perché conta: la Cina è tra i maggiori produttori di robot e le sue regole possono influenzare come saranno fatti anche i modelli venduti all'estero; il tema della dipendenza emotiva dalle macchine riguarda da vicino anziani e bambini, anche in Italia.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/04/cina-mette-regole-sui-robot-umanoidi-no-a-dipendenza-emotiva-e-consenso-per_169cecbe-84ed-4699-9a81-6aa74b287495.html"
+            }
+          ],
+          "parole": [
+            "Cina",
+            "robot umanoidi",
+            "regole",
+            "dipendenza emotiva",
+            "privacy",
+            "consenso"
+          ]
+        },
+        {
+          "titolo": "Re Carlo presenta dieci principi sull'intelligenza artificiale scritti con le grandi aziende tecnologiche",
+          "testo": "Il 4 dicembre, a Buckingham Palace, re Carlo III ha accolto il lancio dei «Principi di Dumfries House», dieci regole per uno sviluppo responsabile dell'intelligenza artificiale. Il documento nasce da un incontro che il re aveva organizzato a settembre a Dumfries House, in Scozia, con 60 esponenti del settore: tra loro dirigenti di Google DeepMind, OpenAI, Anthropic e Nvidia, compreso il capo di Nvidia Jensen Huang. La stesura è stata curata dalla Ditchley Foundation, che si occupa dei rapporti tra Regno Unito e Stati Uniti.\n\nI principi non sono vincolanti, cioè nessuno è obbligato per legge a rispettarli. Descrivono l'IA come un motore del progresso, ma chiedono prudenza con i sistemi più avanzati, prove rigorose prima di metterli in circolazione e «linee rosse» internazionali, per esempio contro l'uso dell'IA per creare armi biologiche. Le aziende che li sottoscrivono si impegnano anche a rispettare l'ambiente e la dignità delle persone.\n\nIl re ha detto che la discussione è stata accesa e con qualche disaccordo, ma con molta voglia di ascoltarsi. Demis Hassabis, capo di Google DeepMind, ha ripetuto che le persone devono sempre restare al comando della tecnologia, e lo studioso Stuart Russell ha accolto bene l'iniziativa.\n\nL'ANSA osserva però che si tratta solo dell'ultima di una lunga serie di promesse fatte dal settore. Il documento non prevede controlli né sanzioni, e non indica i prossimi passi.",
+          "perche": "Perché conta: mostra che le grandi aziende dell'IA accettano di parlare di limiti, ma solo con impegni volontari; in Europa, e quindi in Italia, le regole vincolanti restano quelle della legge europea sull'IA.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/re-carlo-lancia-i-dieci-principi-sullia-messi-a-punto-con-le-big-tech_0ba180ec-e9f8-48c3-96ea-b841c200cbbb.html"
+            }
+          ],
+          "parole": [
+            "intelligenza artificiale",
+            "re Carlo",
+            "principi etici",
+            "Regno Unito",
+            "big tech",
+            "sicurezza IA"
+          ]
+        },
+        {
+          "titolo": "Chrome, l'intelligenza artificiale di Google che naviga da sola arriva a più utenti, ma non in Italia",
+          "testo": "Google allarga a più persone la funzione di Chrome chiamata «auto browse», con cui l'intelligenza artificiale Gemini fa da sola, al posto dell'utente, una serie di operazioni sui siti. L'annuncio è arrivato il 4 dicembre da Jacob Bank, vicepresidente di prodotto di Chrome, sul social X. Finora era riservata agli abbonamenti più cari (Google AI Pro e AI Ultra); ora entra anche nel piano di base Google AI Plus.\n\nIn pratica si può chiedere al browser di confrontare prezzi e caratteristiche di diversi prodotti e metterli nel carrello, di cercare e prenotare un albergo o un ristorante secondo certi criteri, oppure di compilare moduli lunghi su più pagine. L'utente può guardare cosa succede e riprendere il controllo di mouse e tastiera in ogni momento. Prima delle azioni delicate, come un pagamento, l'IA si ferma e chiede una conferma esplicita.\n\nPer ora la funzione è disponibile solo negli Stati Uniti e in India, e l'ANSA scrive che non ci sono indicazioni su un arrivo in Europa o in Italia. La mossa rientra nella gara tra le aziende dell'IA per creare assistenti capaci di usare il computer come una persona: tra i concorrenti ci sono Operator di OpenAI, la funzione di Anthropic che fa usare il computer a Claude e il browser Comet di Perplexity.\n\nIl titolo dell'ANSA sottolinea anche un cambiamento più ampio: la ricerca di Google diventa sempre più guidata dall'intelligenza artificiale.",
+          "perche": "Perché conta: se questi assistenti si diffonderanno, una parte degli acquisti e delle prenotazioni online la farà un programma al posto nostro; in Italia per ora non è disponibile, ma è utile sapere che arriverà la domanda di quanto fidarsi.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/04/google-espande-la-funzione-auto-browse-di-chrome-lia-naviga-da-sola-sul_f868d7e8-f9fe-49d3-b5fa-30f5bb64d528.html"
+            }
+          ],
+          "parole": [
+            "Google",
+            "Chrome",
+            "Gemini",
+            "agenti IA",
+            "navigazione automatica",
+            "acquisti online"
+          ]
+        },
+        {
+          "titolo": "Giappone, Rapidus rinvia al 2028 la produzione in serie dei chip per l'intelligenza artificiale",
+          "testo": "Rapidus, l'azienda giapponese nata per riportare in Giappone la produzione dei chip più avanzati, ha spostato al 2028 o più tardi la produzione in grandi quantità dei semiconduttori ad alte prestazioni per l'intelligenza artificiale. Lo ha scritto il quotidiano economico Nikkei, ripreso dall'ANSA il 4 dicembre. L'azienda non ha commentato.\n\nIl nuovo piano è a due tappe. Prima, nella seconda metà dell'anno fiscale 2027, partirà la produzione di chip a 2 nanometri più comuni; i modelli più potenti arriveranno solo dopo. Prima l'obiettivo era produrre tutti i chip avanzati entro la seconda metà del 2027. Secondo un dirigente citato senza nome, il motivo sono le richieste aggiuntive dei clienti, che hanno costretto a rifare una parte del «kit di progettazione», cioè l'insieme di istruzioni che serve ai clienti per sapere se un chip si può davvero costruire con quella tecnologia.\n\nIl ritardo rischia di aumentare la distanza da TSMC, il colosso di Taiwan che produce già chip a 2 nanometri per Apple dall'estate 2026. Potrebbe anche complicare i conti di Rapidus, che punta a guadagnare dalla sua attività dal 2029 e a quotarsi in Borsa nel 2031.\n\nIl progetto è sostenuto dallo Stato: il ministero dell'Economia giapponese ha già stanziato circa 3.000 miliardi di yen, pari a circa 17,3 miliardi di euro, e valuta una garanzia pubblica su prestiti per altri 550 miliardi di yen.",
+          "perche": "Perché conta: quasi tutti i chip più avanzati del mondo vengono da Taiwan, e i ritardi di chi prova a fare concorrenza mantengono questa dipendenza, che pesa anche sull'Europa e sui prezzi dei dispositivi.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/giappone-rapidus-rinvia-la-produzione-di-massa-dei-chip-ai-al-2028_3d8d1be5-cdee-40fb-ade5-e18b551a5c76.html"
+            }
+          ],
+          "parole": [
+            "Rapidus",
+            "Giappone",
+            "chip",
+            "semiconduttori",
+            "TSMC",
+            "intelligenza artificiale"
+          ]
+        }
+      ]
+    },
+    "clima": {
+      "articoli": [
+        {
+          "titolo": "Trump firma la legge che accelera i permessi per energia e infrastrutture negli Stati Uniti",
+          "testo": "Il presidente americano Donald Trump ha firmato la grande riforma dei permessi per i progetti energetici e le infrastrutture, chiamata in breve «Baaja». Nei giorni scorsi la legge aveva superato il voto del Congresso: ora è definitiva. Riscrive le regole federali con cui si autorizzano centrali, linee elettriche, gasdotti e impianti di energia pulita, con l'obiettivo di accorciare tempi e passaggi burocratici.\n\nLa legge è passata con i voti dei repubblicani e di una parte dei democratici: alla Camera circa un deputato democratico su cinque ha votato a favore. Secondo i giornali citati da Carbon Brief, molti democratici si sono convinti dopo che l'amministrazione Trump aveva bloccato diversi parchi eolici: in cambio del sì hanno ottenuto una norma che dovrebbe impedire ai presidenti di revocare o rallentare i permessi già concessi a un progetto energetico.\n\nI critici sostengono che la riforma indebolisce le tutele ambientali e i diritti delle tribù native, perché riduce i controlli prima di costruire. Diversi osservatori economici prevedono che a guadagnarci di più sarà il gas naturale: il primo banco di prova saranno alcuni gasdotti nel nord-est degli Stati Uniti che erano stati fermati negli anni passati. I democratici, intanto, cercano di ricucire i rapporti con ambientalisti, sindacati e aziende dell'energia pulita, divisi su questo voto.\n\nAdesso si vedrà come le nuove regole verranno applicate nei singoli progetti, a partire da quelli contestati da anni.",
+          "perche": "Perché conta: gli Stati Uniti sono il secondo emettitore al mondo; regole che rendono più facile costruire gasdotti, ma anche impianti puliti, pesano sulle emissioni globali per decenni.",
+          "fonti": [
+            {
+              "nome": "Carbon Brief",
+              "url": "https://www.carbonbrief.org/daily-briefing-carneys-pragmatic-climate-plan-trump-signs-baaja-bill-nepal-flood-deaths"
+            },
+            {
+              "nome": "Carbon Brief",
+              "url": "https://www.carbonbrief.org/debriefed-4-december-2026-one-month-at-2c-spains-rightwing-lurch-just-look-up"
+            }
+          ],
+          "parole": [
+            "Stati Uniti",
+            "Trump",
+            "permessi",
+            "gas naturale",
+            "energia pulita",
+            "Congresso"
+          ]
+        },
+        {
+          "titolo": "Il Canada ammette che mancherà l'obiettivo sulle emissioni del 2030",
+          "testo": "Il primo ministro canadese Mark Carney ha riconosciuto che il Canada non riuscirà a raggiungere l'obiettivo di riduzione delle emissioni fissato per il 2030. Lo ha detto presentando un nuovo piano per il clima, che punta ad arrivare a zero emissioni nette più avanti. Secondo il quotidiano Globe and Mail, citato da Carbon Brief, il Paese prevede di tagliare le emissioni di circa un quarto rispetto al 2005, mentre l'impegno preso con l'Accordo di Parigi era del 40-45 per cento.\n\nIl piano conferma la promessa di raddoppiare la produzione di elettricità pulita e preferisce incentivi e investimenti a divieti e nuove regole. La tv pubblica CBC fa notare che buona parte delle misure era già stata annunciata in precedenza. Lo stesso giorno il Parlamento ha approvato di misura una legge, la C-39, che rende più veloce l'autorizzazione di grandi opere come gli oleodotti: secondo i critici indebolisce le regole ambientali.\n\nIl Canada è un grande produttore di petrolio e gas, e il governo cerca di tenere insieme la crescita di questo settore con gli impegni sul clima. Anche dentro il partito di Carney ci sono voci critiche: un deputato liberale ha scritto che al Paese manca credibilità sul clima e ha proposto, per esempio, di mantenere il divieto di trivellazioni nell'Artico.\n\nNei prossimi mesi il piano dovrà tradursi in misure concrete, mentre i grandi progetti di oleodotti potranno andare avanti più rapidamente grazie alla nuova legge.",
+          "perche": "Perché conta: quando un grande Paese industriale dichiara che non manterrà le promesse di Parigi, diventa più difficile chiedere ad altri di fare di più, Europa e Italia comprese.",
+          "fonti": [
+            {
+              "nome": "Carbon Brief",
+              "url": "https://www.carbonbrief.org/daily-briefing-carneys-pragmatic-climate-plan-trump-signs-baaja-bill-nepal-flood-deaths"
+            },
+            {
+              "nome": "Carbon Brief",
+              "url": "https://www.carbonbrief.org/debriefed-4-december-2026-one-month-at-2c-spains-rightwing-lurch-just-look-up"
+            }
+          ],
+          "parole": [
+            "Canada",
+            "Mark Carney",
+            "obiettivi 2030",
+            "Accordo di Parigi",
+            "oleodotti",
+            "emissioni"
+          ]
+        },
+        {
+          "titolo": "Illinois, si ferma la legge per regolare i grandi centri dati",
+          "testo": "In Illinois, negli Stati Uniti, i parlamentari non sono riusciti ad approvare il POWER Act, una legge di oltre 600 pagine pensata per regolare i centri dati più grandi, quelli che fanno funzionare servizi online e intelligenza artificiale. La sessione parlamentare si è chiusa giovedì senza un accordo tra ambientalisti, sindacati e industria.\n\nLa legge chiedeva ai centri dati di procurarsi da soli energia pulita, di coinvolgere le comunità vicine, di usare i generatori diesel di riserva solo nelle emergenze della rete, di non sprecare né inquinare l'acqua e di essere più trasparenti. Il senatore democratico Ram Villivalam, primo promotore, aveva proposto all'ultimo una versione molto più corta, che gli ambientalisti hanno giudicato troppo debole. Una coalizione ambientalista ha chiesto di sospendere la costruzione di nuovi centri dati finché non ci sarà una legge completa, ma nemmeno questa proposta è passata.\n\nGli ambientalisti temono bollette più alte, una rete elettrica sotto sforzo e nuove centrali a gas. I sindacati vogliono una soluzione pratica e avvertono che uno stop potrebbe spingere i progetti verso altri Stati. L'associazione delle aziende del settore sostiene che la legge danneggerebbe la capacità dell'Illinois di attirare investimenti.\n\nLa prossima occasione è la sessione di gennaio. Se fallirà anche quella, dicono i sostenitori, in primavera si dovrà ricominciare da capo.",
+          "perche": "Perché conta: i centri dati consumano sempre più elettricità e acqua anche in Europa; il caso dell'Illinois mostra quanto sia difficile decidere chi paga e con quale energia.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/"
+            }
+          ],
+          "parole": [
+            "Illinois",
+            "centri dati",
+            "intelligenza artificiale",
+            "energia pulita",
+            "bollette",
+            "Stati Uniti"
+          ]
+        },
+        {
+          "titolo": "Oleodotto Line 5, nuove battaglie legali in Wisconsin e Michigan",
+          "testo": "Ambientalisti e tribù native stanno contestando in tribunale i permessi per i lavori legati a Line 5, un vecchio oleodotto della società Enbridge che attraversa la regione dei Grandi Laghi, tra Stati Uniti e Canada. Costruito nel 1953 e lungo circa 1.000 chilometri, trasporta ogni giorno circa 83 milioni di litri di petrolio e liquidi da gas naturale.\n\nIn Wisconsin, dove l'oleodotto passa dentro la riserva della tribù Bad River, è in costruzione una deviazione di circa 66 chilometri nei boschi del nord. In agosto una perdita ha liberato quasi 5 milioni di litri di liquidi da gas naturale, la più grande mai registrata nello Stato, e durante i lavori ci sono stati danni alle falde d'acqua sotterranee. Le autorità ambientali hanno contestato a Enbridge una violazione e devono ancora decidere le sanzioni.\n\nIn Michigan il progetto è un tunnel di circa sei chilometri sotto lo stretto di Mackinac, che collega due dei Grandi Laghi. Lo Stato aveva concesso un permesso a luglio, ma la Corte suprema del Michigan ha chiesto un esame più approfondito, e a fine novembre la governatrice Gretchen Whitmer ha ordinato di sospendere i permessi statali per un tempo non definito. Gruppi ambientalisti e quattro nazioni native hanno chiesto udienze formali.\n\nUn giudice del Wisconsin potrebbe decidere sulla deviazione entro la fine dell'anno; altre sentenze sono attese in primavera, mentre in Michigan i ricorsi sono solo all'inizio.",
+          "perche": "Perché conta: i Grandi Laghi contengono una grande parte dell'acqua dolce del pianeta; la vicenda mostra come le infrastrutture fossili invecchiate diventino un rischio per l'acqua e un nodo politico.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/04122026/line-5-pipeline-permit-challenges/"
+            }
+          ],
+          "parole": [
+            "Line 5",
+            "Enbridge",
+            "oleodotto",
+            "Grandi Laghi",
+            "Michigan",
+            "Wisconsin",
+            "tribù native"
+          ]
+        }
+      ]
+    }
+  }
+}
