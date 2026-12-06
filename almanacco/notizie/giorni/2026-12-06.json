@@ -1,0 +1,411 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-06",
+  "aggiornamenti": [
+    "07:21"
+  ],
+  "sezioni": {
+    "italia": {
+      "articoli": [
+        {
+          "titolo": "Meloni apre ad Atreju la corsa al voto e promette 2,5 miliardi contro il caro bollette",
+          "testo": "Sabato 5 dicembre la presidente del Consiglio Giorgia Meloni ha chiuso Atreju, la festa di Fratelli d'Italia a Roma, con un discorso di 61 minuti che l'ANSA descrive come l'avvio della campagna per le elezioni politiche del 2027. L'annuncio più concreto riguarda l'energia: il governo prepara un nuovo intervento da circa 2,5 miliardi di euro per abbassare il costo della bolletta elettrica delle famiglie, che potrebbe arrivare nelle prossime settimane, forse già prima di Natale. Per ora non si sa a chi andrà, in che forma (sconto, bonus o taglio degli oneri) né con quali soldi sarà pagato.\n\nGran parte del discorso è stata un attacco al «campo largo» del centrosinistra. Meloni ha contrapposto un centrodestra che descrive come sempre unito a un'alleanza che, secondo lei, non ha un'identità comune: un suo governo sarebbe un «governo corto». Ha criticato Giuseppe Conte, la proposta del Pd di una tassa sui patrimoni dei milionari e lo ius soli, e ha promesso che nella prossima legislatura il problema dell'immigrazione irregolare sarà risolto «definitivamente». Ha ammesso errori del suo governo, sostenendo però che oggi l'Italia è più solida.\n\nMeloni ha anche respinto le critiche per gli ospiti invitati alla festa, tra cui Marine Le Pen: i partner, ha detto, vengono per farsi influenzare da Fratelli d'Italia, non il contrario. Al Pd, che aveva chiesto di sospendere Atreju per unirsi al corteo dei medici a Roma, ha risposto citando il rinnovo del contratto della sanità appena approvato.\n\nLe opposizioni hanno replicato accusando la premier di essere lontana dai problemi del paese e di dire «solo bugie». Conte, che ha accettato il confronto ad Atreju, ha annunciato che risponderà dal palco della festa. Fratelli d'Italia terrà a marzo a Milano la sua conferenza programmatica.",
+          "perche": "Perché conta: le bollette pesano su quasi tutte le famiglie, e da come sarà costruito il nuovo aiuto dipenderà chi ne avrà davvero un beneficio; intanto il discorso fissa i temi della campagna elettorale.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-ad-atreju-fdi-non-si-riposiziona-in-base-agli-ospiti-vuole-influenzarli_29d7e9c7-1986-4f3c-864f-0ba71e1a015f.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-in-arrivo-un-nuovo-intervento-da-25-miliardi-contro-il-caro-bollette_3bd7e1fa-c580-40fc-ba88-db5a247600fb.html"
+            }
+          ],
+          "parole": [
+            "Giorgia Meloni",
+            "Atreju",
+            "bollette",
+            "Fratelli d'Italia",
+            "campo largo",
+            "Giuseppe Conte",
+            "elezioni 2027"
+          ]
+        },
+        {
+          "titolo": "Garlasco, indagato il colonnello del RIS Alberto Marino: secondo la procura nascose test favorevoli a Stasi",
+          "testo": "La procura di Pavia ha indagato per false dichiarazioni il tenente colonnello dei carabinieri Alberto Marino, biologo e ancora oggi capo della sezione di biologia del RIS di Parma. Venerdì 4 dicembre sono stati perquisiti la sede del reparto e la sua casa: sono stati sequestrati computer, telefoni, agende e documenti. Nel 2007 Marino fu consulente della procura di Vigevano nelle indagini sull'omicidio di Chiara Poggi, uccisa il 13 agosto di quell'anno a Garlasco, per il quale è stato condannato in via definitiva il fidanzato Alberto Stasi a 16 anni.\n\nL'accusa riguarda le analisi del DNA sui pedali della bicicletta di Stasi, che nel settembre 2007 portarono al suo arresto, poi revocato. Il 19 settembre il RIS trovò sul pedale DNA attribuito alla vittima. Secondo la procura, nei giorni seguenti altre prove sullo stesso pedale diedero esito nullo, poi un profilo in parte maschile, e un test per il sangue umano fu negativo: risultati che non sarebbero mai stati comunicati agli investigatori né depositati. La procura ipotizza anche uno scambio tra il campione del pedale e quello di un cucchiaino. Questi dati sono emersi solo quest'anno dai registri grezzi del laboratorio.\n\nLa nuova inchiesta di Pavia accusa dell'omicidio Andrea Sempio, non Stasi, e la sua udienza preliminare è fissata al 25 febbraio. Le presunte omissioni del RIS sono uno dei cinque punti su cui la procura generale di Milano e la difesa di Stasi hanno chiesto la revisione del processo. La difesa sostiene che quei test avrebbero potuto scagionarlo già 19 anni fa.\n\nA decidere sulla revisione sarà la Corte d'appello di Brescia, probabilmente non prima della primavera. Gli inquirenti non escludono che l'indagine si allarghi a un possibile depistaggio.",
+          "perche": "Perché conta: se le accuse fossero confermate, una delle prove chiave di uno dei processi più seguiti d'Italia sarebbe stata presentata in modo incompleto, e un uomo potrebbe aver scontato una condanna ingiusta.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/05/garlasco-colonnello-ris-alberto-marino-indagato/"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-colonnello-del-ris-dei-carabinieri-marino-_a9bebcab-6e60-4165-9b7e-4955ef519541.html"
+            }
+          ],
+          "parole": [
+            "Garlasco",
+            "Chiara Poggi",
+            "Alberto Stasi",
+            "Andrea Sempio",
+            "RIS di Parma",
+            "Alberto Marino",
+            "revisione"
+          ]
+        },
+        {
+          "titolo": "Zuncheddu, 32 anni in carcere da innocente, chiede allo Stato oltre 16 milioni di risarcimento",
+          "testo": "Beniamino Zuncheddu, il pastore sardo rimasto in carcere 32 anni per un delitto che non aveva commesso, ha chiesto allo Stato un risarcimento di circa 16,5 milioni di euro. La richiesta è stata presentata dal suo avvocato Mauro Trogu, come ha raccontato il Corriere della Sera, e i giudici cominceranno a esaminarla il 10 dicembre.\n\nZuncheddu fu condannato all'ergastolo nel 1991 per la cosiddetta strage di Sinnai, l'uccisione di tre pastori sulle montagne vicino a Cagliari. Aveva 27 anni, oggi ne ha 62. È stato liberato alla fine del 2023 e assolto in via definitiva dalla Corte d'appello di Roma il 26 gennaio 2024, «per non aver commesso il fatto», al termine di un processo di revisione: l'unico testimone che lo aveva accusato era stato condizionato da un poliziotto. Oggi vive a Burcei, nel Cagliaritano, e la sua storia è raccontata nel film «Zustissia», uscito a ottobre.\n\nLa cifra è stata calcolata da tre esperti scelti dalla difesa, una psicologa forense, una chirurga e un perito del tribunale di Roma, che hanno valutato separatamente il danno alla salute, quello morale, quello per lo stigma pubblico e quello economico. Nella richiesta si sostiene che i due anni di libertà abbiano reso Zuncheddu ancora più consapevole di quello che ha perso. È la quantificazione della sua difesa: il tribunale probabilmente nominerà propri esperti per stabilire l'importo.\n\nI dati ufficiali sugli errori giudiziari non sono pubblici. Secondo le stime del sito errorigiudiziari.com, citate dal Post, in trent'anni lo Stato ha speso circa 86 milioni di euro per 222 casi.",
+          "perche": "Perché conta: è uno dei più lunghi errori giudiziari della storia italiana, e la decisione sul risarcimento dirà quanto lo Stato riconosce a chi ha perso una vita intera in carcere da innocente.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/zuncheddu-chiede-i-danni-allo-stato-16-milioni-per-32-anni-di-carcere_8cdd41f0-e77c-427f-b500-00a293aa5e56.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/05/beniamino-zuncheddu-chiesti-16-milioni-euro-risarcimento-stato/"
+            }
+          ],
+          "parole": [
+            "Beniamino Zuncheddu",
+            "errore giudiziario",
+            "risarcimento",
+            "strage di Sinnai",
+            "Sardegna",
+            "giustizia"
+          ]
+        },
+        {
+          "titolo": "Napoli, Gaetano Manfredi si ricandida a sindaco per le elezioni del 2027",
+          "testo": "Il sindaco di Napoli Gaetano Manfredi ha annunciato sabato 5 dicembre che si candiderà per un secondo mandato alle elezioni comunali del 2027. Lo ha detto durante l'assemblea programmatica del Partito Democratico in corso proprio a Napoli, spiegando di essere pronto a guidare la città per altri cinque anni e di voler ripartire dai risultati raggiunti. L'annuncio era atteso.\n\nManfredi, ingegnere, è stato rettore dell'Università Federico II e ministro dell'Università e della Ricerca nel secondo governo di Giuseppe Conte. Non è iscritto a nessun partito, ma è considerato una figura di riferimento del centrosinistra, che lo sostenne nel 2021. Dal 2024 è anche presidente dell'ANCI, l'associazione che riunisce i comuni italiani.\n\nSecondo il Post, nei cinque anni da sindaco il suo lavoro è stato in generale apprezzato. Il risultato più citato riguarda i conti: Napoli partiva da una situazione finanziaria molto difficile e la sua amministrazione ha ridotto in modo consistente i debiti, anche recuperando tasse e multe che migliaia di persone non avevano pagato negli ultimi vent'anni.\n\nLa ricandidatura arriva mentre il centrosinistra discute delle alleanze e delle primarie in altre grandi città, a cominciare da Milano. A Napoli il centrodestra non ha ancora indicato un candidato.",
+          "perche": "Perché conta: Napoli è la terza città italiana e il voto del 2027 sarà una prova importante per l'alleanza di centrosinistra, nello stesso anno delle elezioni politiche.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/05/gaetano-manfredi-ricandidato-sindaco-napoli/"
+            }
+          ],
+          "parole": [
+            "Gaetano Manfredi",
+            "Napoli",
+            "elezioni comunali",
+            "centrosinistra",
+            "Pd",
+            "ANCI"
+          ]
+        }
+      ]
+    },
+    "mondo": {
+      "articoli": [
+        {
+          "titolo": "Ucraina, missili balistici su Kyiv e sulla diga di Kaniv. Droni ucraini su un impianto chimico a nord di Mosca",
+          "testo": "Tra venerdì 4 e sabato 5 dicembre la Russia ha attaccato l'Ucraina per tutta la notte con missili e droni. Secondo il presidente Volodymyr Zelensky sono state uccise almeno quattro persone tra Kyiv e Kaniv, nella regione di Cherkasy; Al Jazeera, contando gli attacchi in tutto il paese, parla di almeno 12 morti. Zelensky ha detto che sono stati lanciati 25 missili da crociera, tutti abbattuti, e 123 droni a lungo raggio, in gran parte neutralizzati. I missili balistici, per i quali l'Ucraina non ha abbastanza intercettori, hanno invece raggiunto i bersagli.\n\nA Kyiv il primo attacco con missili balistici è arrivato verso le 21:20 sul centro: gli abitanti hanno ricevuto l'allarme sul telefono appena un minuto prima delle esplosioni. Poi sono seguiti sciami di droni e altri attacchi alle 3:45 e alle 5. A Kaniv è stata danneggiata la diga sul Dnipro, che porta l'unica strada della città sul fiume: il traffico è stato sospeso. Pochi giorni fa era stato distrutto anche un ponte a Cherkasy. Il ministero della Difesa russo ha parlato di un «attacco massiccio» contro infrastrutture militari e di trasporto, e di colpi alla rete energetica a Odessa, Kharkiv, Volinia e Sumy.\n\nNella notte tra sabato e domenica, secondo il Kyiv Independent ripreso dall'ANSA, missili e droni ucraini hanno colpito un grande impianto chimico a Redkino, nella regione di Tver, circa 130 chilometri a nord di Mosca: un canale di monitoraggio ha contato almeno dieci esplosioni. Secondo le forze armate ucraine l'impianto produce carburante per missili da crociera ed era già stato colpito il 9 ottobre. I danni non sono stati confermati da fonti indipendenti.\n\nZelensky ha chiesto agli alleati altri missili Patriot. I negoziati di pace guidati dagli Stati Uniti sono fermi.",
+          "perche": "Perché conta: colpire ponti e dighe sul Dnipro rende più difficile rifornire il fronte orientale e minaccia i civili in pieno inverno, mentre gli attacchi ucraini in profondità mostrano che la guerra si allarga anche in Russia.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/05/attacco-russia-kyiv-notte/"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/media-missili-e-droni-ucraini-su-impianto-chimico-russo_30266e29-596b-4d19-88a2-c39046a4892f.html"
+            }
+          ],
+          "parole": [
+            "Ucraina",
+            "Russia",
+            "Kyiv",
+            "Kaniv",
+            "Zelensky",
+            "Patriot",
+            "Redkino"
+          ]
+        },
+        {
+          "titolo": "Israele, scade oggi il mandato di Eisenkot per formare il governo che sostituirebbe Netanyahu",
+          "testo": "A mezzanotte di domenica 6 dicembre scade l'incarico che il presidente israeliano Isaac Herzog ha dato a Gadi Eisenkot, ex capo dell'esercito e leader del partito Yashar, per formare un nuovo governo al posto di quello di Benjamin Netanyahu, che resta in carica per gli affari correnti. Eisenkot ha deciso di non chiedere la proroga di due settimane: secondo la stampa israeliana intende comunicare a Herzog di avere una maggioranza prima della scadenza.\n\nI numeri sono stretti. La Knesset ha 120 seggi e per la maggioranza ne servono 61. Il blocco di Netanyahu ne ha 53, quello di Eisenkot 48; i partiti arabi ne hanno 19, un record. Hanno firmato accordi con Eisenkot Avigdor Lieberman, Yair Golan e l'alleanza tra Naftali Bennett e Yair Lapid. Si tratta con il partito ultraortodosso Giudaismo Unito della Torah (7 seggi), diviso soprattutto sull'esenzione dei religiosi dal servizio militare, e con il partito arabo Ra'am (8 seggi), che vuole entrare nel governo. Netanyahu ha cercato di dividere il fronte avversario offrendo una premiership a rotazione e una commissione d'inchiesta sul 7 ottobre, ma Eisenkot ha rifiutato.\n\nUn'alternativa è un «governo di emergenza nazionale» formato dal solo blocco di Eisenkot: per nascere gli basterebbero più voti favorevoli che contrari, quindi l'astensione di alcuni partiti. Comunicare a Herzog di avere un governo non basta: serve il voto di fiducia della Knesset entro una settimana.\n\nSe Eisenkot fallisse, Herzog potrebbe affidare l'incarico a un altro deputato, probabilmente Netanyahu, per 28 giorni; in caso di nuovo fallimento si andrebbe a elezioni entro circa 90 giorni. Sulla guerra a Gaza e sull'Iran le posizioni di Eisenkot non sono molto diverse da quelle del governo attuale.",
+          "perche": "Perché conta: dopo anni potrebbe finire l'era Netanyahu e uscire dal governo l'estrema destra di Ben-Gvir e Smotrich, con effetti sulla politica di Israele in tutta la regione.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+            }
+          ],
+          "parole": [
+            "Israele",
+            "Gadi Eisenkot",
+            "Benjamin Netanyahu",
+            "Knesset",
+            "Isaac Herzog",
+            "governo"
+          ]
+        },
+        {
+          "titolo": "Pakistan, separatisti assaltano la miniera d'oro e rame di Reko Diq: uccisi lavoratori stranieri e pakistani",
+          "testo": "Nella tarda serata di venerdì 4 dicembre un gruppo armato ha assaltato il campo della miniera di rame e oro di Reko Diq, nel distretto di Chagai, in Belucistan, la grande regione occidentale del Pakistan al confine con Iran e Afghanistan. Gli assalitori hanno fatto saltare un cancello con l'esplosivo e preso in ostaggio decine di lavoratori, tra cui cittadini australiani e sudafricani. L'attacco è stato rivendicato dal Fronte di Liberazione del Belucistan (BLF), un gruppo separatista.\n\nLe forze di sicurezza sono intervenute e sabato sera il governo ha annunciato la fine dell'operazione. Secondo Al Jazeera sono morti tre stranieri (un australiano e due sudafricani), cinque ostaggi pakistani e un soldato, oltre a tutti e sette gli assalitori; più di 950 persone sono state messe in salvo e 14 sono rimaste ferite. I primi bilanci, riportati dal Post, erano più bassi: il bilancio è cambiato nel corso della giornata. Barrick, l'azienda canadese che gestisce la miniera, ha confermato la morte di quattro dipendenti e quattro collaboratori e ha sospeso tutte le attività.\n\nReko Diq è uno dei più grandi giacimenti di rame e oro del mondo non ancora sfruttati: Barrick ne possiede metà, il resto è dello Stato pakistano e del governo del Belucistan. Già quest'anno Barrick aveva rallentato i lavori per i problemi di sicurezza. I gruppi separatisti accusano il governo centrale di sfruttare le risorse della regione, la più povera del paese, senza benefici per chi ci vive.\n\nIl primo ministro Shehbaz Sharif ha condannato l'attacco. Il capo del governo locale ha definito gli assalitori «agenti dell'India», accusa che Nuova Delhi respinge da sempre.",
+          "perche": "Perché conta: l'attacco colpisce il progetto su cui il Pakistan punta per le esportazioni future e rischia di allontanare gli investitori stranieri, aumentando le tensioni con l'India.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/05/pakistan-attacco-armato-miniera-belucistan-separatisti/"
+            }
+          ],
+          "parole": [
+            "Pakistan",
+            "Belucistan",
+            "Reko Diq",
+            "Barrick",
+            "separatisti",
+            "ostaggi"
+          ]
+        },
+        {
+          "titolo": "Venezuela, pietre e bottiglie contro il corteo di María Corina Machado",
+          "testo": "Sabato 5 dicembre il corteo di auto della leader dell'opposizione venezuelana María Corina Machado, premio Nobel per la pace 2025, è stato colpito da pietre e bottiglie nello stato di Portuguesa, nell'ovest del paese, mentre si dirigeva verso la basilica della Vergine di Coromoto, vicino a Guanare. Secondo la Reuters, ripresa da Al Jazeera, non ci sono stati feriti e il corteo ha proseguito. Il sindacato dei giornalisti venezuelani ha detto che gli aggressori erano sostenitori del governo, circa 400, appostati all'ingresso del parco che porta al santuario. Machado era in viaggio per chiedere elezioni libere già nel 2027.\n\nSecondo Al Jazeera è la prima minaccia pubblica alla sicurezza dell'opposizione da quando Machado è tornata dall'esilio a ottobre. La sua portavoce ha accusato il governo. Machado, sui social, ha definito il potere attuale un regime in declino e lo scontro come una lotta tra violenza e coraggio. La presidente ad interim Delcy Rodríguez, in televisione, ha chiesto la fine della violenza politica e calma «da entrambe le parti».\n\nIl Venezuela è in una fase di transizione da gennaio, quando Nicolás Maduro è stato catturato dalle forze statunitensi. Rodríguez, che era la sua vice, ha promesso elezioni ma non ha fissato una data. Il 3 dicembre è tornato in patria dopo due anni di esilio in Spagna anche Edmundo González, che secondo i conteggi dell'opposizione aveva vinto le presidenziali del 2024. A fine novembre il governo ha annunciato l'intenzione di abolire la legge che impedisce agli oppositori di ricoprire cariche pubbliche.",
+          "perche": "Perché conta: l'aggressione è un segnale di quanto sia fragile la transizione venezuelana e di quanto sia ancora incerto il cammino verso elezioni libere.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/venezuela-attacco-al-corteo-di-machado-rodriguez-invita-alla-calma_f8b0350d-5164-430d-9aad-bbe433cb4a87.html"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy"
+            }
+          ],
+          "parole": [
+            "Venezuela",
+            "María Corina Machado",
+            "Delcy Rodríguez",
+            "opposizione",
+            "elezioni",
+            "Edmundo González"
+          ]
+        },
+        {
+          "titolo": "Iran, Araghchi a Doha: gli Stati Uniti non hanno raggiunto i loro obiettivi, l'unica via è il negoziato",
+          "testo": "Il ministro degli Esteri iraniano Abbas Araghchi, intervistato sabato 5 dicembre da Al Jazeera sul palco del Doha Forum, in Qatar, ha sostenuto che gli Stati Uniti hanno fallito i loro obiettivi nella guerra contro l'Iran, cominciata a febbraio con gli attacchi americani e israeliani. Secondo Araghchi Washington voleva il cambio di regime, la resa senza condizioni e la disgregazione del paese, e nulla di questo è successo. Ha detto che né la forza né le sanzioni possono chiudere il conflitto e che c'è solo una soluzione negoziata, ma che l'ostacolo principale è la mancanza di fiducia di Teheran verso gli americani.\n\nAraghchi ha accusato l'amministrazione Trump di aver violato sia il memorandum d'intesa firmato a Islamabad sia l'accordo sul nucleare del 2015, e ha avvertito che il rafforzamento militare americano nella regione e la pressione economica possono portare a nuovi combattimenti, ai quali le forze armate iraniane sono pronte a rispondere. Ha detto che l'Iran non pensa di uscire dal Trattato di non proliferazione nucleare, pur ritenendo che non lo abbia protetto dai bombardamenti sui suoi impianti.\n\nAlle accuse dei paesi del Golfo di aver colpito infrastrutture civili ed energetiche, ha risposto che l'Iran mirava alle basi militari americane e che alcuni missili potrebbero essere finiti fuori bersaglio. Ha incolpato Israele di aver trascinato gli Stati Uniti nella guerra e ha proposto un nuovo sistema di sicurezza regionale gestito dai paesi dell'area.\n\nNello stesso giorno Trump ha detto che il pilota del caccia F-16 caduto venerdì vicino allo Stretto di Hormuz è in buone condizioni, mentre continuano gli scontri tra gli Houthi dello Yemen e la coalizione guidata dall'Arabia Saudita.",
+          "perche": "Perché conta: dalla guerra con l'Iran e dalla sicurezza di Hormuz dipendono i prezzi di gas e carburanti anche in Italia; le parole di Araghchi indicano una disponibilità a trattare, ma anche quanto sia lontana la fiducia reciproca.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution"
+            }
+          ],
+          "parole": [
+            "Iran",
+            "Abbas Araghchi",
+            "Stati Uniti",
+            "Doha Forum",
+            "Hormuz",
+            "negoziati"
+          ]
+        }
+      ]
+    },
+    "economia": {
+      "articoli": [
+        {
+          "titolo": "Inflazione, perché in Italia i prezzi crescono molto più che nel resto d'Europa",
+          "testo": "Secondo i dati Eurostat, a novembre i prezzi in Italia sono aumentati del 5,6 per cento rispetto a un anno prima: è il valore più alto tra le grandi economie dell'eurozona, dove la media è del 3,7 per cento. In Spagna l'inflazione è al 4,1, in Francia al 3,2 e in Germania al 2,7; solo Lituania e Bulgaria fanno peggio. L'Italia ha superato gli altri paesi a settembre e da allora la distanza è cresciuta. Il Post ricorda che dal 2021 il costo della vita è salito del 24 per cento, mentre gli stipendi, nei casi migliori, sono cresciuti circa la metà.\n\nLa causa principale è l'energia. L'inflazione «di fondo», quella che esclude energia e cibo, non è aumentata in modo rilevante dall'inizio della guerra in Medio Oriente. L'energia invece a novembre costava il 32 per cento in più di un anno prima, quasi il doppio della media dell'eurozona, e il gas quasi il triplo. Gasolio e benzina hanno toccato record a settembre e restano molto sopra i livelli di prima della guerra.\n\nLe ragioni del divario sono tre. Le tasse sull'energia per le imprese italiane sono tra le più alte dell'eurozona. L'Italia produce gran parte della sua elettricità con il gas, più di paesi che hanno investito di più nelle rinnovabili. E nel mercato europeo il prezzo dell'elettricità segue quello del gas: secondo il rapporto Draghi, in Italia nel 2022 dipendeva dal gas per il 90 per cento, la quota più alta d'Europa.\n\nLe conseguenze si vedono già: la siderurgia si è fermata per i costi e ceramica e chimica danno i primi segnali di difficoltà. Con la fine della guerra e la ripresa dei flussi dal Golfo l'energia dovrebbe scendere; il rischio è che nel frattempo gli aumenti si trasferiscano a tutti gli altri prezzi.",
+          "perche": "Perché conta: spiega perché la spesa e le bollette pesano più in Italia che altrove e perché le imprese italiane faticano a competere con quelle straniere.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/05/perche-prezzi-aumentano-italia-europa-energia-dati-grafici/"
+            }
+          ],
+          "parole": [
+            "inflazione",
+            "Eurostat",
+            "energia",
+            "gas",
+            "prezzi",
+            "bollette",
+            "Italia"
+          ]
+        },
+        {
+          "titolo": "Euro digitale, il 9 dicembre il negoziato finale tra Parlamento europeo e governi",
+          "testo": "Parlamento europeo e Consiglio dell'Unione Europea, cioè i governi dei paesi membri, puntano a chiudere mercoledì 9 dicembre il negoziato finale sul regolamento dell'euro digitale, la moneta elettronica pubblica che la Banca centrale europea vuole affiancare a banconote e monete. Sarebbe distribuito soprattutto attraverso le banche e viene presentato come una questione di sovranità europea nei pagamenti, oggi dominati da circuiti americani.\n\nSu alcuni punti le due istituzioni sono vicine. C'è accordo su un tetto, per un periodo di transizione, alle commissioni che i negozianti pagheranno sui pagamenti in euro digitale, calcolato su quelle delle carte di debito; i singoli paesi potranno tenere limiti nazionali più bassi. Nel regolamento dovrebbe entrare anche il principio dell'«accesso universale»: tutti devono poter usare la nuova moneta.\n\nIl nodo più delicato riguarda le persone colpite da sanzioni di paesi terzi che l'Unione non riconosce, come quelle degli Stati Uniti contro la relatrice dell'Onu Francesca Albanese e alcuni giudici della Corte penale internazionale, che rischiano di perdere l'accesso ai servizi bancari. Il principio dell'accesso universale darebbe una base giuridica per proteggerle, ma le misure concrete potrebbero essere rinviate. Le banche temono ritorsioni americane, e l'idea di affidare il servizio a un ente pubblico europeo non ha abbastanza sostegno. Per facilitare l'intesa la Commissione propone una clausola di revisione futura.\n\nRestano aperti anche i costi per gli esercenti e l'obbligo per i piccoli negozi di accettare la nuova moneta. Se l'accordo arriverà, la Bce punta ad avviare la fase pilota nella seconda metà del 2027.",
+          "perche": "Perché conta: l'euro digitale cambierà il modo di pagare in negozio e online in tutta l'eurozona, e le regole decise ora stabiliranno quanto costerà a negozianti e clienti.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/verso-lintesa-ue-sulleuro-digitale-resta-il-nodo-dellaccesso-per-i-sanzionati_a073ffc1-3818-4404-976b-194be67263e6.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/su-euro-digitale-si-cerca-intesa-ue-il-9-accesso-universale-ma-nodo-sanzioni_dad453b7-d793-4a74-92a0-0636002fb587.html"
+            }
+          ],
+          "parole": [
+            "euro digitale",
+            "Bce",
+            "Parlamento europeo",
+            "pagamenti",
+            "sanzioni",
+            "Francesca Albanese"
+          ]
+        },
+        {
+          "titolo": "Mercati, per Assiom Forex il 2027 sarà incerto ma con crescita e una Bce più prudente",
+          "testo": "In un'intervista all'ANSA pubblicata il 5 dicembre, Massimo Mocio, presidente di Assiom Forex, l'associazione degli operatori dei mercati finanziari italiani, ha detto di aspettarsi un 2027 pieno di incertezze, prima di tutto geopolitiche, ma ha confermato un «moderato ottimismo» per investitori e mercati nei prossimi dodici mesi, a patto di gestire i risparmi in modo attento.\n\nSecondo Mocio l'economia italiana ha retto nel 2026, con una crescita del prodotto interno lordo intorno all'1 per cento, e continuerà a crescere nel 2027, come il resto dell'eurozona: i timori di recessione non si sono avverati. Il suo scenario prevede un'inflazione in calo e una Banca centrale europea più «colomba», cioè meno propensa ad alzare i tassi, con il nuovo presidente designato Pablo Hernández de Cos, che prenderà il posto di Christine Lagarde. Per dicembre Mocio prevede comunque un aumento dei tassi, forse seguito da un altro; altri analisti, ricorda, ne stimano tre.\n\nTra i rischi principali Mocio indica le elezioni presidenziali francesi: un governo ostile all'Europa e ai mercati potrebbe provocare forti turbolenze. Nel 2027 gli Stati dell'eurozona dovranno inoltre collocare molti titoli di Stato, anche perché la Bce riduce i suoi acquisti: Assiom stima emissioni lorde per circa 1.500 miliardi di euro e nette per circa 500. Sull'intelligenza artificiale Mocio esclude il rischio di una bolla: prevede una correzione delle quotazioni, senza conseguenze per le banche.\n\nIl congresso annuale di Assiom Forex si terrà a Roma il 19 e 20 febbraio 2027, con l'intervento del governatore della Banca d'Italia Fabio Panetta.",
+          "perche": "Perché conta: le previsioni sui tassi della Bce e sui titoli di Stato riguardano direttamente mutui, risparmi e il costo del debito pubblico italiano.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/mocio-assiom-forex-2027-incerto-ma-pil-in-crescita-e-bce-colomba_07d66823-56ec-4f94-9d18-4e20b73f3cbd.html"
+            }
+          ],
+          "parole": [
+            "Assiom Forex",
+            "Bce",
+            "tassi",
+            "Pil",
+            "titoli di Stato",
+            "mercati"
+          ]
+        }
+      ]
+    },
+    "tech": {
+      "articoli": [
+        {
+          "titolo": "Nvidia, Huang alla Camera americana: 138 volte «non ricordo» e 122 «non so»",
+          "testo": "È stata diffusa venerdì 5 dicembre la trascrizione dell'audizione a porte chiuse di Jensen Huang, fondatore e amministratore delegato di Nvidia, l'azienda che produce i chip più usati per l'intelligenza artificiale, davanti alla commissione Esteri e alla commissione speciale sulla Cina della Camera degli Stati Uniti. L'audizione si era svolta martedì ed era durata quasi 12 ore. Huang non ha risposto a più di 250 domande: ha detto «non ricordo» 138 volte e «non so» 122. Un deputato gli ha chiesto se avesse problemi di memoria.\n\nHuang è al centro di uno scandalo per la sua relazione con Alice Huang, che secondo l'intelligence americana sarebbe una spia cinese. Lei era dirigente di Megaspeed, un'azienda di Singapore che comprava grandi quantità di chip Nvidia ed è indagata per averne spediti illegalmente in Cina. Nell'audizione Huang ha detto che la relazione era diventata personale nella seconda metà del 2024 per sua iniziativa, che si sono incontrati anche in Cina, e che a maggio l'ha rivista in un hotel di Pechino dopo aver accompagnato Donald Trump nel viaggio di Stato da Xi Jinping. Ha ammesso di aver lasciato computer e telefono incustoditi durante quegli incontri e di non aver informato né l'azienda né le autorità, come avrebbe dovuto fare per il suo nulla osta di sicurezza. Ha interrotto i rapporti a metà 2026, su consiglio dei legali.\n\nDeputati di entrambi i partiti si sono detti increduli per la vaghezza delle risposte su temi di sicurezza nazionale. Giovedì Huang era stato interrogato anche al Senato. La settimana prossima sarà sentito dalla commissione Intelligence della Camera, e il 17 dicembre toccherà al segretario al Commercio Howard Lutnick.",
+          "perche": "Perché conta: Nvidia è l'azienda chiave dell'intelligenza artificiale e lo scandalo mette in discussione i controlli sull'esportazione dei chip più avanzati verso la Cina.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/huang-ha-detto-138-volte-non-ricordo-e-122-non-so-nellaudizione-a-porte_312cd0b1-62f9-49f0-b8ad-030c8851d5a2.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/05/jensen-huang-nvidia-audizione-camera-non-ricordo/"
+            }
+          ],
+          "parole": [
+            "Nvidia",
+            "Jensen Huang",
+            "Alice Huang",
+            "Megaspeed",
+            "chip",
+            "Cina",
+            "Congresso"
+          ]
+        },
+        {
+          "titolo": "I premi Nobel per la pace chiedono di fermare l'intelligenza artificiale senza regole",
+          "testo": "Il 4 dicembre, all'Auditorium della Conciliazione di Roma, si è chiusa la ventesima edizione del Vertice mondiale dei premi Nobel per la pace, con una dichiarazione finale dedicata in gran parte ai rischi dell'intelligenza artificiale. L'ha letta Ira Helfand, dell'associazione internazionale dei medici contro la guerra nucleare, premiata con il Nobel nel 1985. All'incontro hanno partecipato oltre 3.000 persone, tra cui 1.500 giovani.\n\nLa richiesta principale è fermare subito lo sviluppo e l'uso delle tecnologie più avanzate, in particolare dei sistemi capaci di migliorarsi da soli, finché un ente indipendente non ne abbia dimostrato la sicurezza: prima le prove, poi l'uso. La dichiarazione chiede anche di smettere di usare l'IA in guerra e per sorvegliare la popolazione, e di vietare con regole vincolanti le armi che decidono da sole di uccidere senza un controllo umano reale.\n\nI firmatari chiedono un trattato delle Nazioni Unite con prove di sicurezza indipendenti, sistemi tenuti isolati da Internet durante lo sviluppo, limiti alle loro capacità e un'agenzia internazionale con poteri di controllo. Chiedono poi di vietare l'uso dell'IA nei sistemi di comando delle armi nucleari e per sviluppare armi biologiche, e di finanziare grandi programmi pubblici di ricerca sulla sicurezza, sul modello del CERN. Il testo osserva che oggi nessuno è in grado di fornire le prove di sicurezza richieste e che i sistemi più potenti sono in mano a poche aziende private.\n\nLa dichiarazione non ha valore vincolante e l'ANSA non riporta reazioni di governi o aziende.",
+          "perche": "Perché conta: è un appello autorevole che si aggiunge alle pressioni per regole internazionali sull'IA, proprio mentre governi e aziende discutono dei rischi dei nuovi modelli.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/04/la-dichiarazione-dei-nobel-per-la-pace-stop-allia-senza-regole_5b46812e-7857-4a10-985e-a15ec3930b3f.html"
+            }
+          ],
+          "parole": [
+            "intelligenza artificiale",
+            "premi Nobel per la pace",
+            "Roma",
+            "armi autonome",
+            "Onu",
+            "sicurezza"
+          ]
+        },
+        {
+          "titolo": "La Camera dei deputati dà ai parlamentari un manuale sull'uso dell'intelligenza artificiale",
+          "testo": "La Camera dei deputati ha preparato un manuale di 56 pagine per aiutare i deputati e i loro uffici a usare l'intelligenza artificiale senza correre rischi. Le linee guida sono state adottate il 12 novembre dal comitato che vigila sull'attività di documentazione della Camera e sono state presentate il 5 dicembre con una lettera del presidente Lorenzo Fontana e della vicepresidente Anna Ascani. Fontana ha rivendicato il ruolo di apripista di Montecitorio rispetto ad altri parlamenti.\n\nIl testo mette in guardia soprattutto dalle «allucinazioni», le risposte inventate che i programmi di IA possono dare con sicurezza. Gli esempi sono concreti: citazioni mai pronunciate da usare in Aula, sentenze inesistenti per sostenere un emendamento, statistiche di fantasia, leggi già cambiate, studi attribuiti a persone che non li hanno scritti. Ricorda anche che questi strumenti tendono ad assecondare le convinzioni di chi li usa.\n\nSul fronte della sicurezza informatica, il manuale raccomanda di non affidare a chatbot poco sicuri bozze di atti non ancora presentati o informazioni riservate. Le «cinque regole d'oro» sono: mantenere il controllo umano, proteggere le informazioni, verificare le fonti, essere trasparenti dichiarando quando l'IA ha contribuito a un testo pubblico, e scegliere strumenti adatti. Dall'Assemblea nazionale francese riprende il principio di rinunciare all'IA quando non si possono proteggere i dati o controllare le risposte. Il manuale non introduce nuovi obblighi.\n\nLa Camera ha già strumenti propri, come Norma per orientarsi tra le leggi e un sistema per scrivere emendamenti. Giulia Pastorella, vicepresidente di Azione, ha giudicato il manuale «molto basico».",
+          "perche": "Perché conta: l'IA entra anche nel lavoro di chi scrive le leggi, e gli errori di questi strumenti potrebbero finire nei testi che riguardano tutti.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/05/rischi-cyber-e-allucinazioni-il-manuale-ia-per-i-deputati_a7b75518-ac39-44a6-af59-9cad24c5ae8e.html"
+            }
+          ],
+          "parole": [
+            "intelligenza artificiale",
+            "Camera dei deputati",
+            "allucinazioni",
+            "Lorenzo Fontana",
+            "Anna Ascani",
+            "linee guida"
+          ]
+        }
+      ]
+    },
+    "clima": {
+      "articoli": [
+        {
+          "titolo": "Per l'Agenzia internazionale dell'energia la crisi di Hormuz sta accelerando il passaggio all'elettricità",
+          "testo": "Nel suo rapporto annuale sul futuro dell'energia, il World Energy Outlook 2026, l'Agenzia internazionale dell'energia (IEA) definisce la crisi dello Stretto di Hormuz «il più grande shock energetico della storia». Secondo il direttore Fatih Birol, però, la crisi sta dando una spinta fortissima all'elettrificazione: molti paesi ora vedono l'elettricità prodotta in casa come un modo per difendersi dalla dipendenza da petrolio e gas importati. Da febbraio 25 governi hanno annunciato nuove misure in questo senso e le vendite di auto elettriche sono cresciute in fretta quasi ovunque. Carbon Brief ha analizzato il rapporto.\n\nLa domanda di elettricità cresce circa il doppio dei consumi totali di energia e la produzione mondiale aumenterà di circa un terzo entro il 2035 in tutti gli scenari. Nel 2026, per la prima volta, l'energia usata per rinfrescare supererà quella per riscaldare. Nello scenario basato sulle politiche già annunciate, le rinnovabili superano tutte le altre fonti nei primi anni Quaranta, il carbone tocca il picco quest'anno e poi cala, il petrolio resta più o meno stabile fino al 2030 e il gas cresce di circa il 10 per cento fino al 2035.\n\nL'IEA stima che i paesi esportatori di petrolio e gas abbiano incassato nel 2026 circa 700 miliardi di dollari in più, e che l'elettrificazione potrebbe far risparmiare ai paesi importatori, dove vive il 75 per cento della popolazione mondiale, circa 400 miliardi l'anno entro il 2035. Avverte però che senza reti e catene di fornitura dei minerali critici i rischi si sposterebbero invece di ridursi.\n\nSul clima il quadro resta grave: con le politiche attuali la temperatura salirebbe di 2,5-2,9 gradi entro il 2100, e superare per alcuni decenni il limite di 1,5 gradi è ormai, secondo l'IEA, inevitabile.",
+          "perche": "Perché conta: l'Italia importa quasi tutto il gas e il petrolio che usa, e l'IEA indica nell'elettricità prodotta in casa la strada per pagare meno e dipendere meno dalle crisi lontane.",
+          "fonti": [
+            {
+              "nome": "Carbon Brief",
+              "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification"
+            }
+          ],
+          "parole": [
+            "IEA",
+            "World Energy Outlook",
+            "elettrificazione",
+            "Hormuz",
+            "rinnovabili",
+            "Fatih Birol"
+          ]
+        },
+        {
+          "titolo": "Studio: il cambiamento climatico ha reso il «super El Niño» 6,5 volte più probabile",
+          "testo": "Una ricerca pubblicata sulla rivista Environmental Research Letters, guidata da Aditya Sengupta dell'Università di Melbourne e raccontata da Carbon Brief, stima che il riscaldamento globale abbia reso 6,5 volte più probabile l'El Niño eccezionale di quest'anno e lo abbia reso più forte di 0,61 gradi. El Niño è il riscaldamento periodico delle acque del Pacifico tropicale che cambia il clima in mezzo mondo; secondo le previsioni quello del 2026-27 raggiungerà un picco di 3,23 gradi sull'indice usato dagli scienziati, il valore più alto mai registrato. Il record precedente, del 2015-16, era poco sotto i 2,5 gradi.\n\nI ricercatori hanno confrontato il mondo di oggi con uno simulato senza riscaldamento causato dall'uomo, usando 18 modelli climatici fatti girare centinaia di volte. Tra un modello e l'altro l'aumento di probabilità va da 3,2 a 17,8 volte, un intervallo che lo stesso autore definisce molto ampio. È un'analisi statistica: dice quanto cambiano le probabilità, non spiega il meccanismo fisico.\n\nGli esperti esterni sono divisi. Wenju Cai, dell'ente di ricerca australiano CSIRO, giudica il metodo solido e ritiene ormai accettato che El Niño diventi più frequente e intenso con il riscaldamento. Nicholas Leach, dell'Università di Oxford, invita alla cautela: le osservazioni mostrano che il Pacifico tropicale tende verso La Niña, l'opposto di quanto indicano quasi tutti i modelli, e le conclusioni gli sembrano troppo sicure. Michael Tippett, della Columbia University, preferirebbe studiare l'evento reale invece delle previsioni.\n\nQuesto El Niño ha già alimentato incendi in Indonesia e tifoni nel Pacifico, e contribuirà a temperature mondiali record nel 2026 e nel 2027.",
+          "perche": "Perché conta: se il riscaldamento rende più forti gli El Niño, ondate di calore, siccità e alluvioni legate a questo fenomeno diventeranno più frequenti, con effetti anche sui prezzi del cibo.",
+          "fonti": [
+            {
+              "nome": "Carbon Brief",
+              "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
+            }
+          ],
+          "parole": [
+            "El Niño",
+            "cambiamento climatico",
+            "Pacifico",
+            "attribuzione",
+            "temperature record"
+          ]
+        },
+        {
+          "titolo": "Stati Uniti, sospeso il progetto di una diga vicino al parco nazionale di Zion",
+          "testo": "L'agenzia federale americana per la conservazione delle risorse naturali (NRCS) ha ritirato la valutazione d'impatto ambientale di una diga che dovrebbe sorgere sul ramo orientale del fiume Virgin, nello Utah, circa 30 chilometri a monte del parco nazionale di Zion. Il progetto era vicino all'approvazione finale e doveva ricevere quasi 25 milioni di dollari di fondi federali. Dopo un mese di osservazioni del pubblico, l'agenzia ha deciso che servono nuove analisi ambientali ed economiche. Lo racconta Inside Climate News.\n\nIl progetto prevede una diga in terra lunga circa 580 metri e alta 27, che deriverebbe dal fiume circa 7,4 milioni di metri cubi d'acqua. È promosso da due consorzi idrici locali ed era stato presentato nel 2020 come un'opera per l'agricoltura. I critici sostengono che servirebbe soprattutto a nuovi quartieri e attività, cioè agli interessi dei costruttori più che degli agricoltori. Ci sono anche dubbi tecnici: la diga è classificata ad alto rischio, perché in caso di rottura potrebbe allagare fino a circa 1.600 ettari, e una valutazione precedente stimava da 10 a 15 possibili morti; inoltre non è chiaro se l'invaso potrebbe davvero riempirsi.\n\nIl contesto è quello di una siccità che dura da oltre vent'anni nel bacino del fiume Colorado: il lago Mead, il grande serbatoio che rifornisce mezzo Ovest americano, è pieno per circa un quarto. Gli ambientalisti hanno accolto con favore la decisione; il consorzio della contea di Washington dice che il progetto non cambia e che la valutazione riprenderà. Pochi giorni dopo Trump ha firmato la nuova legge sui permessi, che riduce i controlli ambientali sulle grandi opere.",
+          "perche": "Perché conta: mostra il conflitto, sempre più comune anche in Italia, tra il bisogno di trattenere acqua nei periodi di siccità e i rischi e i costi ambientali delle nuove dighe.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/05122026/utah-cove-reservoir-dam-project-paused/"
+            }
+          ],
+          "parole": [
+            "Utah",
+            "diga",
+            "parco di Zion",
+            "siccità",
+            "fiume Colorado",
+            "acqua"
+          ]
+        }
+      ]
+    }
+  }
+}
