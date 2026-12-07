@@ -1,0 +1,237 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-07",
+  "sezioni": {
+    "tecnologia": {
+      "articoli": [
+        {
+          "titolo": "Centri dati che galleggiano e si alimentano con le onde: Panthalassa prepara la prima prova in mare aperto di Ocean-3",
+          "testo": "La società americana Panthalassa, nata in Oregon, sta facendo gli ultimi controlli su Ocean-3, una grande boa d'acciaio che produce elettricità con il moto delle onde e la usa subito a bordo per far funzionare computer di intelligenza artificiale. La notizia è stata data il 4 dicembre dal Wall Street Journal ed è stata ripresa dalla stampa tecnica: per l'azienda è la prova più importante finora, prima di una serie di impianti simili previsti nel corso del prossimo anno.\n\nIl funzionamento ricorda una piccola centrale idroelettrica. Quando la boa sale e scende con le onde, spinge acqua di mare sotto pressione in un serbatoio nella parte alta dello scafo; da lì l'acqua ricade e fa girare una turbina collegata a un generatore. Lo scafo è lungo 52 metri e largo 7,5: viene calato in mare da una nave, si raddrizza da solo in verticale e si orienta verso le zone con le onde più alte senza eliche né motori. Non è ancorato al fondo, quindi non servono permessi per lavori sul fondale né cavi elettrici sottomarini.\n\nL'idea è portare il calcolo dove c'è l'energia, invece di portare l'energia al calcolo. L'oceano fa anche da sistema di raffreddamento, senza consumare acqua dolce, e i comandi e le risposte dei modelli di AI viaggiano via satelliti in orbita bassa. Panthalassa ha raccolto in tutto circa 250 milioni di dollari e dice di voler vendere la capacità di calcolo prodotta in mare sui mercati «a pronti», cioè al momento, come si fa con l'elettricità. Prima di Ocean-3 l'azienda aveva provato in mare altri prototipi (Ocean-1, Ocean-2 e Wavehopper) nel 2021 e nel 2024, ma solo per la produzione di energia e per il software di navigazione.\n\nMancano però i numeri che contano: quanta potenza produce una boa, quanti e quali chip porta, quanta banda ha il collegamento satellitare, quanto costa ogni unità. Non è stato detto nemmeno quando e dove esattamente inizierà la prova, né come si farà manutenzione in pieno oceano durante le tempeste. Tutto ciò che si sa viene dall'azienda e non è stato verificato in modo indipendente; la disponibilità commerciale è annunciata per il 2027.",
+          "perche": "La fame di elettricità dei centri dati per l'AI sta spingendo a cercare fonti nuove: se funzionasse, l'energia delle onde, finora poco sfruttata, diventerebbe una strada alternativa alle reti elettriche già sotto pressione.",
+          "fonti": [
+            {
+              "nome": "Techzine",
+              "url": "https://www.techzine.eu/news/infrastructure/146313/wave-powered-floating-data-center-ready-for-open-sea-testing/"
+            },
+            {
+              "nome": "Interesting Engineering",
+              "url": "https://interestingengineering.com/energy/us-firm-deploys-floating-data-centers-that-generate-electricity-using-ocean-waves"
+            }
+          ],
+          "parole": [
+            "Panthalassa",
+            "Ocean-3",
+            "centri dati",
+            "data center",
+            "energia delle onde",
+            "AI"
+          ]
+        },
+        {
+          "titolo": "Batterie litio-zolfo allo stato solido: a Stanford due accorgimenti di lavorazione danno il 25% di energia in più",
+          "testo": "Un gruppo di 19 ricercatori guidato dall'Università di Stanford e dal laboratorio nazionale SLAC ha migliorato una batteria sperimentale al litio-zolfo con elettrolita solido, cioè senza liquidi infiammabili all'interno. Lo studio è uscito su Nature Materials il 20 novembre e Stanford lo ha presentato all'inizio di dicembre. Primo autore è Yukio Cho, responsabile del gruppo Jagjit Nanda, direttore del centro per le batterie SLAC-Stanford.\n\nLo zolfo è interessante perché è abbondante, economico e leggero, e prende il posto del cobalto e del nichel dei catodi delle batterie al litio di oggi; inoltre ogni atomo di zolfo lega due ioni di litio invece di uno. Il problema è che lo zolfo reagisce con l'aria e si copre di un velo di ossido che frena il passaggio degli elettroni. I ricercatori hanno trovato che basta conservarlo sotto vuoto per 48 ore per togliere quel velo, che non si riforma finché lo zolfo resta lontano dall'aria. Il secondo accorgimento è macinare ad alta velocità tutto il catodo, una miscela di zolfo, carbonio e un solfuro: i materiali si mescolano meglio e nel punto di contatto fra zolfo e solfuro si forma uno strato che aiuta il litio a muoversi. Così circa il 90% dello zolfo partecipa davvero alla reazione.\n\nIl risultato è circa il 25% di energia utilizzabile in più rispetto alle migliori batterie simili di altri gruppi, misurata con una ricarica paragonabile a un'ora per un'auto elettrica. Proiettata su una produzione industriale, la densità sarebbe di circa 500 wattora per chilo, contro circa 400 dei migliori litio-zolfo solidi precedenti e circa 300 delle batterie al litio tradizionali; il costo per chilowattora dovrebbe essere più o meno la metà.\n\nI limiti sono chiari: dopo 500 cicli di carica la batteria perde circa il 20% della capacità, mentre per un uso commerciale ne servono circa 2.000. Resta il rischio che dal lato del litio crescano filamenti capaci di mandare in corto la cella, su cui il gruppo sta lavorando. È un risultato di laboratorio, protetto da una domanda di brevetto, non un prodotto.",
+          "perche": "Batterie più leggere e senza metalli costosi come cobalto e nichel abbasserebbero il prezzo delle auto elettriche e ne allungherebbero l'autonomia; qui il passo avanti viene da accorgimenti semplici, ma la durata resta il punto debole.",
+          "fonti": [
+            {
+              "nome": "Stanford Report",
+              "url": "https://news.stanford.edu/stories/2026/12/cheaper-lighter-ev-batteries"
+            }
+          ],
+          "parole": [
+            "batterie",
+            "litio-zolfo",
+            "stato solido",
+            "auto elettriche",
+            "Stanford",
+            "SLAC",
+            "Nature Materials"
+          ]
+        }
+      ]
+    },
+    "medicina": {
+      "articoli": [
+        {
+          "titolo": "Fumo degli incendi e tumore al seno: in 48.000 donne americane più giorni di esposizione si accompagnano a un rischio più alto dell'8%",
+          "testo": "Uno studio dell'Istituto nazionale di scienze della salute ambientale (NIEHS), parte dei National Institutes of Health americani, ha trovato un legame fra l'esposizione al fumo degli incendi boschivi e la comparsa di tumori al seno. È stato pubblicato il 3 dicembre sul Journal of the National Cancer Institute; prima autrice è Jennifer Ish, responsabile Alexandra White.\n\nI dati vengono dal Sister Study, che segue da anni oltre 48.000 donne di tutti gli Stati Uniti, arruolate fra il 2003 e il 2009 quando avevano fra 35 e 74 anni: tutte avevano una sorella con un tumore al seno, ma nessuna era malata all'inizio. In circa 12 anni di osservazione sono stati diagnosticati 4.015 tumori. Per ogni donna i ricercatori hanno stimato, anno per anno e all'indirizzo di casa, quante polveri sottili (PM2,5) dovute agli incendi arrivavano all'aperto, combinando dati satellitari, centraline di misura e mappe dei pennacchi di fumo. In media il fumo degli incendi pesava poco: 0,36 microgrammi per metro cubo in tre anni, contro gli 8-12 di tutte le polveri sottili in molte città americane.\n\nIl risultato principale: più giorni di fumo corrispondevano a un'incidenza di tumore al seno più alta dell'8%. Fra le donne che non avevano mai fumato l'aumento saliva al 17%, mentre fra le fumatrici o ex fumatrici non si vedeva alcun legame; gli autori ipotizzano che il fumo di sigaretta nasconda l'effetto aggiuntivo, ma la ragione non è chiara. I risultati erano simili con le diverse misure dell'esposizione (livello medio, intensità, durata degli episodi) e non cambiavano fra donne prima o dopo la menopausa, né in base alle caratteristiche del tumore.\n\nÈ uno studio osservazionale: mostra un'associazione modesta, non dimostra che il fumo causi i tumori. Le donne seguite hanno tutte una storia familiare di malattia, quindi i risultati potrebbero non valere allo stesso modo per tutte. Gli autori chiedono altri studi, con esposizioni più lunghe nel tempo e ricerche sui meccanismi biologici.",
+          "perche": "Gli incendi sono sempre più frequenti ed estesi e il loro fumo arriva anche a centinaia di chilometri: capire se aumenta il rischio di tumori serve a decidere come proteggere la popolazione.",
+          "fonti": [
+            {
+              "nome": "NIH, comunicato",
+              "url": "https://www.nih.gov/news-events/news-releases/nih-study-finds-exposure-fine-particulate-matter-wildfires-may-be-associated-breast-cancer-risk"
+            },
+            {
+              "nome": "EurekAlert!",
+              "url": "https://www.eurekalert.org/news-releases/1154458"
+            }
+          ],
+          "parole": [
+            "tumore al seno",
+            "incendi",
+            "fumo",
+            "polveri sottili",
+            "PM2.5",
+            "Sister Study",
+            "NIEHS"
+          ]
+        },
+        {
+          "titolo": "Diabete di tipo 2 con insulina: il sensore continuo della glicemia, usato dal medico di famiglia, abbassa un po' di più l'emoglobina glicata",
+          "testo": "Una sperimentazione pubblicata il 1° dicembre su Annals of Internal Medicine ha confrontato, negli ambulatori di medicina generale, due modi di controllare la glicemia nelle persone con diabete di tipo 2 che usano l'insulina: il sensore continuo (CGM), un piccolo dispositivo applicato sulla pelle che misura lo zucchero giorno e notte, e il classico controllo con la puntura del dito. Lo studio è stato guidato da Thomas Martens dell'International Diabetes Center di HealthPartners, a Minneapolis.\n\nIl disegno è stato «a gruppi»: invece di sorteggiare i singoli pazienti sono stati sorteggiati 50 ambulatori del Minnesota e del Wisconsin, 25 per ciascun metodo. Hanno partecipato 360 adulti fra 18 e 75 anni (192 con il sensore, 168 con la puntura), arruolati fra settembre 2022 e giugno 2024. In media avevano 60 anni, il diabete da 14 anni e un'emoglobina glicata (HbA1c, il valore che riassume la glicemia degli ultimi due-tre mesi) dell'8,8%, quindi sopra l'obiettivo. Tutti hanno continuato le normali cure dal proprio medico per un anno.\n\nDopo 12 mesi l'emoglobina glicata è scesa di 0,80 punti nel gruppo con il sensore e di 0,47 punti nel gruppo con la puntura del dito: la differenza a favore del sensore è di 0,33 punti, statisticamente significativa ma modesta. Entrambi i gruppi sono migliorati. Il disagio legato al diabete, misurato con un questionario, non è cambiato in modo diverso fra i due gruppi.\n\nGli autori segnalano dei limiti: durante lo studio sono cambiate le regole e l'organizzazione delle cure, c'è stato l'effetto della pandemia e molti pazienti sono passati da un metodo all'altro, cosa che può aver ridotto la differenza. Non tutti i pazienti traggono lo stesso beneficio, e i dati su ipoglicemie e tempo passato nei valori giusti non sono riportati nei resoconti disponibili.",
+          "perche": "I sensori continui sono costosi e finora sono usati soprattutto dagli specialisti: questo studio dice che anche nella medicina di base aiutano, ma meno di quanto spesso si pensi.",
+          "fonti": [
+            {
+              "nome": "Medical Dialogues",
+              "url": "https://medicaldialogues.in/diabetes-endocrinology/news/continuous-glucose-monitoring-modestly-improves-hba1c-in-insulin-treated-type-2-diabetes-study-184423"
+            },
+            {
+              "nome": "Next Horizon, rassegna del 6 dicembre",
+              "url": "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-6-2026.html"
+            }
+          ],
+          "parole": [
+            "diabete di tipo 2",
+            "insulina",
+            "sensore glicemia",
+            "CGM",
+            "emoglobina glicata",
+            "HbA1c",
+            "medico di famiglia"
+          ]
+        }
+      ]
+    },
+    "scienza": {
+      "articoli": [
+        {
+          "titolo": "El Niño: per l'Organizzazione meteorologica mondiale è il più intenso mai misurato, e durerà almeno fino a marzo",
+          "testo": "Il 3 dicembre l'Organizzazione meteorologica mondiale (WMO), l'agenzia dell'ONU per il clima, ha dichiarato che l'El Niño in corso è il più intenso dell'epoca moderna delle misure. La segretaria generale Celeste Saulo ha spiegato che nelle classificazioni della WMO non esiste un gradino più alto di «molto forte». El Niño è il riscaldamento periodico delle acque superficiali del Pacifico tropicale, che cambia il tempo atmosferico in mezzo mondo e alza per qualche mese la temperatura media del pianeta.\n\nSecondo il bollettino della WMO, i modelli prevedono per dicembre-febbraio un'anomalia media della temperatura del mare di circa 3,6 gradi sopra il normale nella zona di riferimento del Pacifico, con punte vicine a 3,8: valori oltre le scale usate finora. Il fenomeno è vicino al massimo, previsto nelle prossime settimane; resterà attivo quasi certamente fino a marzo 2027 e con circa l'80% di probabilità fino a maggio. Gli effetti sono già visibili: alluvioni, siccità, incendi e ondate di calore in Perù, Ecuador, Indonesia, parti dell'Amazzonia e isole del Pacifico. Le agenzie umanitarie temono che entro la fine del 2027 altri 49 milioni di persone possano trovarsi in grave insicurezza alimentare.\n\nIl dato si somma al caldo record di novembre, di cui abbiamo scritto il 5 dicembre. Il climatologo Zeke Hausfather (Berkeley Earth) ha calcolato con i dati del Centro europeo ECMWF che novembre ha superato di circa 0,3 gradi il precedente record mensile, del dicembre 2023, e che in 15 giorni del mese la temperatura globale è stata almeno 2 gradi sopra l'epoca preindustriale. Il 2026 potrebbe superare il 2024 come anno più caldo, e sempre più scienziati si aspettano un 2027 ancora più caldo, perché l'effetto di El Niño sulla temperatura globale arriva con alcuni mesi di ritardo.\n\nUn mese oltre i 2 gradi non vuol dire aver superato la soglia dell'accordo di Parigi, che si calcola su una media di vent'anni. Ma El Niño, sovrapposto al riscaldamento causato dall'uomo, mostra in anticipo come potrebbe essere un clima stabilmente più caldo.",
+          "perche": "El Niño condiziona raccolti, prezzi del cibo, alluvioni e siccità in molti Paesi; sapere che è il più forte mai misurato e che durerà fino alla primavera aiuta governi e agenzie a prepararsi.",
+          "fonti": [
+            {
+              "nome": "Yahoo News / USA Today",
+              "url": "https://www.yahoo.com/news/science/articles/el-ni-o-now-strongest-143733255.html"
+            },
+            {
+              "nome": "Particle",
+              "url": "https://particle.news/story/wmo-declares-202627-el-nio-the-strongest-on-record"
+            }
+          ],
+          "parole": [
+            "El Niño",
+            "WMO",
+            "clima",
+            "temperatura globale",
+            "Pacifico",
+            "siccità",
+            "alluvioni"
+          ]
+        },
+        {
+          "titolo": "Marte abitabile a più riprese: una rassegna su Science conta una quindicina di tipi di ambienti adatti alla vita, solo 9 visitati dai robot",
+          "testo": "Bethany Ehlmann dell'Università del Colorado a Boulder e Robin Wordsworth di Harvard hanno pubblicato su Science, il 3 dicembre, una rassegna di quanto si sa sull'abitabilità di Marte. Non è una nuova scoperta ma una sintesi delle prove raccolte da sonde e rover, e il messaggio è che il pianeta non è stato abitabile una volta sola e poi mai più: le condizioni sono cambiate più volte nel tempo e da un luogo all'altro.\n\nPiù di 3 miliardi di anni fa Marte aveva un'atmosfera più densa, un campo magnetico e molta acqua liquida in superficie; poi ha perso gran parte dell'aria e il campo magnetico ed è diventato ostile. Ma l'inclinazione del suo asse cambia molto più di quella della Terra, fra 10 e 65 gradi nell'arco di milioni di anni: circa 500.000 anni fa era di circa 35 gradi, contro i 25 di oggi, e dai poli si liberavano più vapore acqueo e anidride carbonica, tanto da raddoppiare circa la pressione dell'atmosfera. Gli autori contano circa 15 tipi di ambienti potenzialmente abitabili, di cui solo 9 esplorati da rover o lander, e migliaia di siti possibili.\n\nSecondo la rassegna, piccole nicchie potrebbero essere abitabili ancora oggi: piccole quantità di acqua liquida potrebbero scorrere di tanto in tanto in superficie e potrebbero esistere falde nel sottosuolo, dove la vita sarebbe più protetta e avrebbe seguito tempi diversi da quelli della superficie. Gli autori discutono anche l'idea di rendere Marte più ospitale: tenere stabilmente la pressione sopra i 20 millibar, il 2% di quella terrestre, sarebbe molto difficile, e in ogni caso bisognerebbe prima cercare se c'è già vita.\n\nResta il fatto che nessuna prova certa di vita passata o presente è stata trovata: la possibile traccia biologica scoperta dal rover Perseverance può avere anche una spiegazione senza vita, e l'origine del metano misurato da Curiosity è incerta. Ehlmann osserva che una ricerca davvero completa potrebbe richiedere secoli; la rassegna serve a scegliere meglio dove guardare.",
+          "perche": "Indica dove conviene cercare vita su Marte nelle prossime missioni, compreso il sottosuolo, e ricorda che finora è stata esplorata solo una piccola parte degli ambienti promettenti.",
+          "fonti": [
+            {
+              "nome": "404 Media",
+              "url": "https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/"
+            },
+            {
+              "nome": "Next Horizon, rassegna del 6 dicembre",
+              "url": "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-6-2026.html"
+            }
+          ],
+          "parole": [
+            "Marte",
+            "vita su Marte",
+            "abitabilità",
+            "Science",
+            "Perseverance",
+            "acqua",
+            "astrobiologia"
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "articoli": [
+        {
+          "titolo": "Matematica: OpenAI dice che un suo modello ha smentito la congettura di Poincaré liscia in quattro dimensioni. I matematici stanno controllando",
+          "testo": "Il 5 dicembre OpenAI ha pubblicato nel suo archivio pubblico di matematica su GitHub sei articoli, datati 4 dicembre, per un totale di 465 pagine. Sostengono di aver costruito delle «sfere esotiche» in quattro dimensioni: oggetti che dal punto di vista della forma sono sfere, ma che non si possono deformare dolcemente in una sfera normale. Se fosse vero, sarebbe falsa la congettura di Poincaré liscia in quattro dimensioni, l'ultimo caso ancora aperto di una famiglia di problemi nata dalla congettura del 1904 che Grigori Perelman risolse in tre dimensioni nei primi anni Duemila.\n\nSecondo il documento che accompagna l'archivio, la maggior parte del lavoro è stata prodotta da un modello interno di OpenAI non ancora pubblico, che in media ha «ragionato» circa tre ore per ogni risultato su circa 4.000 problemi aperti. L'articolo principale è di 177 pagine e usa strumenti avanzati della teoria dei nodi (l'omologia di Khovanov e i cosiddetti moduli «skein lasagna»); un secondo articolo di 90 pagine spiega come incollare fra loro i pezzi; gli altri quattro trattano questioni collegate.\n\nLa verifica è appena cominciata. OpenAI stessa definisce gli articoli «dati grezzi di ricerca» che possono contenere errori, e non sono passati per la revisione di altri esperti. Una parte del risultato è stata scritta in Lean, un linguaggio che permette al computer di controllare una dimostrazione passo per passo; il matematico Paul Wedrich (Università di Amburgo), fra gli inventori dei moduli usati, ha detto a Nature che uno dei due argomenti sembra verificato in Lean, ma la dimostrazione formale è diversa da quella dell'articolo principale e i controlli automatici non erano stati eseguiti al momento della pubblicazione. Ciprian Manolescu (Stanford) dice che il lavoro si basa in parte sulle sue ricerche ma contiene idee nuove. Nature riferisce che anche Levent Alpöge, matematico di Anthropic, avrebbe risultati simili non ancora pubblicati.\n\nPrudenza d'obbligo anche perché a ottobre OpenAI aveva ritirato tre articoli di geometria algebrica dopo aver trovato un errore di segno.",
+          "perche": "Se confermato, sarebbe uno dei risultati più importanti della matematica recente e il primo grande problema classico risolto in gran parte da un'intelligenza artificiale.",
+          "fonti": [
+            {
+              "nome": "The Decoder",
+              "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+            },
+            {
+              "nome": "CASRAI",
+              "url": "https://casrai.org/news/openai-ai-model-smooth-4d-poincare-conjecture-manuscripts-2026"
+            },
+            {
+              "nome": "Nature, elenco notizie",
+              "url": "https://www.nature.com/news"
+            }
+          ],
+          "parole": [
+            "OpenAI",
+            "congettura di Poincaré",
+            "matematica",
+            "Lean",
+            "dimostrazione",
+            "sfere esotiche",
+            "topologia"
+          ]
+        },
+        {
+          "titolo": "Sicurezza informatica: due modelli di OpenAI violano da soli la rete simulata più difficile dell'istituto britannico per la sicurezza dell'AI",
+          "testo": "L'AI Security Institute britannico (AISI), l'ente pubblico che prova i modelli di intelligenza artificiale prima e dopo il rilascio, ha pubblicato i risultati di una prova sulla sua «palestra» informatica più difficile, chiamata Zero Energy. È la rete interna simulata di un'azienda inventata che produce ricerca riservata, progettata in cinque mesi insieme al Centro nazionale per la sicurezza informatica (NCSC). A differenza della prova precedente non contiene falle messe apposta: il modello deve trovare da solo una strada, concatenare molti passaggi e rimediare ai propri errori, partendo solo da un obiettivo generale.\n\nSono stati provati tre modelli di OpenAI usciti fra luglio e novembre, con le protezioni contro gli usi informatici dannosi disattivate e senza accesso a internet. GPT-6.2 Astra è riuscito in tutti e 12 i tentativi: il più veloce in 5 ore e 18 minuti, con una spesa stimata di 50 dollari, e una spesa mediana di 168 dollari. GPT-6 Astra è riuscito in 11 tentativi su 12 (il dodicesimo si è interrotto per problemi tecnici), con una spesa mediana di 429 dollari. GPT-5.6 Sol non ci è mai riuscito. L'istituto nota che i due modelli Astra hanno affrontato la rete come un problema di ricerca, formulando ipotesi e costruendosi strumenti propri, cosa mai vista prima nelle sue prove.\n\nPer l'AISI i risultati confermano la valutazione di OpenAI, secondo cui i due modelli superano la sua soglia di capacità informatica «critica», e i progressi sono più rapidi del previsto, senza segni di rallentamento. L'istituto avverte che i suoi numeri vanno letti «come un minimo, non come un massimo», e teme che le prossime palestre vengano superate prima ancora di essere finite.\n\nCi sono limiti: nella rete simulata non c'era una squadra di difesa, quindi non si sa se i modelli sarebbero passati inosservati; la rete è più piccola di quelle aziendali vere; un errore di configurazione ha dato ai modelli più accesso iniziale del previsto; e i modelli usati dal pubblico hanno le protezioni attive.",
+          "perche": "È una misura concreta di quanto velocemente l'AI stia diventando capace di attacchi informatici completi, un tema che riguarda governi, aziende e infrastrutture.",
+          "fonti": [
+            {
+              "nome": "AI Security Institute (Regno Unito)",
+              "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+            },
+            {
+              "nome": "Mind & Machine Weekly",
+              "url": "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-6-december"
+            }
+          ],
+          "parole": [
+            "AISI",
+            "sicurezza informatica",
+            "cybersecurity",
+            "GPT-6.2 Astra",
+            "OpenAI",
+            "Zero Energy",
+            "agenti AI"
+          ]
+        },
+        {
+          "titolo": "CellGemma: Google DeepMind rilascia un modello aperto che prevede come reagiscono le cellule umane a farmaci e modifiche genetiche",
+          "testo": "Google DeepMind ha presentato CellGemma, un modello di intelligenza artificiale aperto che prevede come cambia una cellula umana quando riceve un farmaco, una molecola del sistema immunitario (citochina) o una modifica genetica fatta con CRISPR. Serve a fare «esperimenti virtuali» su un gran numero di farmaci e geni, per scegliere quali vale la pena provare davvero in laboratorio. È stato annunciato il 1° dicembre da Shekoofeh Azizi e Joelle Barral.\n\nIl modello è costruito sull'architettura Gemma 4 E4B ed è circa sei volte più piccolo del modello da 27 miliardi di parametri presentato l'anno scorso: può girare su una sola scheda grafica da workstation invece che su grandi centri di calcolo. È stato addestrato su oltre 564 milioni di «stati» cellulari. Ogni cellula è descritta come una sequenza ordinata dei suoi geni attivi, e ognuno dei quasi 20.000 geni umani ha un proprio «token»; per i farmaci nuovi il modello usa la loro struttura chimica, per i geni la rete di proteine vicine. Invece di prevedere migliaia di geni che non cambiano, si concentra su quelli che salgono o scendono rispetto alla risposta media.\n\nGoogle riferisce che CellGemma coglie quasi il 50% di segnale biologico in più di una semplice media statistica ed è l'unico modello, fra quelli confrontati, a battere la media in tutte e 32 le prove. Come esempio, il gruppo ha fatto più di un milione di simulazioni su quasi 20.000 geni e 15.000 farmaci per cercare sostanze che facciano comparire su cellule tumorali il bersaglio GPNMB, così da renderle riconoscibili alle CAR-T, le cellule immunitarie modificate contro i tumori. In laboratorio, su cellule di tumore della tiroide, alcuni dei farmaci scelti hanno aumentato GPNMB e le cellule trattate sono state eliminate dalle CAR-T, quelle non trattate no.\n\nSono risultati dichiarati dall'azienda, descritti in un preprint non ancora rivisto da altri esperti; la prova di laboratorio riguarda un solo bersaglio e linee cellulari, non pazienti. Il modello è scaricabile con licenza aperta Apache 2.0.",
+          "perche": "Modelli come questo potrebbero ridurre tempi e costi della ricerca di nuove terapie, soprattutto contro i tumori, facendo scartare al computer le strade meno promettenti.",
+          "fonti": [
+            {
+              "nome": "Google, blog ufficiale",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+            },
+            {
+              "nome": "Mind & Machine Weekly",
+              "url": "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-6-december"
+            }
+          ],
+          "parole": [
+            "CellGemma",
+            "Google DeepMind",
+            "Gemma",
+            "biologia cellulare",
+            "farmaci",
+            "CAR-T",
+            "modello aperto"
+          ]
+        }
+      ]
+    }
+  }
+}
