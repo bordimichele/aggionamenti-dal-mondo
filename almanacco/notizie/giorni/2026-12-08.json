@@ -1,0 +1,441 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-08",
+  "aggiornamenti": [
+    "07:23"
+  ],
+  "sezioni": {
+    "italia": {
+      "articoli": [
+        {
+          "titolo": "Condono edilizio, tensione nella maggioranza: si cerca un testo condiviso entro giovedì",
+          "testo": "Sul condono edilizio la maggioranza non ha ancora trovato un accordo. I partiti stanno esaminando l'ultima bozza preparata dal ministero delle Infrastrutture di Matteo Salvini, che è stata mandata anche agli altri ministeri per un parere. Il ministro della Protezione civile Nello Musumeci ha detto che la proposta ha «alcune criticità» e che i suoi uffici la stanno studiando, ma si è detto sicuro che si arriverà a un testo riscritto e condiviso.\n\nSalvini difende la misura e domenica, intervenendo in tv, ha sostenuto che «non ci sono nuovi condoni»: secondo lui si tratta di dare una risposta, anche negativa, a più di quattro milioni di famiglie che hanno presentato domanda di sanatoria anni fa, in alcuni casi 41 anni fa, e che hanno già pagato. Propone di dare alle amministrazioni da un anno a un anno e mezzo per rispondere. Fratelli d'Italia è più prudente: il relatore Angelo Rossi ha spiegato che si lavora ancora con il ministero perché anche «una virgola» può creare incertezza. Il sottosegretario leghista Claudio Durigon ha detto che non si potrà sanare dove la legge non lo consente.\n\nDall'opposizione Angelo Bonelli (Alleanza Verdi e Sinistra) parla di un «liberi tutti»: secondo lui la formula usata renderebbe sanabili anche abusi in zone con vincoli paesaggistici, archeologici e di rischio idrogeologico, che i tribunali finora avevano escluso.\n\nIl punto più discusso è proprio l'estensione della sanatoria alle zone vincolate. La maggioranza punta a presentare il testo entro giovedì, la scadenza fissata dalla commissione Bilancio della Camera per gli emendamenti di relatori e governo alla manovra.",
+          "perche": "Perché conta: dal testo finale dipende se milioni di vecchie domande di condono verranno chiuse e con quali regole per le zone protette; giovedì si capirà se Lega e Fratelli d'Italia hanno trovato l'intesa.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/tensione-nella-maggioranza-si-cerca-lintesa-sul-condono_ccfeaab6-6029-4d85-af9f-f34640d9bd6e.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/politica/2026/12/07/salvini-non-ci-sono-nuovi-condoni.-dare-risposte-ai-cittadini-e-un-atto-di-civilta_3b79472d-8a01-43b0-a3b6-ce694dd2c471.html"
+            }
+          ],
+          "parole": [
+            "condono edilizio",
+            "manovra",
+            "Salvini",
+            "Musumeci",
+            "Fratelli d'Italia",
+            "Bonelli",
+            "vincoli paesaggistici"
+          ]
+        },
+        {
+          "titolo": "Sanità, il governo dice che i fondi sono a livelli record: crescono sulla carta, non in valore reale",
+          "testo": "Il ministro della Salute Orazio Schillaci ha detto in un'intervista che il Fondo sanitario nazionale è passato da 126 miliardi all'inizio del governo a circa 147 oggi, e che la sanità non ha mai avuto così tante risorse. Il Post ha controllato i numeri: la cifra è vera in euro, ma racconta solo una parte della storia. Il fondo valeva circa 125 miliardi nel 2022 e per il 2027 sono previsti 146,3 miliardi. Però nello stesso periodo i prezzi sono saliti del 19%, mentre il fondo è cresciuto del 17%: per mantenere lo stesso potere d'acquisto del 2022 servirebbero circa 148,75 miliardi. In rapporto alla ricchezza prodotta dal paese, poi, la spesa scende dal 6,3% del PIL nel 2022 al 6,1% nel 2027, con una previsione di 5,9% nel 2029.\n\nNel frattempo gli ospedali pagano di più energia e materiali, e le Regioni devono garantire molte più prestazioni dopo l'aggiornamento dei livelli essenziali di assistenza. Le Regioni avevano chiesto 6,8 miliardi in più rispetto al 2026; nella prima versione della legge di bilancio il governo ne aveva messi meno della metà. Le critiche arrivano anche da Regioni governate dal centrodestra, e sabato medici, infermieri e studenti hanno manifestato a Roma.\n\nIl governo promette di aggiungere soldi durante l'esame della manovra in Parlamento. Secondo fonti della maggioranza citate dall'ANSA, si cercano le coperture per altri 600 milioni: circa 500 per le indennità di medici e infermieri e 100 per la prevenzione. La cifra, indicata da Giorgia Meloni ad Atreju, non è ancora ufficiale e per Il Post resta lontana dalle richieste.",
+          "perche": "Perché conta: dai fondi per la sanità dipendono liste d'attesa, personale e servizi negli ospedali; il dato «record» va letto tenendo conto dell'inflazione.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/07/fondo-sanitario-nazionale-schillaci-regioni-proteste/?homepagePosition=8"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/il-governo-lavora-per-aumentare-la-dote-della-sanita-si-punta-a-600-milioni_bdd660f9-976f-47b7-8b01-914821835d4f.html"
+            }
+          ],
+          "parole": [
+            "sanità",
+            "Fondo sanitario nazionale",
+            "Schillaci",
+            "Regioni",
+            "manovra",
+            "inflazione"
+          ]
+        },
+        {
+          "titolo": "Castel Volturno, il governo vuole un CPR per i migranti in un'area naturale protetta",
+          "testo": "Il governo ha in programma un nuovo Centro di permanenza per il rimpatrio (CPR), cioè una struttura dove vengono trattenuti gli stranieri senza documenti in attesa di essere rimandati nel loro paese, a Castel Volturno, in provincia di Caserta. Sarà da 120 posti e costerà circa 31,4 milioni di euro: a metà ottobre Invitalia ha assegnato l'appalto a un gruppo di imprese guidato da un'azienda pugliese, con un ribasso dai 43 milioni previsti. È uno dei sei nuovi CPR in programma e i lavori dovrebbero finire entro il 2028. Il Post è andato sul posto e ne ha fatto un lungo racconto.\n\nCastel Volturno ha circa 32mila abitanti ed è il comune italiano con la quota più alta di persone arrivate dall'Africa: oltre 6mila stranieri residenti, soprattutto ghanesi e nigeriani, e secondo le stime più prudenti almeno 15mila persone senza documenti. Molti vivono in alcune delle circa 40mila case abusive lungo la costa. È una zona con grande povertà e una forte presenza del clan camorristico dei Casalesi.\n\nIl centro sorgerebbe in un'area pubblica di 630mila metri quadrati, una zona umida protetta dove si fermano gli uccelli migratori; il cosiddetto decreto Cutro permette di non applicare alcune norme ambientali per costruirlo. Il governo considera i CPR uno strumento centrale contro l'immigrazione irregolare. Chi li critica ricorda condizioni di detenzione denunciate più volte e risultati scarsi: secondo un'indagine di ActionAid e Università di Bari, nel 2025 solo un trattenuto su quattro è stato davvero rimpatriato. A ottobre migliaia di persone, con sette vescovi campani e il presidente della Regione Roberto Fico, hanno manifestato contro il progetto; si teme anche che i subappalti finiscano a imprese vicine alla camorra.",
+          "perche": "Perché conta: è uno dei nuovi centri su cui il governo basa la sua politica sui rimpatri, e il caso mostra i dubbi su costi, risultati e luoghi scelti.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/07/castelvolturno-cpr-migranti/?homepagePosition=0"
+            }
+          ],
+          "parole": [
+            "CPR",
+            "Castel Volturno",
+            "migranti",
+            "rimpatri",
+            "Invitalia",
+            "camorra",
+            "decreto Cutro"
+          ]
+        },
+        {
+          "titolo": "Patrimoniale e promesse di spesa: Meloni attacca la sinistra, Conte prende le distanze dalla tassa sui grandi patrimoni",
+          "testo": "Dopo il fine settimana di Atreju, la festa di Fratelli d'Italia, il confronto in vista delle elezioni politiche del 2027 si è spostato sui soldi. Giorgia Meloni ha ripreso sui social un passaggio del suo intervento: secondo lei la sinistra promette «una lunga lista di regali» per circa 30 miliardi di euro, e ha chiesto dove pensi di trovare i soldi, quali tasse voglia aumentare o quali servizi tagliare.\n\nNello stesso giorno il presidente del Movimento 5 Stelle Giuseppe Conte, parlando a Telelombardia, ha detto che la patrimoniale, cioè una tassa sui grandi patrimoni di cui si discute nel centrosinistra, è secondo lui una «formula sbagliata». Ha giudicato «folle» un dibattito concentrato su soglie come 5,4 milioni o 100 milioni di euro di patrimonio, e ha sostenuto che con un governo che secondo lui ha già un record di tasse servirebbe un approccio pragmatico e non ideologico.\n\nAnche il ministro dell'Economia Giancarlo Giorgetti, ad Atreju, ha risposto a una domanda sulla patrimoniale dicendo che il governo non l'ha mai presa in considerazione e che il tema torna periodicamente per poi essere messo da parte. Le posizioni di Conte mostrano che nel centrosinistra, che sta lavorando a un programma comune, la questione delle tasse sulla ricchezza non è affatto chiusa.\n\nLa discussione si intreccia con la manovra in Parlamento, dove la maggioranza cerca ancora soldi per la sanità e un accordo sul condono edilizio.",
+          "perche": "Perché conta: le tasse e il modo di finanziare le promesse saranno uno dei temi principali della campagna per le elezioni del 2027; la patrimoniale divide anche l'opposizione.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/meloni-sinistra-promette-lunga-lista-di-regali-da-30-miliardi.-dove-trovano-i-soldi_872f85ab-a39f-4b53-93cb-4181265bcf25.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/conte-la-patrimoniale-e-una-formula-sbagliata-in-questi-termini-e-follia_c5bea40e-7b26-4eae-bd94-4d4e756e249e.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_3e716bc9-46f5-4748-8ab8-6c7f11101176.html"
+            }
+          ],
+          "parole": [
+            "patrimoniale",
+            "Meloni",
+            "Conte",
+            "Giorgetti",
+            "Atreju",
+            "centrosinistra",
+            "elezioni 2027"
+          ]
+        }
+      ]
+    },
+    "mondo": {
+      "articoli": [
+        {
+          "titolo": "Israele, Eisenkot annuncia un governo di minoranza: voto di fiducia entro la settimana, ma la maggioranza è fragile",
+          "testo": "Gadi Eisenkot, ex capo di stato maggiore dell'esercito e leader del partito Yashar, ha comunicato al presidente Isaac Herzog di avere un accordo per un nuovo governo che sostituirebbe quello di estrema destra di Benjamin Netanyahu. Lunedì il presidente della Knesset, il parlamento israeliano, doveva annunciarlo formalmente: da quel momento Eisenkot ha sette giorni per ottenere la fiducia, e il suo schieramento punta a votare già giovedì. Almeno 24 ore prima dovrà rendere pubblici gli accordi e la lista dei ministri.\n\nI numeri sono stretti. La coalizione riunisce partiti molto diversi: Yashar, i Democratici di centrosinistra, la destra nazionalista di Avigdor Liberman e fuoriusciti dai partiti di Naftali Bennett e Yair Lapid. L'ANSA conta 47 deputati, Il Post 48 su 120. Basta però la maggioranza semplice: decisivo sarà l'appoggio, o almeno l'astensione, del partito ultraortodosso Ebraismo Unito (7 seggi), con cui si tratta, o dei due partiti dei palestinesi israeliani (19 seggi), che secondo l'ANSA non si opporrebbero. Ogni scelta scontenta però una parte della coalizione.\n\nCi sono già dissidenti: il deputato di Yashar Elyasaf Peretz chiede elezioni subito dopo il giuramento, altrimenti voterà contro, e Hili Tropper è incerto. Netanyahu ha invitato con un video i deputati esitanti a non cedere, e il suo Likud accusa Eisenkot di volersi appoggiare a «sostenitori del terrorismo». Il ministro della Difesa uscente Israel Katz ha sostenuto che Eisenkot avrebbe accelerato per evitare un attacco israelo-americano all'Iran: Yashar e l'ufficio di Herzog hanno smentito. Teheran ha fatto sapere che il cambio di governo per lei non cambia nulla.",
+          "perche": "Perché conta: se il voto passa, Netanyahu lascia il governo dopo anni, con effetti sulla guerra in Medio Oriente e sui rapporti con l'Iran; se fallisce, Israele potrebbe tornare a votare.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/lo-speaker-della-knesset-annuncera-oggi-il-nuovo-governo-israeliano-la-fiducia-entro_e5d53e8d-b7b4-4bef-8fd6-3c1a4044e4d0.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/07/eisenkot-israele-governo-coalizione/?homepagePosition=5"
+            }
+          ],
+          "parole": [
+            "Israele",
+            "Eisenkot",
+            "Netanyahu",
+            "Knesset",
+            "voto di fiducia",
+            "Ebraismo Unito"
+          ]
+        },
+        {
+          "titolo": "Germania, oggi in Sassonia-Anhalt il voto che potrebbe dare il governo di uno stato all'estrema destra di AfD",
+          "testo": "Martedì 8 dicembre il parlamento della Sassonia-Anhalt, uno dei sedici stati federati tedeschi, vota per eleggere il nuovo capo del governo regionale. Il candidato di Alternative für Deutschland (AfD), Ulrich Siegmund, ha concrete possibilità di farcela. Sarebbe la prima volta dalla fine del nazismo che l'estrema destra guida uno stato tedesco.\n\nAlle elezioni di settembre AfD ha preso il 43,8% e ha 39 seggi, tre meno della maggioranza assoluta. Tutti gli altri partiti principali hanno escluso di sostenerla, ma il voto è segreto. Siegmund dice di aver convinto alcuni deputati della CDU, il partito di centrodestra del cancelliere Friedrich Merz, a votarlo contro le indicazioni del partito. C'è un precedente: a ottobre AfD ha fatto eleggere il presidente del parlamento regionale grazie ai voti del partito populista BSW e di quattro deputati di altri partiti, quasi certamente della CDU. Il BSW, l'unico disposto a collaborare, ha detto che potrebbe astenersi.\n\nSono previste fino a tre votazioni: nelle prime due serve la maggioranza assoluta, nella terza basta avere più sì che no. Con l'astensione del BSW e senza defezioni finirebbe 39 a 39, un caso che la costituzione regionale non regola: AfD dovrebbe trovare altri voti, oppure si potrebbe tornare alle urne. Il nuovo leader locale della CDU, Sepp Müller, contrario a ogni accordo, sta valutando di far uscire dall'aula tutti i suoi deputati per evitare sorprese. Nella CDU il dibattito è molto aspro: c'è chi vuole continuare a escludere l'estrema destra e chi pensa sia ormai necessario trattare. Una vittoria di AfD sarebbe un duro colpo per Merz.",
+          "perche": "Perché conta: un governo di estrema destra in uno stato tedesco romperebbe il «cordone sanitario» che dura dal dopoguerra e peserebbe sulla politica del paese più grande dell'Unione europea.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/07/sassonia-anhalt-afd-governo-cdu/?homepagePosition=6"
+            }
+          ],
+          "parole": [
+            "Germania",
+            "AfD",
+            "Sassonia-Anhalt",
+            "CDU",
+            "Merz",
+            "Siegmund",
+            "estrema destra"
+          ]
+        },
+        {
+          "titolo": "Ucraina, Rutte: «Putin non risponde al telefono». Il Cremlino: nessun negoziato prima di Capodanno",
+          "testo": "Il segretario generale della NATO Mark Rutte, incontrando la stampa internazionale per la fine dell'anno, ha detto che oggi non ci sono colloqui di pace sull'Ucraina perché i russi «non rispondono al telefono». Ha definito inaccettabili le richieste fatte da Mosca nel 2021, tra cui il ritiro della NATO dai paesi entrati dopo la caduta del Muro di Berlino, e ha detto di prendere molto sul serio la valutazione del direttore della CIA John Ratcliffe: Putin vorrebbe usare l'inverno per piegare l'Ucraina e penserebbe alla diplomazia solo se fallisse. Rutte ha negato divisioni nell'amministrazione Trump, dove secondo la ricostruzione dell'ANSA gli inviati Witkoff e Kushner hanno una linea diversa da Rubio e Ratcliffe.\n\nDal Cremlino il portavoce Dmitry Peskov ha confermato che non sono previsti nuovi incontri tra russi e ucraini prima di Capodanno; l'ultimo, con gli Stati Uniti, si è tenuto il mese scorso ad Abu Dhabi. Domenica sera un aereo del governo americano è atterrato a Mosca ed è ripartito dopo circa un'ora, senza che si sapesse chi c'era a bordo. Mosca sostiene di aver abbattuto 210 droni ucraini in una notte.\n\nIntanto il Wall Street Journal, ripreso dall'ANSA, rivela una bozza del capo del Pentagono Pete Hegseth: se il Congresso non approvasse i fondi entro venerdì 11 dicembre e scattasse il blocco dello Stato (shutdown), verrebbe sospeso ogni aiuto a Kiev, comprese informazioni di intelligence e munizioni, e migliaia di soldati americani lascerebbero l'Europa. Trump ha minacciato lo stesso su Truth. Per ora nessuno dei due partiti minaccia apertamente lo shutdown.",
+          "perche": "Perché conta: la pace resta lontana e l'aiuto americano all'Ucraina, e la presenza militare USA in Europa, potrebbero dipendere da uno scontro sul bilancio a Washington entro venerdì.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/media-aereo-governativo-usa-arriva-a-mosca-e-riparte-dopo-unora_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/topnews/2026/12/08/hegseth-prepara-stop-aiuti-ucraina-e-ritiro-truppe-da-europa-in-caso-di-shutdown_3052c517-e141-483f-9bf9-8cf8f1abbb7d.html"
+            }
+          ],
+          "parole": [
+            "Ucraina",
+            "Russia",
+            "NATO",
+            "Rutte",
+            "Peskov",
+            "Hegseth",
+            "shutdown"
+          ]
+        },
+        {
+          "titolo": "Slovenia, il referendum boccia la legge economica del governo Janša",
+          "testo": "In Slovenia quasi il 59% dei votanti ha detto no, in un referendum, alla cosiddetta «legge d'intervento» per lo sviluppo nazionale, il provvedimento più importante del governo conservatore guidato da Janez Janša. La legge cambiava molte regole su tasse, lavoro, pensioni, contributi sociali e aiuti all'economia. L'ANSA non riporta il dato sull'affluenza.\n\nIl referendum era stato promosso da sindacati e organizzazioni della società civile, che temevano conseguenze sullo stato sociale e sui conti pubblici e hanno festeggiato il risultato. I partiti di opposizione sostengono che il voto metta in discussione la legittimità del governo. Janša ha commentato parlando di «sfiducia» verso una Slovenia laboriosa e di successo. Il promotore della legge, il ministro delle Infrastrutture Jernej Vertovec, leader del partito Nuova Slovenia, ha detto che il suo partito continuerà a sostenere gli imprenditori e l'iniziativa privata.\n\nPrima del voto Janša aveva annunciato che il governo sarebbe andato avanti con le misure contestate qualunque fosse stato l'esito. Per questo la sconfitta è un duro colpo politico per il governo, ma non significa necessariamente che i suoi piani verranno abbandonati: resta da vedere come il governo intenda procedere dopo il no degli elettori.",
+          "perche": "Perché conta: è un segnale di forte opposizione alle politiche economiche di un governo conservatore in un paese confinante con l'Italia, e apre uno scontro tra voto popolare e maggioranza.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/nuova_europa/it/notizie/rubriche/altrenews/2026/12/07/la-slovenia-boccia-con-referendum-interventi-fiscali-e-pensionistici-del-governo_194bb086-eb79-4e8e-a121-385696b5da91.html"
+            }
+          ],
+          "parole": [
+            "Slovenia",
+            "referendum",
+            "Janša",
+            "pensioni",
+            "tasse",
+            "sindacati"
+          ]
+        }
+      ]
+    },
+    "economia": {
+      "articoli": [
+        {
+          "titolo": "Giorgetti: l'aumento dei tassi costerà all'Italia 14 miliardi in più, lo Stato pagherà 20 miliardi di Superbonus",
+          "testo": "Il ministro dell'Economia Giancarlo Giorgetti, intervenendo ad Atreju, ha indicato tre «nuvoloni» sull'economia: il prezzo dell'energia per un paese che vive di industria, l'inflazione, che costringe le banche centrali a tenere alti i tassi d'interesse, e quella che ha chiamato una «bolla del tech», cioè il rischio di un crollo dei titoli delle grandi aziende tecnologiche.\n\nPer un paese molto indebitato come l'Italia, ha spiegato, la salita dei tassi «non è indolore»: tra quest'anno e il prossimo costerà 14 miliardi di euro in più di interessi sul debito, soldi che non andranno a sanità, scuola e spesa sociale. Giorgetti ha rivendicato lo stop al Superbonus e ai bonus edilizi, che ha definito un «doping» costosissimo con truffe per oltre 10 miliardi, e ha confermato che con la manovra lo Stato si farà carico di circa 20 miliardi di crediti ancora da pagare, spalmandoli nel tempo: una scelta che, ha detto, ha provocato le proteste di banche, imprese e partiti, ma «li pagheremo tutti».\n\nIl ministro ha poi chiesto ai fondi pensione complementari, che gestiscono circa 200 miliardi di euro di TFR dei lavoratori, di investire di più in aziende italiane invece che soprattutto all'estero. Ha detto che la credibilità sui mercati si costruisce lentamente ma si perde in fretta e che da essa dipende il pagamento di pensioni e stipendi. Sulla patrimoniale ha risposto che il governo non l'ha mai presa in considerazione. Il presidente di Intesa Sanpaolo, Gian Maria Gros-Pietro, ha osservato che la manovra ha problemi di coperture e che le banche hanno già pagato molte tasse.",
+          "perche": "Perché conta: ogni miliardo in più di interessi sul debito è un miliardo in meno per servizi e tagli alle tasse; la scelta sul Superbonus riguarda migliaia di famiglie e imprese che aspettano i crediti.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_3e716bc9-46f5-4748-8ab8-6c7f11101176.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/tensione-nella-maggioranza-si-cerca-lintesa-sul-condono_ccfeaab6-6029-4d85-af9f-f34640d9bd6e.html"
+            }
+          ],
+          "parole": [
+            "Giorgetti",
+            "tassi d'interesse",
+            "debito pubblico",
+            "Superbonus",
+            "fondi pensione",
+            "manovra"
+          ]
+        },
+        {
+          "titolo": "Stati Uniti, la Fed verso un nuovo rialzo dei tassi. Trump: «Non c'è inflazione, c'è deflazione»",
+          "testo": "Mercoledì la Federal Reserve, la banca centrale degli Stati Uniti, annuncerà le sue decisioni al termine di una riunione di due giorni. Secondo gli analisti citati dall'ANSA alzerà i tassi d'interesse di un quarto di punto, portandoli tra il 4% e il 4,25%, dopo un primo rialzo a settembre; non è escluso un altro aumento a gennaio. Sei mesi fa, quando Trump scelse Kevin Warsh come nuovo presidente della Fed, ci si aspettava invece due tagli entro l'anno.\n\nIl motivo è l'inflazione, risalita dopo l'inizio della guerra in Medio Oriente, che ha bloccato una parte del commercio di petrolio e gas. I giornali danno dati di mesi diversi: per l'ANSA a ottobre i prezzi erano saliti del 3,8% in un anno, Il Post cita il 3,7% di settembre, dopo un massimo del 4,2% a maggio; l'obiettivo considerato ideale è il 2%. Il mercato del lavoro intanto ha perso 6.000 posti a novembre, e alzare i tassi rischia di frenare ancora la crescita.\n\nTrump ha scritto su Truth che «non c'è una vera inflazione, c'è deflazione», cioè che i prezzi starebbero scendendo, e ha chiesto un taglio dei tassi «enorme», accusando il consiglio della Fed di essere politicizzato. Il Post definisce l'affermazione infondata: l'inflazione è calata un po', ma i prezzi continuano a salire, solo più lentamente. La Fed è indipendente e il presidente non può imporle le scelte; Trump finora ha difeso Warsh. Lunedì Wall Street ha chiuso in calo: Nasdaq -1,49%, S&P 500 -1,02%.",
+          "perche": "Perché conta: le decisioni della Fed muovono i mercati di tutto il mondo e influenzano anche la Banca centrale europea, quindi i tassi su mutui e prestiti in Italia.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/la-fed-verso-laumento-dei-tassi-trump-alla-finestra_1967b504-ef40-44b8-9346-4a4f0057f65e.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/07/trump-inflazione-deflazione-fed/?homepagePosition=7"
+            }
+          ],
+          "parole": [
+            "Fed",
+            "tassi d'interesse",
+            "inflazione",
+            "Trump",
+            "Warsh",
+            "Wall Street"
+          ]
+        },
+        {
+          "titolo": "Stellantis, a Mirafiori da gennaio un solo turno e 330 lavoratori interinali a casa",
+          "testo": "Stellantis ha comunicato ai sindacati che da gennaio le carrozzerie di Mirafiori, lo storico stabilimento di Torino dove si producono la Fiat 500 elettrica e la 500 ibrida, torneranno a lavorare su un solo turno. Non saranno rinnovati i contratti dei lavoratori interinali assunti per aumentare la produzione: l'ANSA parla di 330 persone, Il Post di oltre 330. L'azienda ha anche prolungato la cassa integrazione fino al 18 dicembre e spiega di voler adattare la produzione alla domanda del mercato.\n\nL'anno scorso Stellantis aveva portato a Mirafiori la 500 ibrida, dopo anni in cui lì si faceva solo la 500 elettrica, poco richiesta. L'obiettivo erano 100mila auto all'anno, ma secondo i sindacati nei primi sei mesi ne sono state prodotte circa 36mila: per Il Post è il segno che mancano gli ordini e che il piano di rilancio non sta funzionando.\n\nMirafiori è stato per decenni il più grande stabilimento automobilistico italiano, ma da anni produce sempre meno: reparti chiusi, uscite volontarie incentivate, pensionati non sostituiti, contratti di solidarietà e cassa integrazione. I sindacati chiedono da tempo un nuovo modello o l'arrivo di un altro costruttore; il governo dal 2023 parla di contatti con gruppi asiatici, senza risultati. Stellantis sta inoltre aiutando Marelli, azienda di componenti per auto, a preparare un piano per salvaguardare i suoi lavoratori in Italia: se ne parlerà mercoledì in un incontro al ministero delle Imprese.",
+          "perche": "Perché conta: Mirafiori è il simbolo dell'industria dell'auto italiana; meno turni significano meno lavoro anche per l'indotto torinese.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/07/stellantis-mirafiori-produzione-2027/?homepagePosition=3"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/piemonte/notizie/2026/12/07/stellantis-a-mirafiori-da-gennaio-un-solo-turno-e-330-interinali-non-confermati_e84b5266-e41b-4eaa-afa6-98efd073ad02.html"
+            }
+          ],
+          "parole": [
+            "Stellantis",
+            "Mirafiori",
+            "Torino",
+            "Fiat 500",
+            "lavoro",
+            "Marelli"
+          ]
+        },
+        {
+          "titolo": "Tesla e SpaceX interrompono le trattative per la fusione, il titolo Tesla crolla a Wall Street",
+          "testo": "Tesla, l'azienda di auto elettriche di Elon Musk, ha interrotto le trattative per fondersi con SpaceX, l'altra sua grande società, che costruisce razzi e satelliti. Secondo un documento depositato presso le autorità di Borsa e citato dall'agenzia Bloomberg, i comitati speciali creati dalle due aziende per valutare l'operazione non hanno trovato un accordo su vari punti, a partire da quanto valga ciascuna delle due società. Il comitato di Tesla, nato da poco proprio per studiare legami più stretti con SpaceX, è stato sciolto.\n\nLa notizia è stata accolta male dagli investitori. Durante la giornata di lunedì il titolo Tesla ha perso fino al 12%, secondo l'ANSA, e ha chiuso in calo di oltre il 10%; anche SpaceX ha perso tra il 2,5% e il 3%. La fusione sarebbe stata una delle più grandi della storia.\n\nLa giornata è stata difficile per tutto il settore tecnologico americano. Nvidia, il principale produttore di chip per l'intelligenza artificiale, ha perso il 5,72%, colpita dallo scandalo che coinvolge l'amministratore delegato Jensen Huang e una presunta spia cinese, e l'indice dei titoli dei chip è sceso di oltre il 4%. Il Nasdaq, la borsa dei titoli tecnologici, ha chiuso a -1,49%. Pesa anche l'attesa per la decisione della Federal Reserve sui tassi, prevista mercoledì. Il ministro italiano Giancarlo Giorgetti, nelle stesse ore, aveva parlato del rischio di una «bolla del tech».",
+          "perche": "Perché conta: Tesla e Nvidia sono tra le aziende più grandi al mondo e molti risparmiatori le hanno nei fondi; i loro cali segnalano nervosismo sui titoli tecnologici.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/interrotte-le-trattative-tesla-spacex-per-la-fusione_1e908707-fbd1-4443-9e42-35c3a8fa8dcf.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/la-fed-verso-laumento-dei-tassi-trump-alla-finestra_1967b504-ef40-44b8-9346-4a4f0057f65e.html"
+            }
+          ],
+          "parole": [
+            "Tesla",
+            "SpaceX",
+            "Elon Musk",
+            "fusione",
+            "Nvidia",
+            "Wall Street"
+          ]
+        },
+        {
+          "titolo": "STMicroelectronics, chiusa la crisi senza licenziamenti: 9,7 miliardi di investimenti fino al 2034",
+          "testo": "A fine novembre STMicroelectronics, il produttore italo-francese di microchip, ha firmato con i sindacati un accordo che chiude una vertenza durata due anni. Nel 2024 l'azienda aveva annunciato una riorganizzazione con circa 1.500 esuberi sui 12.600 dipendenti in Italia, perché le vendite erano calate a lungo dopo la pandemia. Ora il mercato mostra segnali di ripresa e il piano riparte senza tagli all'occupazione. Il Post ha ricostruito la vicenda.\n\nST è una delle tre grandi aziende europee del settore, con la tedesca Infineon e l'olandese NXP, ed è in parte pubblica: i governi di Italia e Francia ne possiedono insieme il 27,5%. Il piano prevede 9,7 miliardi di euro di investimenti entro il 2034, di cui oltre 4 miliardi di fondi pubblici, negli stabilimenti di Agrate Brianza, in Lombardia, e di Catania. Catania sarà il centro dell'innovazione: produrrà chip di potenza in carburo di silicio, più efficienti con tensioni e temperature alte, usati nelle auto elettriche, nei macchinari industriali, negli impianti solari e nei data center.\n\nI problemi non sono spariti. Tra il 2023 e il 2025 il fatturato di ST è sceso da 17,3 a 11,8 miliardi di dollari, soprattutto per la crisi dell'auto, che vale oltre un terzo dei ricavi. La domanda mondiale cresce invece per processori e memorie per l'intelligenza artificiale, dove le aziende europee contano poco. E proprio nel carburo di silicio cresce la concorrenza cinese di produttori come BYD Semiconductor, sostenuti da grandi investimenti pubblici.",
+          "perche": "Perché conta: ST è una delle poche grandi aziende tecnologiche con fabbriche in Italia; il piano salva migliaia di posti, soprattutto in Lombardia e Sicilia.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/07/crisi-investimenti-microchip-stmicroelectronics-catania/"
+            }
+          ],
+          "parole": [
+            "STMicroelectronics",
+            "microchip",
+            "Catania",
+            "Agrate Brianza",
+            "carburo di silicio",
+            "sindacati"
+          ]
+        }
+      ]
+    },
+    "tech": {
+      "articoli": [
+        {
+          "titolo": "Meta porta in Italia Muse, l'assistente di intelligenza artificiale che agisce al posto dell'utente",
+          "testo": "Meta, l'azienda di Facebook, Instagram e WhatsApp, ha portato in Europa e in Italia Muse, il suo «agente» personale di intelligenza artificiale, dopo il lancio negli Stati Uniti. La differenza rispetto ai normali assistenti che rispondono alle domande è che un agente può fare cose per conto dell'utente: secondo quanto riportato dall'ANSA, Muse può inviare email, prenotare un viaggio o cercare l'offerta più conveniente per una casa o per le bollette.\n\nIl servizio è riservato ai maggiorenni e, secondo l'azienda, non richiede competenze tecniche particolari. Sulla privacy Meta dichiara che Muse chiede il permesso prima di compiere un'azione al posto dell'utente e che non può vedere le password né i dati delle carte di pagamento. Luca Colombo, che dirige Meta in Italia, ha detto che l'obiettivo è far passare meno tempo nelle incombenze quotidiane e più in ciò che conta davvero.\n\nL'articolo non dice quanto costa, se è gratuito, né quali altri paesi europei sono coinvolti e da quando sarà disponibile a tutti. Muse arriva mentre le grandi aziende tecnologiche fanno a gara a lanciare agenti di questo tipo. Sono strumenti comodi ma delicati, perché per funzionare hanno bisogno di accedere alla posta, agli account e ai dati personali, e possono sbagliare.",
+          "perche": "Perché conta: gli assistenti che agiscono al posto nostro stanno arrivando nelle app di uso quotidiano; prima di usarli conviene capire a che cosa danno accesso.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/arriva-in-italia-muse-lagente-ia-personale-di-meta_34512be3-3973-4f34-8fe7-be4a1992bfd0.html"
+            }
+          ],
+          "parole": [
+            "Meta",
+            "Muse",
+            "intelligenza artificiale",
+            "agenti IA",
+            "privacy"
+          ]
+        },
+        {
+          "titolo": "Deepfake sessuali, la Commissione europea chiede conto a Google, Apple e Meta delle app che «spogliano» le foto",
+          "testo": "La Commissione europea ha chiesto informazioni a diverse grandi piattaforme digitali sulle app di «nudificazione», quelle che usano l'intelligenza artificiale per creare immagini false di persone nude a partire da foto normali, i cosiddetti deepfake sessuali. Le richieste riguardano Google Play e l'App Store di Apple, dove queste app possono essere scaricate, il motore di ricerca di Google e Meta: la Commissione vuole sapere se le app sono disponibili sui loro servizi e che cosa fanno per impedirne la diffusione.\n\nLo ha spiegato il portavoce della Commissione per gli affari digitali, Thomas Regnier. Per le aziende che sviluppano i principali sistemi di intelligenza artificiale è invece già in contatto l'Ufficio europeo per l'IA. Regnier ha detto che la Commissione è «pronta ad agire, laddove necessario», e che per far rispettare le regole serve un sistema di controlli solido e pienamente operativo, con il contributo dei 27 Stati membri e delle loro autorità di vigilanza.\n\nLe norme di riferimento sono due: il Digital Services Act, la legge europea che obbliga le grandi piattaforme a contrastare i contenuti illegali e dannosi, e l'AI Act, il regolamento europeo sull'intelligenza artificiale. Per ora non sono state annunciate scadenze né sanzioni: si tratta di una raccolta di informazioni, che in base a queste leggi può essere il primo passo verso procedimenti formali contro le aziende.",
+          "perche": "Perché conta: le immagini false a sfondo sessuale colpiscono soprattutto donne e ragazze, anche in Italia; l'Europa può obbligare le piattaforme a toglierle e a rendere più difficile crearle.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/07/ue-intervento-immediato-contro-deepfake-sessuali-architettura-solida_d117a7ed-1efd-407d-9c0d-f8823c962c8f.html"
+            }
+          ],
+          "parole": [
+            "deepfake",
+            "Commissione europea",
+            "Digital Services Act",
+            "AI Act",
+            "Google",
+            "Apple",
+            "Meta"
+          ]
+        },
+        {
+          "titolo": "Stati Uniti, un attacco informatico ha messo fuori uso un sistema di pagamenti del Dipartimento di Stato",
+          "testo": "Un sistema usato dal Dipartimento di Stato americano, il ministero degli Esteri degli Stati Uniti, per trasferire denaro in tutto il mondo è stato spento a causa di un attacco informatico. Lo ha rivelato la rete televisiva NBC News, ripresa dall'ANSA, citando due persone a conoscenza della vicenda che hanno chiesto di restare anonime. L'intrusione sarebbe avvenuta circa due settimane fa.\n\nSecondo le fonti di NBC, il problema potrebbe allargarsi: lo stesso strumento di pagamento è usato anche da altre agenzie del governo federale, che potrebbero quindi avere gravi difficoltà su larga scala. Non si sa ancora chi ci sia dietro l'attacco, né quando il sistema tornerà a funzionare, e al momento della pubblicazione non c'erano dichiarazioni ufficiali del Dipartimento di Stato. La notizia va quindi presa come un'indiscrezione, non ancora confermata.\n\nL'attacco arriva in un periodo di grande allarme sulla sicurezza informatica. Nei giorni scorsi le grandi aziende tecnologiche e le agenzie di sicurezza, compresa quella italiana, hanno chiesto di rafforzare in fretta le difese dei dati, dopo che i nuovi sistemi di intelligenza artificiale hanno mostrato di poter trovare debolezze nei sistemi di cifratura. Non ci sono però elementi per collegare l'attacco al Dipartimento di Stato a queste scoperte.",
+          "perche": "Perché conta: un sistema di pagamenti pubblici bloccato mostra quanto anche gli apparati degli Stati siano vulnerabili; se confermato, potrebbe rallentare pagamenti e servizi del governo americano all'estero.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/media-attacco-hacker-disattiva-sistema-pagamento-del-dipartimento-stato-usa_259db8a9-7b90-4956-96bf-495128b77172.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/agenzia-cyber-rafforzare-sistemi-digitali-protetti-da-crittografia_837eebf2-94d9-41ea-a276-c827f837bf48.html"
+            }
+          ],
+          "parole": [
+            "attacco informatico",
+            "Dipartimento di Stato",
+            "Stati Uniti",
+            "sicurezza informatica",
+            "NBC News"
+          ]
+        },
+        {
+          "titolo": "Brasile, il governo Lula propone una nuova tassa sulle grandi aziende tecnologiche",
+          "testo": "Il governo brasiliano del presidente Luiz Inácio Lula da Silva vuole introdurre un nuovo contributo, chiamato Cide, a carico delle grandi aziende tecnologiche che operano nel paese, comprese quelle che hanno la sede all'estero, come i colossi americani del digitale. È un tipo di prelievo che in Brasile lo Stato usa per intervenire in un settore dell'economia.\n\nSecondo le stime del governo, la tassa porterebbe 7 miliardi di reais nel 2027, circa 1,13 miliardi di euro, e 29,6 miliardi di reais in quattro anni, circa 4,8 miliardi di euro. La misura fa parte della seconda fase del piano fiscale del governo, che prevede anche più tasse per le banche, nuove imposte sui redditi agricoli più alti e su alcuni investimenti finanziari. L'ANSA non riporta ancora le aliquote né i criteri per stabilire quali aziende siano abbastanza grandi da pagarla.\n\nLa proposta arriva pochi giorni dopo un altro passo contro lo strapotere delle piattaforme: il 4 dicembre la Camera dei deputati brasiliana ha approvato, con 311 voti a favore e 160 contrari, una legge del governo Lula che dà all'autorità antitrust il potere di imporre cambiamenti alle grandi piattaforme, per esempio vietando di favorire i propri prodotti nei risultati dei negozi online e obbligando a rendere più facile installare app concorrenti sui telefoni. Ora la legge passa al Senato. Il Brasile è uno dei paesi che negli ultimi anni hanno affrontato più apertamente le grandi aziende digitali, e tasse di questo tipo sono un tema di scontro con gli Stati Uniti, dove hanno sede quasi tutti i colossi del settore.",
+          "perche": "Perché conta: sempre più paesi cercano di far pagare più tasse ai giganti del digitale; il caso brasiliano si aggiunge a un dibattito che riguarda anche l'Europa e l'Italia.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/brasile-governo-lula-propone-una-tassa-sulle-grandi-aziende-tecnologiche_e45cea1e-0a01-4b38-bffe-db936d92afb0.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/brasile-la-camera-approva-il-progetto-lula-per-limitare-il-potere-a-big-tech_e36ab426-6b8a-42f2-b62a-756ba35edd16.html"
+            }
+          ],
+          "parole": [
+            "Brasile",
+            "Lula",
+            "Big Tech",
+            "tasse",
+            "piattaforme digitali"
+          ]
+        }
+      ]
+    },
+    "clima": {
+      "articoli": [
+        {
+          "titolo": "Alabama, un piccolo pesce minacciato da un enorme data center si avvicina alla protezione federale",
+          "testo": "Il Servizio per la pesca e la fauna selvatica degli Stati Uniti (USFWS) ha deciso di esaminare la richiesta di proteggere il Birmingham darter, un piccolo pesce d'acqua dolce dai colori vivaci, con la legge americana sulle specie in pericolo. Secondo l'agenzia, la richiesta presenta prove sufficienti che il pesce possa meritare tutela. Ora partirà una valutazione di dodici mesi per decidere se inserirlo ufficialmente nell'elenco delle specie protette.\n\nIl pesce è stato riconosciuto come specie a sé nel 2025 da un gruppo di biologi dell'Università di Yale guidato da Thomas Near, e vive solo in pochi corsi d'acqua della contea di Jefferson, in Alabama. Uno di questi, il Little Blue Creek, attraversa il terreno di Project Marvel, un gigantesco data center in costruzione a Bessemer, vicino a Birmingham: circa 700 acri di terreno, un consumo previsto di 1.200 megawatt e 18 edifici grandi come ipermercati. Sono già stati abbattuti più di 100 acri di bosco. Anche le cave della zona minacciano il suo ambiente.\n\nLa richiesta era stata presentata da tre associazioni ambientaliste locali. La legge prevede una risposta entro 90 giorni, ma ne sono passati 389 e i gruppi avevano minacciato di fare causa. Near ha definito la decisione un passo importante; gli ambientalisti chiedono ora di fare in fretta e di proteggere subito l'habitat. Una residente che vive vicino al cantiere teme che possa essere troppo tardi.",
+          "perche": "Perché conta: è un esempio concreto di come la corsa ai data center per l'intelligenza artificiale, che consumano enormi quantità di energia e terreno, entri in conflitto con la tutela della natura.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status/"
+            }
+          ],
+          "parole": [
+            "data center",
+            "specie protette",
+            "Alabama",
+            "Birmingham darter",
+            "biodiversità",
+            "Project Marvel"
+          ]
+        },
+        {
+          "titolo": "Pennsylvania, centinaia di migliaia di vecchi pozzi di petrolio e gas abbandonati perdono metano",
+          "testo": "Inside Climate News ha dedicato una puntata del suo podcast ai pozzi di petrolio e gas abbandonati in Pennsylvania, lo stato dove nel 1859 nacque l'industria petrolifera americana. Per oltre un secolo nessuno era obbligato a registrarli né a chiuderli, e così oggi nessuno sa esattamente quanti siano: lo Stato ne conosce circa 27mila, ma le stime vanno da 300mila a 750mila. Alcuni si trovano sotto case, giardini e parcheggi; uno perde gas nel seminterrato della prima biblioteca Carnegie, a Braddock.\n\nMolti di questi pozzi rilasciano metano, un gas che nel breve periodo trattiene il calore circa 84 volte più dell'anidride carbonica, e alcuni anche sostanze tossiche come il benzene. Nel 2022 l'agenzia ambientale americana stimava che valgano circa il 4% delle emissioni dell'industria del petrolio e del gas degli Stati Uniti, ma pochi sono stati misurati davvero. Il giornale, insieme al Pittsburgh Post-Gazette, ha costruito una mappa in cui i residenti possono cercare i pozzi vicino a casa.\n\nChiuderli costa tra 10mila e 200mila dollari ciascuno. Grazie ai fondi federali della legge sulle infrastrutture del 2022, che finora sono stati mantenuti anche dall'amministrazione Trump, la Pennsylvania ne ha chiusi circa 518 in pochi anni, più che nei dodici anni precedenti. Ma i soldi non basteranno nemmeno per quelli già noti e finiranno verso la metà degli anni Trenta. Lo Stato prepara anche uno studio sugli effetti sulla salute.",
+          "perche": "Perché conta: il metano che esce da pozzi dimenticati è una fonte di riscaldamento globale poco conosciuta; chiuderli è uno dei modi più semplici per ridurre le emissioni.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/07122026/inside-climate-podcast-pennsylvania-abandoned-wells/"
+            }
+          ],
+          "parole": [
+            "metano",
+            "pozzi abbandonati",
+            "Pennsylvania",
+            "petrolio",
+            "gas",
+            "emissioni"
+          ]
+        }
+      ]
+    }
+  }
+}
