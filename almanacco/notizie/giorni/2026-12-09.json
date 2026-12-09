@@ -1,0 +1,427 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-09",
+  "aggiornamenti": [
+    "07:23"
+  ],
+  "sezioni": {
+    "italia": {
+      "articoli": [
+        {
+          "titolo": "Condono edilizio, Fratelli d'Italia chiede di ignorare i vincoli successivi al 2003. La Lega è fredda",
+          "testo": "A due giorni dall'emendamento con cui il governo dovrebbe riscrivere il condono edilizio dentro la manovra, Fratelli d'Italia ha rilanciato una proposta che divide la maggioranza: per decidere se un vecchio abuso si può sanare non dovrebbero contare i vincoli ambientali e paesaggistici introdotti dopo il 2003. Secondo il deputato Massimo Milani, che l'aveva già scritta in un suo emendamento, bisognerebbe guardare alle regole in vigore quando l'abuso fu commesso. Resterebbero comunque esclusi i casi di rischio idrogeologico e le aree dove è vietato costruire del tutto. L'obiettivo dichiarato è sbloccare case abitate, per cui i proprietari hanno già pagato, che oggi non si possono vendere.\n\nLa Lega, che sta scrivendo il testo con il ministero di Matteo Salvini, ha accolto la proposta con freddezza; Forza Italia non è contraria in partenza ma vuole capire quanto ampia sarebbe la sanatoria. Qualcuno nella maggioranza pensa che servirà un chiarimento tra i leader con Giorgia Meloni. Nell'ultima bozza c'è anche una novità: se il Comune non risponde entro 30 giorni, al cittadino basterebbe un'autocertificazione per considerare chiusa la pratica, senza ricorrere al TAR.\n\nNello stesso giorno Antonio Tajani ha posto una condizione per il sì di Forza Italia alla manovra: i fondi per le pensioni del comparto sicurezza e difesa. Il sottosegretario Giovanbattista Fazzolari ha detto invece che l'intervento da 2,5 miliardi contro il caro bollette arriverà a gennaio, dopo la manovra, rivedendo con l'autorità dell'energia Arera i costi fissi in bolletta.\n\nIn commissione Bilancio alla Camera sono stati depositati 53 subemendamenti. Il passaggio decisivo è l'emendamento del governo sul condono, atteso entro giovedì.",
+          "perche": "Perché conta: dalla data scelta per i vincoli dipende se molte case costruite in zone poi diventate protette potranno essere sanate; e chi aspetta l'aiuto sulle bollette dovrà attendere almeno gennaio.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/08/fdi-insiste-sul-condono-stop-ai-vincoli-post-2003.-la-freddezza-della_5267f2e9-1661-44b8-bf53-e75bff27c9e2.html"
+            }
+          ],
+          "parole": [
+            "condono edilizio",
+            "manovra",
+            "Fratelli d'Italia",
+            "Lega",
+            "Tajani",
+            "caro bollette",
+            "Fazzolari"
+          ]
+        },
+        {
+          "titolo": "Garlasco, l'Arma dei carabinieri toglie dal RIS il colonnello Alberto Marino",
+          "testo": "I vertici dei carabinieri hanno rimosso il tenente colonnello Alberto Marino dalla guida della sezione di biologia del RIS di Parma, il reparto che fa le analisi scientifiche per le indagini. Marino andrà a lavorare nell'ufficio logistico del comando della Legione Emilia-Romagna, senza incarichi di comando. È la prima volta che l'Arma prende un provvedimento del genere contro un suo uomo coinvolto nel nuovo filone di indagine sull'omicidio di Chiara Poggi, uccisa a Garlasco nel 2007.\n\nPochi giorni fa si era saputo che la procura di Pavia indaga su Marino per false dichiarazioni al pubblico ministero. Le accuse riguardano le analisi sui pedali della bicicletta di Alberto Stasi, uno degli indizi che portarono alla sua condanna a 16 anni: secondo la procura alcune informazioni sarebbero state omesse già nel 2007 e altre durante l'ultimo anno. È indagato anche il generale Luciano Garofano, che all'epoca comandava il RIS. Secondo Il Post, l'Arma ha anche istituito una commissione per valutare come furono condotte le indagini di allora.\n\nGarofano, in televisione, ha difeso Marino dicendo di averlo sempre visto lavorare con onestà. Gli avvocati di Stasi sostengono invece che i dati originali delle analisi del 2007 sono decisivi e dicono di avere nuove prove, tra cui informazioni ricavate dalle fotografie dell'epoca.\n\nGli errori del RIS sono uno dei cinque punti su cui si basa la richiesta di revisione del processo, presentata sia dalla difesa sia dalla procura generale di Milano. Ora la Corte d'appello di Brescia dovrà decidere se è ammissibile.",
+          "perche": "Perché conta: la rimozione indica che l'Arma prende sul serio i dubbi sulle prime indagini, che sono il cuore della richiesta di riaprire il processo a Stasi.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/garlasco-larma-rimuove-dal-ris-il-tenente-colonnello-marino_33af4e44-5def-46e0-a4d1-c80a8218ea67.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/08/alberto-marino-ris-parma-rimosso-incarico-indagini-garlasco/"
+            }
+          ],
+          "parole": [
+            "Garlasco",
+            "Chiara Poggi",
+            "Alberto Stasi",
+            "RIS",
+            "Alberto Marino",
+            "Garofano",
+            "revisione"
+          ]
+        },
+        {
+          "titolo": "Mentana verso TV8, La7 minaccia azioni legali. Lui risponde in diretta dal telegiornale",
+          "testo": "Enrico Mentana, che dirige e conduce il Tg La7 da 16 anni, ha annunciato lunedì che lascerà La7 per TV8, il canale in chiaro del gruppo Sky. Il suo nuovo telegiornale sarà seguito da un programma di approfondimento e ci saranno le sue lunghe «maratone» per gli eventi più importanti. Al Tg La7 lo sostituirà Giovanni Floris, che resterà anche alla guida di DiMartedì.\n\nMartedì sera, all'inizio dell'edizione delle 20, Mentana ha dovuto leggere in onda un comunicato della sua stessa azienda. La7 ricorda che il suo contratto contiene un patto di non concorrenza che per 18 mesi gli impedirebbe di lavorare per un altro canale, e annuncia che si rivolgerà ai giudici per farlo rispettare.\n\nSubito dopo Mentana ha risposto. Ha detto che il suo contratto scade il 31 dicembre e che da quel momento ha il diritto di scegliere dove lavorare; ha collegato la mossa dell'azienda a un tentativo di limitare la sua libertà, ha annunciato che il suo avvocato contesterà le richieste di La7 e si è scusato con il pubblico per aver dovuto parlare di una questione personale, lamentando anche il poco preavviso dato alla redazione.\n\nMentana è uno dei giornalisti televisivi più noti d'Italia: prima di La7 aveva lavorato 13 anni al Tg5 di Mediaset e 9 al Tg1 della Rai. Ora la questione potrebbe finire in tribunale e decidere quando potrà davvero cominciare su TV8.",
+          "perche": "Perché conta: il passaggio cambia l'offerta dei telegiornali serali e lo scontro legale deciderà se Mentana potrà andare in onda su TV8 già dal 2027.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/flashes/enrico-mentana-comunicato-tg-la7/"
+            }
+          ],
+          "parole": [
+            "Enrico Mentana",
+            "La7",
+            "TV8",
+            "Sky",
+            "Giovanni Floris",
+            "telegiornali"
+          ]
+        }
+      ]
+    },
+    "mondo": {
+      "articoli": [
+        {
+          "titolo": "Germania, Ulrich Siegmund di AfD eletto governatore della Sassonia-Anhalt: è il primo di estrema destra dal dopoguerra",
+          "testo": "Il parlamento della Sassonia-Anhalt, uno dei sedici stati tedeschi, ha eletto ministro-presidente Ulrich Siegmund, 36 anni, leader locale di Alternative für Deutschland. È la prima volta dalla fine della Seconda guerra mondiale che un politico di estrema destra guida un Land. Al primo voto, al mattino, gli era mancato un solo voto; al secondo ne ha avuti 44 su 83. AfD ha 39 deputati: il voto era segreto e i giornali ritengono probabile che i cinque voti in più siano arrivati da deputati del BSW o della CDU, ma non c'è conferma. La candidata della CDU, Tamara Zieschang, ne ha presi 25, quella della Linke 9.\n\nSiegmund guiderà un governo di minoranza con una giunta di otto persone, tutte uomini, e probabilmente cercherà l'appoggio del BSW. Durante il giuramento è scattato un allarme antincendio; alcuni deputati di sinistra sono usciti e i socialdemocratici gli hanno voltato le spalle. La sezione regionale di AfD è classificata dai servizi interni tedeschi come estremista.\n\nIl cancelliere Friedrich Merz ha parlato di una profonda frattura per il paese, aggiungendo che le istituzioni sono solide e che si aspetta il rispetto delle regole. Il presidente Frank-Walter Steinmeier ha scritto a Siegmund ricordandogli l'obbligo di rispettare la Costituzione. La leader di AfD Alice Weidel ha parlato di giornata storica.\n\nIn Italia la Lega si è congratulata con Siegmund, mentre Fratelli d'Italia ha preso le distanze: per Fazzolari il fenomeno è limitato ad alcuni stati. PD e AVS hanno chiesto a Meloni di chiarire da che parte sta.",
+          "perche": "Perché conta: cade per la prima volta il «cordone sanitario» che teneva l'estrema destra fuori dai governi tedeschi, con effetti sulla politica di tutta Europa e anche sulla maggioranza italiana.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/mondo/2026/12/08/sassonia-anhalt-manca-la-maggioranza-per-siegmund-alla-prima-votazione_6dfb68cd-5fb2-4b2f-b87e-51e1f3cb0864.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/08/afd-voto-sassonia-anhalt-ulrich-siegmund/"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/08/la-lega-plaude-alla-vittoria-di-siegmund-in-sassonia-anhalt.-fdi-prende-le-distanze_049bc8ed-19a7-4c86-8247-3c7c67f04853.html"
+            }
+          ],
+          "parole": [
+            "Germania",
+            "AfD",
+            "Sassonia-Anhalt",
+            "Ulrich Siegmund",
+            "Merz",
+            "estrema destra",
+            "Lega"
+          ]
+        },
+        {
+          "titolo": "Golfo, missili degli Houthi colpiscono la Kingdom Tower di Riad: 13 feriti. Nello stretto di Hormuz colpita una nave del Qatar",
+          "testo": "Nella notte tra martedì e mercoledì gli Houthi, il gruppo armato che controlla il nord dello Yemen, hanno lanciato missili contro Riad. La coalizione guidata dall'Arabia Saudita dice di averne intercettati due, ma un proiettile ha colpito la Kingdom Tower, uno dei grattacieli più alti del paese. Secondo la protezione civile saudita i feriti sono 13: sette sauditi e sei stranieri. Il giorno prima il portavoce militare degli Houthi aveva chiesto di evacuare la torre, definendola un obiettivo legittimo. È un attacco diverso da quello di domenica, quando un drone aveva causato danni lievi a un altro grattacielo, la Faisaliah Tower.\n\nGli attacchi su Riad sono ripresi da quando, in estate, sono ricominciati i combattimenti tra gli Houthi e il governo yemenita sostenuto dai sauditi. Martedì un drone ha ferito quattro persone a un distributore di benzina a Khamis Mushait; dalla parte opposta, i portavoce di Sanaa denunciano 133 bombardamenti aerei in un giorno sullo Yemen.\n\nIntanto la guerra con l'Iran continua a colpire le navi. Martedì è stata colpita la metaniera qatariota Umm Slal nello stretto di Hormuz: il Qatar accusa l'Iran e ha scritto all'ONU. La marina iraniana sostiene invece che due petroliere hanno urtato delle mine. Gli Stati Uniti hanno annunciato nuove sanzioni contro decine di persone, società e navi legate all'Iran; il ministro degli Esteri Araghchi ha ripetuto che la proposta iraniana di accordo resta valida.\n\nIl Brent, il petrolio di riferimento in Europa, è salito sopra i 90 dollari al barile.",
+          "perche": "Perché conta: ogni attacco nel Golfo e a Hormuz fa salire petrolio e gas, e quindi i prezzi di bollette e carburanti anche in Italia.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+            }
+          ],
+          "parole": [
+            "Houthi",
+            "Riad",
+            "Arabia Saudita",
+            "Yemen",
+            "Hormuz",
+            "Iran",
+            "Qatar"
+          ]
+        },
+        {
+          "titolo": "L'Unione europea prepara un «interruttore d'emergenza» contro le importazioni in caso di guerra commerciale con la Cina",
+          "testo": "La Commissione europea presenta oggi, mercoledì, un pacchetto di misure per proteggere l'industria europea nel caso in cui le tensioni commerciali con la Cina diventino uno scontro aperto. Il punto principale è un meccanismo che i giornali chiamano «kill switch», cioè interruttore d'emergenza: permetterebbe di vietare le importazioni di merci da un paese terzo molto più rapidamente di quanto consentono le regole attuali. Accanto a questo ci saranno nuove regole sulle catene di fornitura, per dipendere meno dalla Cina.\n\nIl commissario all'Industria, il francese Stéphane Séjourné, sostiene che bisogna intervenire prima che le aziende siano in difficoltà, perché con le procedure di oggi un'impresa può fallire prima che arrivi la protezione. Il tedesco Bernd Lange, che presiede la commissione Commercio del Parlamento europeo, e il francese Pascal Canfin vorrebbero cambiare anche le regole di voto, così che pochi stati non possano bloccare le decisioni. A spingere per difese più forti sono soprattutto gli industriali di Francia e Germania.\n\nLo scorso anno il disavanzo commerciale dell'Unione con la Cina è stato di circa un miliardo di euro al giorno, e molti in Europa accusano Pechino di sussidi pubblici, prezzi sotto costo e manipolazione della moneta. Da quest'estate Bruxelles e Pechino trattano per evitare una guerra commerciale: a ottobre hanno concordato un tetto di 350mila auto ibride cinesi importate all'anno, in vigore da inizio dicembre.\n\nLa Cina accusa l'Unione di protezionismo. Secondo le agenzie, le nuove misure mettono a rischio una tregua fragile.",
+          "perche": "Perché conta: per l'Italia, paese manifatturiero, uno scontro con la Cina può proteggere alcune industrie ma anche rendere più cari molti prodotti importati.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china"
+            }
+          ],
+          "parole": [
+            "Unione europea",
+            "Cina",
+            "commercio",
+            "dazi",
+            "Séjourné",
+            "Commissione europea"
+          ]
+        },
+        {
+          "titolo": "Somalia, i combattimenti più violenti da marzo a Baidoa: secondo l'AP morti circa 80 soldati",
+          "testo": "A Baidoa, il capoluogo dello stato della Somalia sud-occidentale, negli ultimi giorni ci sono stati violenti scontri tra l'esercito del governo centrale somalo e le milizie fedeli all'ex governatore della regione, Abdiaziz Hassan Mohamed Laftagareen. Un ufficiale sentito dall'agenzia americana AP, ripresa da Il Post, dice che sono morti circa 80 soldati dell'esercito regolare. Ci sono anche notizie, non confermate, di molte vittime tra i civili.\n\nLa città è contesa da mesi. Laftagareen si era ribellato al governo di Mogadiscio, che non aveva riconosciuto la sua rielezione; a marzo l'esercito federale aveva preso Baidoa e lo aveva cacciato. Da allora le sue milizie hanno provato più volte a riprendersela, e questi sono gli scontri più duri da quel momento.\n\nLa Somalia è una federazione di stati e i rapporti tra le regioni e il governo centrale sono spesso tesi. La situazione è peggiorata da quando il presidente Hassan Sheikh Mohamud è rimasto al potere oltre la scadenza del suo mandato e ha cercato di cambiare il sistema elettorale.\n\nPer ora non ci sono dichiarazioni ufficiali del governo, dell'esercito o di Laftagareen.",
+          "perche": "Perché conta: la Somalia è un paese chiave per la sicurezza del Corno d'Africa e delle rotte navali verso il Mediterraneo, e una guerra interna lo rende più fragile.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/08/somalia-scontri-esercito-baidoa/"
+            }
+          ],
+          "parole": [
+            "Somalia",
+            "Baidoa",
+            "Laftagareen",
+            "Hassan Sheikh Mohamud",
+            "Corno d'Africa"
+          ]
+        }
+      ]
+    },
+    "economia": {
+      "articoli": [
+        {
+          "titolo": "Intesa Sanpaolo rilancia ancora su Monte dei Paschi: 30 centesimi in più per azione se aderisce almeno il 90%",
+          "testo": "Il consiglio di amministrazione di Intesa Sanpaolo ha migliorato di nuovo l'offerta pubblica di acquisto e scambio (OPAS) su Monte dei Paschi di Siena. La parte in contanti sale da 1,25 a 1,55 euro per ogni azione Mps, ma solo se l'offerta raccoglierà le adesioni di almeno il 90% del capitale della banca senese. Resta invariata la parte in azioni: 1,664 azioni Intesa per ogni azione Mps. Intesa ha precisato che questa è l'offerta definitiva e che non ci saranno altri aumenti.\n\nCon il rilancio, secondo i calcoli di Intesa, ogni azione Mps vale 10,64 euro, con un premio del 18,6% sul prezzo di Borsa. Se tutti aderissero, l'operazione varrebbe in tutto circa 33,6 miliardi: 28,9 in azioni e 4,7 in contanti. La soglia del 90% non è una nuova condizione perché l'offerta vada avanti, ma solo per ricevere i 30 centesimi in più. Il prezzo più alto non aumenta il numero di nuove azioni Intesa e quindi non riduce il peso dei suoi attuali soci.\n\nÈ il secondo rilancio in due mesi: il precedente, del 3 ottobre, aveva alzato la parte in contanti di 25 centesimi. L'offerta è già aperta e ha tutte le autorizzazioni. Lo scopo dichiarato di Intesa è comprare tutta Mps e toglierla dalla Borsa il prima possibile, per fonderla nel gruppo.\n\nIn Borsa martedì Mps ha guadagnato lo 0,4% e Intesa ha perso lo 0,2%. Intesa ha confermato i dividendi promessi fino al 2029. Mps non ha ancora commentato.",
+          "perche": "Perché conta: la soglia del 90% spinge i piccoli azionisti a decidere in fretta; se l'operazione riesce, Monte dei Paschi, la banca più antica del mondo, sparirà dentro il primo gruppo bancario italiano.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/intesa-rilancia-ancora-per-mps-30-centesimi-in-piu-se-lopas-arriva-al-90_199ccc25-c692-4271-be58-71bd4d153378.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/borsa-milano-invariata-corre-amplifon-stellantis-a-picco_b807d42e-6b56-42c1-8c74-eaf49d15db22.html"
+            }
+          ],
+          "parole": [
+            "Intesa Sanpaolo",
+            "Monte dei Paschi",
+            "Mps",
+            "OPAS",
+            "banche",
+            "Borsa"
+          ]
+        },
+        {
+          "titolo": "Gas in forte rialzo per gli attacchi a Hormuz. In Borsa Stellantis scende sotto i 3 euro dopo il giudizio di Moody's",
+          "testo": "Martedì il prezzo del gas sul mercato di Amsterdam, quello che fa da riferimento per l'Europa, è salito di oltre il 6%, avvicinandosi a 79 euro al megawattora. È salito anche il petrolio: il Brent ha superato i 90 dollari al barile e il WTI americano gli 82. Secondo ANSA a spingere i prezzi sono stati i nuovi attacchi alle navi che attraversano lo stretto di Hormuz, che riaccendono i timori sulle forniture dal Medio Oriente.\n\nLa Borsa di Milano ha chiuso la giornata invariata, in attesa della decisione della banca centrale americana sui tassi. Sono andati bene Amplifon (più 4,2%), Saipem (più 2,3%) e UniCredit (più 1,9%). Il titolo peggiore è stato Stellantis, che ha perso il 5,6% e per la prima volta è sceso sotto i 3 euro per azione: l'agenzia di valutazione Moody's ha cambiato in negativo le sue prospettive sul gruppo, cioè ritiene più probabile un peggioramento del giudizio sui suoi debiti. Pesano anche i tagli alla produzione appena annunciati a Mirafiori, dove da gennaio resterà un solo turno.\n\nLo spread, cioè la differenza tra gli interessi pagati dall'Italia e quelli della Germania sui titoli a dieci anni, è sceso a 98 punti. In Germania intanto è uscito un dato negativo: a ottobre la produzione industriale è calata del 2,8%.",
+          "perche": "Perché conta: il gas più caro si trasferisce sulle bollette nei mesi successivi, mentre le difficoltà di Stellantis riguardano migliaia di lavoratori italiani.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/economia/2026/12/08/borsa-leuropa-resta-positiva-con-i-tecnologici-rialzo-per-gas-e-petrolio_537a7c98-1e3b-4e98-aa8c-52ebee4fbb91.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/borsa-milano-invariata-corre-amplifon-stellantis-a-picco_b807d42e-6b56-42c1-8c74-eaf49d15db22.html"
+            }
+          ],
+          "parole": [
+            "gas",
+            "petrolio",
+            "Hormuz",
+            "Borsa di Milano",
+            "Stellantis",
+            "Moody's",
+            "spread"
+          ]
+        },
+        {
+          "titolo": "Descalzi: il gas di Eni dall'Argentina coprirà fino al 15% del fabbisogno italiano",
+          "testo": "L'amministratore delegato di Eni, Claudio Descalzi, intervenendo ad Atreju, la festa di Fratelli d'Italia, ha detto che il grande progetto del gruppo in Argentina potrà coprire una parte importante del gas consumato in Italia: circa il 9% nella prima fase e il 14-15% nella seconda. Il gas arriverebbe via nave, liquefatto (GNL).\n\nIl progetto si chiama Argentina LNG e sfrutta il giacimento di Vaca Muerta, in Patagonia. La decisione finale di investimento è stata firmata il 30 novembre a Buenos Aires: le quote sono 36% della compagnia argentina YPF, 32% di Eni e 32% di XRG, società degli Emirati Arabi Uniti. Gli investimenti superano i 50 miliardi di dollari, la capacità prevista è di 12 milioni di tonnellate di gas liquefatto all'anno e la produzione e le esportazioni dovrebbero partire nel 2030. Il presidente argentino Javier Milei l'ha definito il più grande investimento privato della storia del paese.\n\nSecondo Descalzi, un gas in cui l'azienda ha investito direttamente rende il paese più indipendente rispetto ai contratti di fornitura con altri stati, come quello che c'era con la Russia, che possono essere interrotti. Ha citato progetti simili di Eni in Indonesia, Malesia e in diversi paesi africani, tra cui Congo, Angola, Algeria, Libia ed Egitto.\n\nLe parole arrivano mentre i prezzi del gas risalgono per la crisi nello stretto di Hormuz, che mostra quanto l'Europa resti esposta a interruzioni delle forniture.",
+          "perche": "Perché conta: dal 2030 una quota del gas usato in Italia potrebbe arrivare da un giacimento in cui un'azienda italiana ha investito direttamente, riducendo la dipendenza da paesi instabili.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/descalzi-operazione-eni-in-argentina-garantira-fino-14-15-domanda-gas-italiana_f9bdd489-0a68-4953-b2d1-62b485db4cf8.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/30/ansaeni-al-via-maxiprogetto-da-50-miliardi-per-lexport-di-gas-dallargentina_bd602552-2225-4dcf-953d-8687415caf6e.html"
+            }
+          ],
+          "parole": [
+            "Eni",
+            "Descalzi",
+            "Argentina",
+            "gas naturale liquefatto",
+            "Vaca Muerta",
+            "energia"
+          ]
+        },
+        {
+          "titolo": "Europa, mai così tanti permessi di soggiorno per lavoro: entro vent'anni mancheranno 30 milioni di lavoratori",
+          "testo": "Nel 2025 i paesi dell'Unione europea hanno rilasciato 3,9 milioni di primi permessi di soggiorno a cittadini di paesi extra-UE, il numero più alto da quando Eurostat raccoglie questi dati, cioè dal 2008. Sono circa il 10% in più del 2024 e il 30% in più del 2019. Oltre un terzo è stato dato per motivi di lavoro, il 28% per ricongiungimenti familiari e circa 600mila per studio. Alla fine del 2025 i cittadini extra-UE residenti nell'Unione erano circa 30,6 milioni, il 6,8% della popolazione. Lo ricostruisce un articolo de Il Post.\n\nIl motivo è soprattutto demografico. Secondo i dati citati da Mario Nava, direttore generale per l'occupazione della Commissione europea, oggi le persone in età da lavoro (15-64 anni) sono 260 milioni; tra vent'anni saranno circa 230 milioni. Già nel 2035 nella sola assistenza alle persone potrebbero mancare 5 milioni di lavoratori. Le carenze più forti riguardano infermieri e personale sanitario, ma anche cuochi, elettricisti, saldatori e lavoratori dell'edilizia.\n\nUn ostacolo è il riconoscimento dei titoli di studio: in media servono 14 mesi e circa 1.500 euro. A settembre la Commissione ha proposto una direttiva per ridurre i tempi a 3-4 mesi e, per medici, infermieri e farmacisti, riconoscere automaticamente i titoli delle scuole straniere giudicate in linea con gli standard europei.\n\nLa direttiva deve essere approvata da Parlamento e governi. Le decisioni su visti, quote e permessi restano comunque ai singoli stati, mentre in molti paesi cresce la pressione politica per ridurre l'immigrazione.",
+          "perche": "Perché conta: anche l'Italia, con una popolazione che invecchia rapidamente, avrà sempre più bisogno di lavoratori stranieri in sanità, assistenza ed edilizia.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/08/lavoro-immigrazione-unione-europea/"
+            }
+          ],
+          "parole": [
+            "immigrazione",
+            "lavoro",
+            "Unione europea",
+            "Eurostat",
+            "permessi di soggiorno",
+            "demografia",
+            "infermieri"
+          ]
+        },
+        {
+          "titolo": "Fed, oggi la decisione sui tassi. Secondo CNBC un'assistente di Trump ha scritto ai consiglieri per chiedere un taglio",
+          "testo": "Questa sera, ora italiana, la Federal Reserve, la banca centrale degli Stati Uniti, comunicherà la sua decisione sui tassi di interesse. Gli analisti si aspettano un aumento dei tassi, cioè il contrario di quello che chiede la Casa Bianca. Le Borse europee martedì hanno chiuso deboli proprio in attesa di questa scelta.\n\nSecondo la rete televisiva americana CNBC, che cita due fonti, durante il fine settimana Nathalie Harp, assistente del presidente Donald Trump, ha mandato un'email ai membri del consiglio della Fed con un messaggio del presidente che chiedeva di abbassare i tassi. In un'altra comunicazione ai consiglieri, riportata dall'ANSA, Trump ha scritto che gli Stati Uniti dovrebbero avere i tassi più bassi del mondo. Né la Casa Bianca né la Fed hanno commentato. La notizia è riportata dall'ANSA, che non l'ha verificata in modo indipendente.\n\nNon è la prima volta che Trump fa pressione sulla banca centrale, che per legge decide in modo indipendente dal governo. Nei giorni scorsi il presidente aveva sostenuto che negli Stati Uniti non c'è inflazione, ma deflazione, cioè un calo dei prezzi.\n\nUn rialzo dei tassi renderebbe più cari mutui e prestiti negli Stati Uniti e rafforzerebbe il dollaro. Le scelte della Fed influenzano anche la Banca centrale europea e i mercati di tutto il mondo.",
+          "perche": "Perché conta: se la Fed alza i tassi, il costo del denaro tende a salire anche in Europa, con effetti su mutui e debito pubblico italiano.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/topnews/2026/12/09/cnbc-assistente-trump-ha-scritto-al-board-della-fed-per-chiedere-taglio_24fa481f-6c58-4412-bb15-d1d6648250b7.html"
+            }
+          ],
+          "parole": [
+            "Federal Reserve",
+            "Fed",
+            "tassi di interesse",
+            "Trump",
+            "inflazione",
+            "Stati Uniti"
+          ]
+        }
+      ]
+    },
+    "tech": {
+      "articoli": [
+        {
+          "titolo": "Luna, firmato l'accordo tra Agenzia spaziale italiana e NASA: la prima casa degli astronauti sarà costruita a Torino",
+          "testo": "L'Agenzia spaziale italiana (ASI) e la NASA hanno firmato all'ambasciata d'Italia a Washington l'accordo sul Multi-Purpose Habitation module (MPH), il modulo abitativo che dovrebbe diventare la casa e il laboratorio degli astronauti sulla superficie della Luna. È uno dei pezzi principali del programma americano Artemis, che vuole riportare persone sulla Luna e restarci. L'ANSA la descrive come l'intesa più importante mai firmata tra i due paesi nel settore spaziale.\n\nIl modulo è pressurizzato, cioè permette di vivere e lavorare senza tuta, e servirà anche per esperimenti scientifici. Sarà costruito a Torino da Thales Alenia Space Italia; quando sarà in funzione lo controllerà Altec, una società pubblico-privata. L'Italia aveva deciso di svilupparlo già nel 2020 e a marzo di quest'anno il ministro delle Imprese Adolfo Urso e il capo della NASA Jared Isaacman avevano firmato una dichiarazione di intenti, che ora diventa un accordo vero e proprio.\n\nIsaacman lo ha presentato come parte della rete di infrastrutture che gli Stati Uniti vogliono costruire sulla Luna. Urso ha parlato di ricadute per l'industria e l'occupazione e della prospettiva di portare due astronauti italiani nelle prossime missioni NASA. La presidente del Consiglio Giorgia Meloni lo ha definito un risultato di grande portata per imprese, università e centri di ricerca.\n\nL'accordo non indica ancora una data per il completamento del modulo o per la prima missione: si parla di un ruolo strategico dell'Italia nei prossimi quindici anni.",
+          "perche": "Perché conta: un pezzo centrale del ritorno sulla Luna sarà fatto in Italia, con lavoro per l'industria spaziale piemontese e possibili posti per astronauti italiani.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/08/italia-e-usa-insieme-su-sviluppo-e-uso-della-prima-casa-delluomo-sulla_a816aefa-7ee0-4b17-b941-bb4eac408d12.html"
+            }
+          ],
+          "parole": [
+            "Luna",
+            "NASA",
+            "ASI",
+            "Artemis",
+            "Thales Alenia Space",
+            "Torino",
+            "spazio"
+          ]
+        },
+        {
+          "titolo": "Scandalo Nvidia, tre persone incriminate negli Stati Uniti per aver portato chip in Cina per conto di Megaspeed",
+          "testo": "La giustizia americana ha incriminato tre persone accusate di aver fatto arrivare in Cina tecnologia di Nvidia, il più importante produttore di chip per l'intelligenza artificiale, violando le regole che limitano le esportazioni di questi componenti. Ognuno rischia fino a 20 anni di carcere. Sono Yih-Shyan Liaw, cittadino americano, che resta in attesa del processo; Ruei-Tsang Chang; e Shuwei Shao, che secondo le autorità guida un'azienda cinese di elettronica e avrebbe coordinato le spedizioni per conto di Megaspeed. Gli ultimi due non sono nelle mani delle autorità americane.\n\nMegaspeed è la società di Singapore al centro dello scandalo che da settimane coinvolge Nvidia e il suo amministratore delegato Jensen Huang, legata ad Alice Huang, la donna che il Dipartimento di Giustizia sta indagando come possibile agente straniero. Il New York Times, citando fonti americane, scrive ora che diversi dirigenti di Megaspeed erano in contatto con i servizi segreti cinesi, e che questi rapporti andavano ben oltre quelli di Alice Huang.\n\nGli Stati Uniti vietano di vendere alla Cina i chip più avanzati perché li considerano decisivi per la competizione sull'intelligenza artificiale. All'inizio del mese Jensen Huang aveva sostenuto che Nvidia non ha mai venduto chip che potessero finire in Cina.\n\nNvidia non ha commentato le incriminazioni. Le indagini proseguono.",
+          "perche": "Perché conta: il caso mostra quanto la sfida tra Stati Uniti e Cina sull'intelligenza artificiale passi dal controllo dei chip, e potrebbe portare a regole più dure per tutto il settore.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/tre-persone-incriminate-negli-usa-per-aver-dirottato-tecnologia-nvidia_ecc55890-e8ca-4ffa-bdfd-a4058c07da55.html"
+            }
+          ],
+          "parole": [
+            "Nvidia",
+            "Megaspeed",
+            "Alice Huang",
+            "Jensen Huang",
+            "chip",
+            "Cina",
+            "esportazioni"
+          ]
+        },
+        {
+          "titolo": "L'Unione europea mette sotto sorveglianza il cloud di Amazon e Microsoft: sei mesi per rispettare le regole sulla concorrenza",
+          "testo": "La Commissione europea ha deciso che Amazon Web Services (AWS) e Microsoft Azure, i due maggiori servizi di cloud computing in Europa, sono «gatekeeper» secondo il Digital Markets Act (DMA), la legge europea sui mercati digitali. Il cloud è il servizio con cui le aziende affittano potenza di calcolo, spazio per i dati e programmi su server altrui invece di averli in casa. È la prima volta che questa definizione viene applicata a servizi di questo tipo.\n\nEssere gatekeeper, cioè «guardiani dell'accesso», significa avere obblighi speciali per garantire una concorrenza leale. Le due società hanno ora sei mesi per adeguarsi. Le indagini erano cominciate il 18 novembre 2025; la Commissione ha sentito clienti, fornitori concorrenti e sviluppatori di software, e il 25 giugno 2026 aveva anticipato una valutazione provvisoria che ora è stata confermata.\n\nSecondo Bruxelles, AWS e Azure sono in posizione di vantaggio da quasi vent'anni e moltissime imprese europee, nel turismo, nella sanità, nella finanza e nel commercio, dipendono da loro, anche per funzioni proprietarie che rendono difficile passare a un altro fornitore. La Commissione teme che questa dipendenza cresca con gli investimenti nell'intelligenza artificiale. La vicepresidente Henna Virkkunen ha detto che il cloud deve restare aperto ed equo perché è essenziale per la competitività europea.\n\nLa Commissione seguirà l'applicazione degli obblighi insieme al Data Act, che vale per tutti i fornitori cloud. L'ANSA non riporta ancora commenti di Amazon e Microsoft.",
+          "perche": "Perché conta: regole più severe potrebbero rendere più facile e meno costoso per aziende e pubbliche amministrazioni italiane cambiare fornitore di cloud.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/scatta-la-sorveglianza-ue-sui-servizi-cloud-di-amazon-e-microsoft_cb4aac28-deaf-4544-bf04-b244902ca635.html"
+            }
+          ],
+          "parole": [
+            "cloud",
+            "Amazon",
+            "Microsoft",
+            "Digital Markets Act",
+            "Commissione europea",
+            "concorrenza",
+            "Virkkunen"
+          ]
+        }
+      ]
+    },
+    "clima": {
+      "articoli": [
+        {
+          "titolo": "Atolli tropicali, entro il 2100 almeno un terzo della terra diventerà insicura per l'innalzamento del mare",
+          "testo": "Uno studio pubblicato sulla rivista scientifica PNAS e raccontato da Carbon Brief ha calcolato quanta terra degli atolli tropicali resterà sicura con l'aumento del livello del mare. Gli atolli sono isole basse di corallo, disposte ad anello; la ricerca, guidata da Tessa Möller dell'istituto austriaco IIASA, ne ha esaminati 162 in 12 paesi del Pacifico e dell'Oceano Indiano. Quattro stati sono fatti quasi solo di atolli: Kiribati, Maldive, Isole Marshall e Tuvalu. Per «sicura» si intende la terra che non è sommersa in modo permanente e non viene allagata dalle onde nemmeno una volta in un anno normale.\n\nAnche se le emissioni calassero moltissimo, entro il 2100 si perderebbe il 35% della terra oggi sicura, e quasi la metà entro il 2150. Con emissioni intermedie le perdite salirebbero al 45% nel 2100 e al 62% nel 2150. Fino al 2050 i diversi scenari si somigliano, poi si separano. In media ogni centimetro di aumento del mare costa circa l'1% della terra sicura; le inondazioni causate dalle onde crescono molto più in fretta della sommersione permanente.\n\nGli esperti sentiti da Carbon Brief non sono tutti d'accordo. Alcuni pensano che le stime siano persino prudenti; altri ritengono che i modelli semplifichino troppo, perché non considerano i sedimenti che possono far crescere le isole né gli interventi di adattamento. Möller risponde che lo sbiancamento dei coralli riduce proprio quei sedimenti.\n\nPer gli autori il messaggio è che ogni centimetro evitato conta. I risultati peseranno nei negoziati sul clima e nel dibattito su chi deve pagare i danni subiti dai paesi più vulnerabili.",
+          "perche": "Perché conta: interi paesi rischiano di diventare in gran parte inabitabili, e la questione di chi paga i danni climatici riguarda anche l'Europa e l'Italia.",
+          "fonti": [
+            {
+              "nome": "Carbon Brief",
+              "url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100"
+            }
+          ],
+          "parole": [
+            "innalzamento del mare",
+            "atolli",
+            "Maldive",
+            "Tuvalu",
+            "Kiribati",
+            "PNAS",
+            "perdite e danni"
+          ]
+        },
+        {
+          "titolo": "IPCC, evitata all'ultimo la crisi dei fondi: approvato un bilancio parziale per il 2027",
+          "testo": "L'IPCC, il gruppo di scienziati dell'ONU che ogni qualche anno fa il punto sulle conoscenze sul clima, ha rischiato di restare senza soldi per lavorare. Il bilancio per il 2027 doveva essere approvato entro la fine di dicembre: senza, la segreteria non avrebbe potuto usare i fondi per le attività di ogni giorno, le riunioni degli autori e le assemblee. Una rete di organizzazioni del Sud del mondo aveva parlato di «crisi istituzionale». Lo spiega una scheda di Carbon Brief.\n\nIl problema era legato a un altro disaccordo: i governi non riescono a decidere quando approvare i tre volumi del nuovo rapporto, il settimo, su scienza del clima, impatti e adattamento, e riduzione delle emissioni. La riunione di ottobre ad Addis Abeba si era chiusa senza accordo su nessuno dei due punti; più di trenta paesi africani avevano anche protestato per le difficoltà di partecipare a distanza.\n\nAll'inizio di dicembre una sessione online di tre giorni ha trovato quello che il presidente dell'IPCC, Jim Skea, ha definito un compromesso molto duro. È stato approvato un bilancio parziale che, secondo l'IPCC, consente di continuare a lavorare a tutti i rapporti previsti. Sono stati però rinviati alcuni incontri degli autori e i bilanci per il 2028 e il 2029; restano finanziati il rapporto speciale sulle città e quelli sui gas a vita breve e sulla rimozione dell'anidride carbonica, attesi nel 2027.\n\nTutto il resto, a partire dal calendario del settimo rapporto, si deciderà a marzo a Singapore. Una studiosa citata da Carbon Brief suggerisce che per uscire dallo stallo potrebbe servire un voto, invece della regola dell'unanimità.",
+          "perche": "Perché conta: i rapporti dell'IPCC sono la base scientifica su cui i governi, anche quello italiano, prendono gli impegni sul clima; ritardi e tagli li indeboliscono.",
+          "fonti": [
+            {
+              "nome": "Carbon Brief",
+              "url": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next"
+            }
+          ],
+          "parole": [
+            "IPCC",
+            "Jim Skea",
+            "rapporto sul clima",
+            "ONU",
+            "bilancio",
+            "Singapore"
+          ]
+        },
+        {
+          "titolo": "Stati Uniti, i data center fanno salire le bollette: in Maryland fino a 20 dollari in più al mese dal 2029",
+          "testo": "PJM, la società che gestisce la rete elettrica di tutto o parte di 13 stati americani più Washington, sta svolgendo un'asta di sette giorni con cui si assicura che in futuro ci sia abbastanza elettricità nei momenti di massima richiesta. Le centrali che si impegnano a essere disponibili vengono pagate, e il costo finisce nelle bollette di tutti i clienti. Secondo l'ufficio che difende i consumatori del Maryland, a causa della domanda prevista dei data center, le famiglie dello stato potrebbero pagare da 10 a 20 dollari in più al mese a partire da giugno 2029. Lo racconta Inside Climate News.\n\nIl controllore indipendente del mercato di PJM stima che quest'asta possa aggiungere tra 5 e 10 miliardi di dollari di costi legati ai data center; nelle quattro aste precedenti l'effetto era già stato di 29,4 miliardi. Il 27 novembre i difensori dei consumatori di cinque stati avevano chiesto all'autorità federale per l'energia di rinviare l'asta e di trattare a parte la domanda dei data center, ma l'asta non è stata fermata.\n\nGli esperti sentiti dal giornale criticano soprattutto le previsioni. Secondo l'associazione ambientalista NRDC l'asta fissa prezzi alti sulla base di una domanda dei data center ancora ipotetica, e i data center dovrebbero produrre da soli la loro energia. Un'esperta dell'Università del Maryland propone di contare solo la domanda garantita da contratti firmati.\n\nLe risposte alla protesta dei consumatori sono attese entro il 17 dicembre. L'autorità potrebbe anche ordinare di rifare l'asta, ma c'è chi avverte che annullarla porterebbe lunghe cause.",
+          "perche": "Perché conta: è un esempio concreto di come la corsa all'intelligenza artificiale, con i suoi enormi consumi di energia, possa finire nelle bollette delle famiglie; un tema che si pone anche in Europa.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills/"
+            }
+          ],
+          "parole": [
+            "data center",
+            "bollette",
+            "PJM",
+            "Maryland",
+            "rete elettrica",
+            "intelligenza artificiale"
+          ]
+        },
+        {
+          "titolo": "Louisiana, il maggiore esportatore di gas liquefatto degli Stati Uniti vuole alimentare anche i data center",
+          "testo": "Venture Global, l'azienda che sta diventando il primo esportatore di gas naturale liquefatto degli Stati Uniti, vuole costruire decine di turbine a gas nei suoi impianti in Louisiana per produrre elettricità da vendere ai data center. Da giugno ha presentato alle autorità dello stato sette richieste di permesso per le emissioni, che riguardano le turbine, nuovi gasdotti e stazioni di compressione. Lo racconta Inside Climate News.\n\nSecondo i documenti, le nuove attività insieme produrrebbero quasi 50 milioni di tonnellate in più all'anno di gas che riscaldano il clima, oltre a migliaia di tonnellate di altri inquinanti, tra cui sostanze cancerogene e piombo. Solo a Cameron, dove l'azienda vuole installare 20 turbine, le emissioni di polveri sottili supererebbero le mille tonnellate all'anno. Il primo terminal di Cameron, nel suo primo anno, ha superato i limiti del permesso 139 volte.\n\nL'associazione ambientalista Healthy Gulf ha fatto causa allo stato per l'approvazione di un gasdotto di 265 chilometri che attraverserebbe zone umide e corsi d'acqua senza una valutazione ambientale. Pescatori e allevatori di ostriche accusano l'azienda di aver danneggiato le loro attività con uno sversamento di fanghi durante i lavori di dragaggio. Una parte degli abitanti, però, apprezza i posti di lavoro e la crescita economica.\n\nGli Stati Uniti sono già il primo esportatore di gas al mondo e una nuova legge firmata da Trump, che accelera le autorizzazioni, dovrebbe aumentare ancora la capacità. Venture Global, che nel terzo trimestre ha guadagnato sei volte più dell'anno prima, non ha risposto alle domande del giornale.",
+          "perche": "Perché conta: parte del gas liquefatto americano arriva anche in Europa e in Italia; la sua espansione, ora legata ai data center, pesa sulle emissioni globali e sulle comunità vicine agli impianti.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/"
+            }
+          ],
+          "parole": [
+            "Venture Global",
+            "gas naturale liquefatto",
+            "Louisiana",
+            "data center",
+            "emissioni",
+            "inquinamento"
+          ]
+        }
+      ]
+    }
+  }
+}
