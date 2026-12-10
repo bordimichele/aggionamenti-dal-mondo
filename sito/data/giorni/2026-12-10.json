@@ -1,0 +1,205 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-10",
+  "sezioni": {
+    "tecnologia": {
+      "articoli": [
+        {
+          "titolo": "Auto che guidano da sole: Rivian presenta il robotaxi D2 per Uber e apre a pochi clienti la guida «da indirizzo a indirizzo» con le mani libere",
+          "testo": "Il 9 dicembre, alla sua seconda giornata dedicata a guida autonoma e intelligenza artificiale, la casa americana di auto elettriche Rivian ha mostrato a che punto è il suo sistema di guida automatica. La novità principale si chiama Point to Point: il guidatore inserisce un indirizzo e l'auto ci arriva da sola, svoltando, fermandosi ai semafori e attraversando incroci complessi. È però una guida «assistita»: chi è al volante deve restare attento e pronto a riprendere il controllo, come succede con il sistema analogo di Tesla.\n\nL'accesso anticipato parte la settimana prossima per un gruppo ristretto di clienti; la distribuzione larga è prevista entro la metà del 2027, qualche mese dopo quanto Rivian aveva promesso. Funzionerà sui nuovi SUV R2 e sulla seconda generazione di R1, con un abbonamento (2.500 dollari una volta sola oppure circa 50 dollari al mese). In una prova di mezz'ora attorno a Palo Alto raccontata da TechCrunch, l'auto ha gestito bene immissioni, code e passaggi in autostrada, ma è stata troppo prudente a due stop con incroci a più vie: è ripartita solo dopo un tocco sull'acceleratore.\n\nDietro c'è un unico grande modello di AI per la guida, al posto delle vecchie regole scritte a mano. Nell'ultimo anno Rivian ne ha quadruplicato le dimensioni, l'ha addestrato su nove volte più tratti di strada e fa girare 17 volte più simulazioni. I dati arrivano dalle telecamere e dai radar di migliaia di auto dei clienti e da circa cento veicoli guidati da esperti in città come San Francisco, Chicago, Miami, Seattle e New York.\n\nPer togliere davvero gli occhi dalla strada servirà un hardware nuovo, con un chip progettato in casa e un lidar (un sensore laser che misura le distanze): Rivian lo sta già costruendo per uso interno e conta di montarlo sulle auto dei clienti nella prima metà del 2027, anche qui più tardi del previsto. Il robotaxi D2, costruito apposta sulla base dell'R2, dovrebbe arrivare sulla rete di Uber nel 2028, prima a San Francisco e Miami. Uber, che si era impegnata a investire fino a 1,25 miliardi di dollari legati a obiettivi tecnici, sblocca ora altri 250 milioni. Della D2 mancano ancora caratteristiche tecniche, prezzo e numero di veicoli.",
+          "perche": "Un altro grande costruttore punta su un solo modello di AI addestrato sui dati delle proprie auto, la stessa strada di Tesla; ma le date sono già slittate e la guida senza sorveglianza resta da dimostrare.",
+          "fonti": [
+            {
+              "nome": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
+            }
+          ],
+          "parole": [
+            "Rivian",
+            "guida autonoma",
+            "robotaxi",
+            "D2",
+            "Uber",
+            "self-driving",
+            "lidar"
+          ]
+        },
+        {
+          "titolo": "Motori spaziali a iodio invece che a xeno: la francese ThrustMe prepara il primo propulsore a effetto Hall con questo combustibile, in volo a febbraio",
+          "testo": "Molti satelliti si spostano in orbita con propulsori elettrici: invece di bruciare carburante, usano l'elettricità dei pannelli solari per trasformare un gas in plasma e sparare le sue particelle cariche ad altissima velocità. Il tipo più diffuso per i satelliti medi si chiama «a effetto Hall» e oggi usa quasi sempre lo xeno, un gas nobile. Come racconta IEEE Spectrum, la società francese ThrustMe sta per lanciare a febbraio il suo JPT150, un propulsore a effetto Hall alimentato a iodio, a bordo del satellite per immagini della Terra MarbleSat-1, costruito da Reflex Aerospace per la tedesca Marble Imaging.\n\nIl motivo è lo xeno stesso: è raro, se ne producono circa 60 tonnellate l'anno, mentre una sola costellazione da duemila satelliti ne richiederebbe un centinaio l'anno; il suo prezzo è salito dopo l'invasione dell'Ucraina, che era un fornitore importante. Lo xeno va inoltre tenuto in serbatoi pesanti ad alta pressione. Lo iodio invece è solido a temperatura ambiente, si conserva senza pressione, occupa circa un terzo del volume a parità di massa ed è più economico. In una prova a terra del 2025 il JPT150 ha funzionato fra 200 e 330 watt, con una spinta di 7-12 millinewton, e un'efficienza complessiva pari all'85-90% di un sistema equivalente a xeno.\n\nLo iodio ha già volato, dal 2022, su piccoli satelliti con motori di altro tipo (a griglia), che però danno circa un millinewton di spinta con meno di 100 watt. Il passo verso i motori a effetto Hall, più potenti in rapporto all'energia consumata, è più difficile: il vapore di iodio è corrosivo e manca ancora un «catodo» (il componente che fornisce gli elettroni) stabile e di lunga durata che funzioni con lo iodio. Per questo altri, come l'americana Busek e la francese Safran, hanno finora provato a terra soluzioni miste, con iodio nel motore e xeno nel catodo.\n\nRestano limiti concreti: per missioni operative la qualificazione spaziale può richiedere fino a due anni di prove in camera a vuoto, più cresce la potenza più è difficile alimentare il motore con abbastanza iodio, e in Europa mancano grandi impianti di prova attrezzati per questa sostanza. Il volo di febbraio sarà la prima verifica in orbita.",
+          "perche": "Se funziona, lo iodio può rendere più economici e compatti i motori di migliaia di satelliti e ridurre la dipendenza da un gas scarso.",
+          "fonti": [
+            {
+              "nome": "IEEE Spectrum",
+              "url": "https://spectrum.ieee.org/iodine-hall-effect-thruster"
+            }
+          ],
+          "parole": [
+            "propulsione elettrica",
+            "iodio",
+            "xeno",
+            "effetto Hall",
+            "Hall thruster",
+            "ThrustMe",
+            "satelliti"
+          ]
+        }
+      ]
+    },
+    "medicina": {
+      "articoli": [
+        {
+          "titolo": "Tumore al seno triplo negativo avanzato: il farmaco «coniugato» sac-TMT raddoppia il tempo senza peggioramento rispetto alla chemioterapia, nello studio di fase 3 su 537 pazienti",
+          "testo": "Il 9 dicembre, al congresso sul tumore al seno di San Antonio (Texas), sono stati presentati i risultati completi dello studio di fase 3 OptiTROP-Breast03, pubblicati lo stesso giorno sul New England Journal of Medicine. Riguardano il tumore al seno «triplo negativo», una forma aggressiva che non risponde alle terapie ormonali né a quelle contro la proteina HER2. Il farmaco provato è il sacituzumab tirumotecan (sac-TMT), sviluppato dalla cinese Kelun-Biotech e, fuori dalla Cina, da Merck: è un «anticorpo coniugato», cioè un anticorpo che riconosce la proteina TROP2 sulle cellule tumorali e porta dentro di esse un chemioterapico.\n\nLo studio ha coinvolto 537 pazienti con malattia avanzata mai trattata prima in quella fase, per cui l'immunoterapia non era indicata (perché il tumore esprimeva poco la proteina PD-L1 o perché era tornato dopo un'immunoterapia precoce). Sono state divise a caso in due gruppi: sac-TMT oppure una chemioterapia classica scelta dal medico. Dopo un controllo mediano di 13,2 mesi, il tempo mediano senza peggioramento della malattia è stato di 12,1 mesi con sac-TMT contro 6,0 con la chemioterapia: il rischio di progressione o morte si è ridotto del 59%. Il tumore si è ridotto nel 68,9% delle pazienti contro il 51,9%, e la qualità di vita ha retto più a lungo.\n\nLa sopravvivenza complessiva, l'altro obiettivo principale, è ancora immatura: mostra una tendenza favorevole (rischio di morte più basso di circa un terzo), ma a questa prima analisi non ha superato la soglia statistica richiesta. Gli effetti collaterali gravi sono stati simili nei due gruppi (circa uno su due). Con sac-TMT è stata molto frequente l'infiammazione della bocca (circa 7 pazienti su 10, grave in circa il 12%) e un terzo delle pazienti ha avuto disturbi della superficie dell'occhio.\n\nIn Cina il farmaco è già approvato per lo stesso tumore nelle fasi successive, e la domanda per l'uso in prima linea è in revisione prioritaria. Lo studio è stato condotto dall'azienda produttrice e le cifre di questi giorni vengono dal comunicato e dalla presentazione al congresso; Merck sta conducendo uno studio globale, TroFuse-011, che dirà se i risultati valgono anche fuori dalla Cina e in combinazione con l'immunoterapia.",
+          "perche": "Per le pazienti con questo tumore che non possono ricevere l'immunoterapia le opzioni in prima linea sono poche: un raddoppio del tempo senza peggioramento è un risultato rilevante, in attesa dei dati sulla sopravvivenza.",
+          "fonti": [
+            {
+              "nome": "Kelun-Biotech (comunicato)",
+              "url": "https://www.prnewswire.com/news-releases/results-from-the-phase-iii-optitrop-breast03-study-of-sacituzumab-tirumotecan-sac-tmt-in-first-line-tnbc-presented-at-the-2026-sabcs-302962215.html"
+            },
+            {
+              "nome": "Targeted Oncology",
+              "url": "https://www.targetedonc.com/view/sabcs-2026-general-session-1-tnbc-highlights"
+            }
+          ],
+          "parole": [
+            "tumore al seno",
+            "triplo negativo",
+            "TNBC",
+            "sacituzumab tirumotecan",
+            "sac-TMT",
+            "anticorpo coniugato",
+            "ADC",
+            "TROP2"
+          ]
+        },
+        {
+          "titolo": "Sclerosi multipla: le cellule che costruiscono la mielina possono anche distruggerla, e a far scattare il cambio è un solo segnale, reversibile nei topi",
+          "testo": "Nella sclerosi multipla il sistema immunitario attacca la mielina, la guaina che riveste le fibre nervose e permette ai segnali di viaggiare veloci. Uno studio guidato dalla Stanford Medicine e pubblicato su Nature il 9 dicembre propone che a questo danno partecipino anche gli oligodendrociti, le cellule del cervello che la mielina la producono. In certe condizioni diventano cellule «associate alla malattia» e cominciano a smontare le guaine che loro stesse avevano costruito.\n\nIl gruppo del neuroscienziato Brad Zuchero, con colleghi del Karolinska Institutet in Svezia, dell'Università di Edimburgo e di altri centri americani, ha prima seguito nei topi la «genealogia» di queste cellule, mostrando che derivano da normali oligodendrociti. Poi ha trovato l'interruttore: una proteina di segnalazione chiamata fattore di crescita dei fibroblasti (FGF). In coltura, aggiungere FGF trasforma gli oligodendrociti nella forma dannosa; toglierlo li riporta alla normalità. Nel cervello dei topi, aumentare l'FGF fa crescere il numero di queste cellule, e accendere e spegnere il segnale le fa passare avanti e indietro da uno stato all'altro. In loro presenza la mielina si gonfia a bolle e si rompe.\n\nPer il legame con le persone, i ricercatori hanno usato una grande raccolta di dati sull'attività dei geni nel tessuto cerebrale di pazienti, fornita dall'Università di Edimburgo: la diagnosi di sclerosi multipla si associa a una maggiore produzione di FGF, e gli oligodendrociti nelle zone danneggiate somigliano a quelli trasformati nei topi.\n\nÈ ricerca di base: le prove dirette vengono da cellule in laboratorio e da topi, mentre per l'uomo c'è per ora solo una correlazione. Non è stata provata alcuna cura, e bloccare l'FGF in generale sarebbe rischioso perché questa proteina ha molti altri compiti nel corpo. Il prossimo passo è capire quali vie interne collegano l'FGF alla trasformazione, per colpire solo quelle. Gli autori ipotizzano che cellule simili esistano anche in altre malattie, come la SLA o il Parkinson, ma non lo hanno verificato.",
+          "perche": "Se confermato nell'uomo, aprirebbe una strada diversa dalle terapie attuali, che agiscono quasi solo sul sistema immunitario: proteggere la mielina impedendo alle cellule che la producono di rivoltarsi contro di essa.",
+          "fonti": [
+            {
+              "nome": "Stanford Medicine",
+              "url": "https://med.stanford.edu/news/all-news/2026/12/jekyll-and-hyde-cells-could-be-key-to-new-ms-treatments--stanfor.html"
+            }
+          ],
+          "parole": [
+            "sclerosi multipla",
+            "multiple sclerosis",
+            "mielina",
+            "oligodendrociti",
+            "FGF",
+            "Stanford",
+            "neurologia"
+          ]
+        }
+      ]
+    },
+    "scienza": {
+      "articoli": [
+        {
+          "titolo": "Corrente atlantica che rallenta: secondo uno studio su Nature difficilmente raffredderà l'Europa in questo secolo, tranne forse l'Irlanda",
+          "testo": "La AMOC è il grande sistema di correnti dell'Atlantico che porta acqua calda verso nord, Corrente del Golfo compresa. Da anni si discute se, rallentando per il riscaldamento globale, possa raffreddare l'Europa. Uno studio pubblicato su Nature il 9 dicembre, firmato da Eduardo Alastrué de Asenjo (Università di Amburgo) e Felix Schaumann (Politecnico di Zurigo), prova a rispondere a una domanda precisa: quanto dovrebbe indebolirsi la corrente, entro il 2100, perché in una data regione europea le temperature scendano sotto i livelli preindustriali nonostante il riscaldamento.\n\nGli autori hanno fatto girare 72 nuove simulazioni climatiche, combinando le emissioni umane con un indebolimento artificiale della corrente ottenuto aggiungendo acqua dolce nel Nord Atlantico. Hanno trovato che l'effetto è quasi lineare e non dipende dallo scenario di emissioni: in media, ogni 10% di indebolimento rispetto all'epoca preindustriale abbassa la temperatura sulla terraferma europea di circa 0,23 gradi. Questo permette di calcolare, regione per regione, la soglia di indebolimento oltre la quale il raffreddamento supera il riscaldamento.\n\nIl risultato: un raffreddamento netto e diffuso in Europa è improbabile in questo secolo. Ampie zone tornerebbero sotto i valori preindustriali solo con emissioni basse e con un indebolimento più forte di quello che i modelli si aspettano entro il 2100. L'Irlanda è l'eccezione più vicina: potrebbe raffreddarsi già con un indebolimento del 35-50%. Gran Bretagna, Islanda e coste atlantiche sono più esposte; l'Europa centrale e orientale si raffredderebbe solo con un indebolimento estremo. Con emissioni alte, quasi ovunque il riscaldamento prevale.\n\nLo studio non dice che il rallentamento sia innocuo: la AMOC influisce anche su livello del mare, piogge ed ecosistemi marini, e l'Europa si sta già scaldando circa il doppio della media mondiale. Le conclusioni dipendono dai modelli climatici; il ricercatore olandese René van Westen, non coinvolto, ha osservato che l'uso di molte simulazioni e più modelli dà un quadro più solido dei lavori precedenti basati su un solo modello.",
+          "perche": "Aiuta a separare l'allarme dal rischio reale: per la maggior parte d'Europa il problema dei prossimi decenni resta il caldo, mentre alcune zone affacciate sull'Atlantico devono considerare anche lo scenario opposto.",
+          "fonti": [
+            {
+              "nome": "Gizmodo",
+              "url": "https://gizmodo.com/heres-how-a-weakening-atlantic-current-will-actually-affect-europes-temperatures-2000850006"
+            },
+            {
+              "nome": "Pagina dello studio (F. Schaumann)",
+              "url": "https://felixschaumann.github.io/publication/2026-amoc-europe"
+            }
+          ],
+          "parole": [
+            "AMOC",
+            "Corrente del Golfo",
+            "Gulf Stream",
+            "clima",
+            "Europa",
+            "raffreddamento",
+            "Nature"
+          ]
+        },
+        {
+          "titolo": "Perché il vento solare si scalda allontanandosi dal Sole: con l'eclissi del 2024 e due sonde allineate, una prima contabilità completa dell'energia",
+          "testo": "Il vento solare è il flusso di gas elettrizzato che il Sole soffia nello spazio. Un enigma vecchio di decenni è che, invece di raffreddarsi man mano che si allontana, nella corona solare si riscalda di centinaia di volte e accelera. Un gruppo guidato da Yeimy Rivera dello Smithsonian Astrophysical Observatory (Centro di astrofisica Harvard-Smithsonian) ha pubblicato su The Astrophysical Journal, dopo revisione, uno studio che segue lo stesso flusso di vento dalla sua origine fino a metà strada verso la Terra; il comunicato è uscito l'8 dicembre.\n\nL'occasione è stata l'eclissi totale dell'8 aprile 2024 in Nord America. Otto strumenti, fra cui il telescopio solare Daniel K. Inouye alle Hawaii, due strumenti dell'osservatorio di Mauna Loa e diversi satelliti, hanno osservato la stessa zona del Sole, una «buca coronale» stretta vicino all'equatore. Nelle stesse settimane la sonda Parker Solar Probe della NASA, a circa 11,6 raggi solari, e Solar Orbiter dell'ESA, a circa 72 raggi solari (vicino all'orbita di Mercurio), hanno misurato direttamente il gas proveniente da quella zona.\n\nMettendo insieme i dati, gli autori hanno fatto il bilancio dell'energia. Vicino alla superficie la parte più grande è trasportata da onde: le onde di Alfvén, oscillazioni del campo magnetico, e onde di compressione simili al suono. Il conto torna con l'energia misurata da Parker (circa 66 watt per metro quadrato) solo se si includono queste onde di compressione. Il quadro è quindi in due fasi: le onde «sonore» cedono energia vicino al Sole, quelle di Alfvén continuano a scaldare e spingere il vento più lontano. Il gas parte a circa 10 chilometri al secondo e arriva a circa 450 all'altezza di Solar Orbiter.\n\nI limiti sono dichiarati: un solo flusso di vento, misure dirette in due punti soltanto, osservazioni della corona a una sola altezza e fatte in giorni diversi, incertezze sulla densità che arrivano al 47% (ridotte al 10% con l'aiuto di modelli). Il tipo esatto di onda di compressione non si può stabilire. Altre misure sono previste per l'eclissi totale del 2028.",
+          "perche": "Capire come si alimenta il vento solare serve a prevedere meglio le tempeste spaziali che disturbano satelliti e reti elettriche, e vale anche per i venti delle altre stelle.",
+          "fonti": [
+            {
+              "nome": "ScienceDaily (comunicato)",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
+            },
+            {
+              "nome": "arXiv (articolo)",
+              "url": "https://arxiv.org/pdf/2610.04669"
+            }
+          ],
+          "parole": [
+            "vento solare",
+            "solar wind",
+            "corona solare",
+            "Parker Solar Probe",
+            "Solar Orbiter",
+            "eclissi",
+            "onde di Alfvén"
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "articoli": [
+        {
+          "titolo": "Un probabile pianeta nano oltre Nettuno trovato con Claude in vecchie immagini pubbliche del telescopio TESS; un gruppo del MIT l'aveva scovato in parallelo",
+          "testo": "Anthropic ha raccontato l'8 dicembre come il suo modello Claude abbia aiutato a individuare un candidato pianeta nano ai confini del Sistema solare. Nolan Koblischke, dottorando in astrofisica all'Università di Toronto che di solito studia le galassie, a novembre ha chiesto al modello, con istruzioni semplici, di cercare il famoso «Pianeta Nove» nelle immagini pubbliche del telescopio spaziale TESS della NASA, nato per cercare pianeti attorno ad altre stelle. In poco meno di cinque ore Claude ha trovato un oggetto insolitamente luminoso in immagini del dicembre 2019 e poi lo ha ritrovato in quelle del 2022 e del 2023: in quattro anni si era spostato in cielo di circa sette volte la larghezza della Luna.\n\nIl Pianeta Nove non c'era, ma l'oggetto è reale: una vecchia immagine del 2019 del telescopio giapponese Subaru lo mostra proprio dove l'orbita calcolata lo prevede, escludendo una stella di sfondo. Le misure sono state mandate al Minor Planet Center, l'ufficio internazionale che registra questi corpi, e nuove osservazioni con i telescopi Subaru e Isaac Newton hanno reso l'orbita circa quattro volte più precisa.\n\nIn parallelo un gruppo del MIT guidato da Te Han, che usava l'AI senza affidarle la ricerca, ha trovato lo stesso oggetto e lo ha chiamato TESS TNO-2. Il loro articolo su arXiv (preprint, non ancora rivisto), di cui Koblischke è coautore, analizza otto anni di dati TESS e annuncia 11 nuovi oggetti oltre Nettuno più 8 candidati. TESS TNO-2 è il più luminoso: si trova oggi a circa 57 volte la distanza Terra-Sole, ha un'orbita allungata che va da circa 34 a circa 91 di queste unità, e un diametro stimato fra 520 e 1.300 chilometri a seconda di quanto riflette la luce (circa 900 nel caso più probabile).\n\nÈ ancora un candidato: per dirlo pianeta nano servono misure della forma e della massa. Le dimensioni sono stime indirette, e il racconto di come ha lavorato Claude viene da Anthropic, l'azienda che lo produce. A fine novembre tre astronomi dilettanti avevano annunciato, sempre con l'aiuto di Claude, un altro candidato da circa 590 chilometri nelle prime immagini dell'osservatorio Vera Rubin.",
+          "perche": "Mostra che un modello di AI può fare in poche ore, su archivi pubblici, una ricerca che richiederebbe settimane di lavoro specializzato; ma la conferma resta affidata agli astronomi e ai telescopi.",
+          "fonti": [
+            {
+              "nome": "The Next Web",
+              "url": "https://thenextweb.com/news/claude-dwarf-planet-candidate-tess-anthropic"
+            },
+            {
+              "nome": "arXiv (studio del MIT)",
+              "url": "https://arxiv.org/pdf/2611.18452"
+            }
+          ],
+          "parole": [
+            "pianeta nano",
+            "dwarf planet",
+            "Claude",
+            "Anthropic",
+            "TESS",
+            "Pianeta Nove",
+            "Fascia di Kuiper",
+            "AI per la scienza"
+          ]
+        },
+        {
+          "titolo": "L'AI che scrive codice aiuta davvero i ricercatori? Il primo esperimento controllato su 960 scienziati sociali: più progetti avviati, non più articoli",
+          "testo": "Il 7 dicembre il gruppo di economisti di Anthropic ha pubblicato i risultati di quello che descrive come il primo esperimento randomizzato sull'uso prolungato di un'AI nel lavoro di ricerca vero. A marzo 2026 sono stati reclutati via email scienziati sociali quantitativi di Stati Uniti e Canada che non usavano ancora gli «agenti di programmazione», programmi di AI che scrivono ed eseguono codice da soli. Dei 960 assegnati a caso, 400 hanno ricevuto per due mesi un abbonamento gratuito a Claude Max, con Claude Code; 560 hanno fatto da gruppo di controllo. Obiettivi e metodi di analisi erano stati dichiarati in anticipo.\n\nDopo sei mesi, chi aveva avuto l'accesso ha avviato il 14% di progetti di ricerca empirica in più. Gli articoli inviati alle riviste o pubblicati come bozze sono aumentati solo del 4%, una differenza non distinguibile dal caso. Anche la qualità degli articoli, giudicata da un modello di AI (Claude Opus 5.5), non è cambiata in modo misurabile. L'AI è stata usata soprattutto per pulire i dati, programmare le analisi e fare controlli, quasi per niente per trovare idee, leggere la letteratura o progettare lo studio. Finita la prova, il 31% del gruppo trattato ha continuato a pagare l'abbonamento, contro il 14% dei controlli.\n\nI partecipanti hanno indicato come veri ostacoli l'accesso ai dati e la scrittura, più che il codice. Diverso il quadro per chi usava già questi strumenti prima dello studio: dichiarano il 24% di progetti e il 27% di articoli in più, con qualità più alta, ma non sono stati sorteggiati, quindi il confronto non dimostra un effetto. Restano anche le differenze di adozione per disciplina, età accademica, genere e prestigio dell'università.\n\nI limiti sono dichiarati dagli stessi autori: sei mesi possono essere pochi perché un articolo arrivi in rivista, i conteggi sono riferiti dai partecipanti, la qualità è valutata da un'AI e il campione riguarda solo Nord America. Soprattutto, lo studio è fatto e finanziato da Anthropic, che produce lo strumento provato.",
+          "perche": "È una misura concreta, e non trionfale, di quanto l'AI acceleri oggi la ricerca: sposta in avanti il lavoro tecnico, ma i colli di bottiglia della scienza sono altrove.",
+          "fonti": [
+            {
+              "nome": "Anthropic (studio)",
+              "url": "https://anthropic.com/research/social-science-rct"
+            },
+            {
+              "nome": "Anthropic (rapporto iniziale)",
+              "url": "https://www.anthropic.com/research/coding-agents-social-sciences"
+            }
+          ],
+          "parole": [
+            "Claude Code",
+            "agenti AI",
+            "coding agent",
+            "produttività",
+            "ricerca scientifica",
+            "scienze sociali",
+            "esperimento randomizzato",
+            "RCT"
+          ]
+        }
+      ]
+    }
+  }
+}
