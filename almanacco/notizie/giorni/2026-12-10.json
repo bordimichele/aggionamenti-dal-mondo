@@ -1,0 +1,410 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-10",
+  "aggiornamenti": [
+    "07:19"
+  ],
+  "sezioni": {
+    "italia": {
+      "articoli": [
+        {
+          "titolo": "Milano, ragazzo di 16 anni ucciso con una coltellata in un parco del quartiere Washington",
+          "testo": "Un ragazzo di 16 anni, Riccardo Argint, è morto nella notte tra martedì e mercoledì all'ospedale Fatebenefratelli di Milano dopo essere stato colpito con una coltellata al petto in un piccolo parco di via Dezza, nel quartiere Washington, a poche centinaia di metri dal carcere di San Vittore. Lo hanno trovato a terra, privo di sensi, poco prima delle 23:30 alcuni coetanei che passavano di lì e che hanno chiamato i soccorsi. È morto intorno alle 2.\n\nLa Procura di Milano ha aperto un'indagine per omicidio volontario e la pm Luisa Baima Bollone ha disposto l'autopsia. Gli investigatori escludono per ora la rapina, perché il ragazzo aveva ancora portafoglio e telefono. Nel parco è stato trovato un bilancino di precisione e nella sua camera, a casa, circa un etto di hashish e più di mille euro in contanti: l'ipotesi su cui lavorano i carabinieri è un appuntamento legato a un debito per droga finito male, con aggressori armati. Il parco non è ripreso da telecamere, quindi si cercano immagini da negozi, banche e dal palazzo dove viveva. Al momento della pubblicazione non c'erano fermi, ma gli inquirenti contano di arrivarci in tempi brevi.\n\nIl ragazzo giocava a calcio ed era stato nelle giovanili del Milan. I residenti descrivono la zona come poco frequentata la sera e meno tranquilla che in passato; sono state organizzate una fiaccolata e una raccolta di fiori. La notizia è entrata subito nella campagna per il prossimo sindaco: Mario Calabresi (centrosinistra) l'ha definita sconvolgente, Maurizio Lupi e Matteo Perego (centrodestra) hanno messo al centro la sicurezza, mentre la vicesindaca Anna Scavuzzo e Pierfrancesco Majorino del Pd hanno chiesto di non trasformarla in uno scontro politico.",
+          "perche": "Perché conta: è l'ennesimo caso di violenza tra giovanissimi a Milano e pesa già sul dibattito sulla sicurezza in vista delle elezioni comunali.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/09/16enne-ucciso-a-coltellate-nel-parco-a-milano_3e3f35f0-6a81-4840-a70c-7f3474570e2f.html"
+            }
+          ],
+          "parole": [
+            "Milano",
+            "omicidio",
+            "Riccardo Argint",
+            "via Dezza",
+            "sicurezza",
+            "giovani"
+          ]
+        },
+        {
+          "titolo": "Matera, nel carcere era nato un clan mafioso: 19 arresti, progettava un attentato a una magistrata",
+          "testo": "Diciannove persone sono state arrestate tra Basilicata, Puglia e Campania con l'accusa di far parte di un'associazione di tipo mafioso che controllava il carcere di Matera: quindici sono finite in cella e quattro ai domiciliari con il braccialetto elettronico. Gli indagati sono in tutto 33, e altre otto persone saranno sentite prima di eventuali misure. L'operazione è stata condotta dalla Direzione investigativa antimafia e coordinata dalla Procura antimafia di Potenza, con carabinieri e polizia penitenziaria. Secondo l'ANSA è la prima volta in Italia che il reato di associazione mafiosa viene contestato per un gruppo nato dentro una prigione.\n\nIl gruppo, che si faceva chiamare «Nuova Mafia Lucana» e usava riti e codici delle mafie tradizionali, avrebbe imposto punizioni agli altri detenuti, condizionato le decisioni sulle celle, sui trasferimenti e sui lavori interni, premiato chi collaborava e usato violenza contro chi si opponeva. Faceva entrare e vendeva cocaina, hashish e marijuana e introduceva telefoni per restare in contatto con l'esterno. Il Post riferisce anche di un traffico d'armi organizzato da Somalia e Kosovo. Gli investigatori hanno sventato un piano, guidato da un boss della Sacra Corona Unita, per colpire una magistrata che allora lavorava alla Procura antimafia di Potenza.\n\nL'indagine copre il periodo dal dicembre 2022 all'ottobre 2024 e non è escluso il coinvolgimento di alcuni agenti penitenziari; il numero degli indagati potrebbe salire. I sindacati della polizia penitenziaria hanno chiesto più personale, tecnologie migliori e pene più dure per chi porta o tiene telefoni in carcere. Sono accuse ancora da verificare in un processo.",
+          "perche": "Perché conta: mostra quanto in alcune carceri italiane i detenuti più violenti possano prendere il controllo, con rischi per altri detenuti, agenti e magistrati.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/09/il-carcere-di-matera-in-mano-al-clan-mafioso-19-arresti_d7eae774-e663-426c-9a9f-9af955f06305.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/09/diciannove-arresti-associazione-a-delinquere-stampo-mafioso-carcere-matera/"
+            }
+          ],
+          "parole": [
+            "Matera",
+            "carcere",
+            "mafia",
+            "Nuova Mafia Lucana",
+            "DIA",
+            "Potenza",
+            "Sacra Corona Unita"
+          ]
+        },
+        {
+          "titolo": "Corte costituzionale: i detenuti che lavorano per il carcere vanno pagati come i lavoratori liberi",
+          "testo": "La Corte costituzionale ha dichiarato illegittima la norma dell'ordinamento penitenziario del 1975 che fissava in automatico la paga dei detenuti che lavorano per l'amministrazione delle carceri a due terzi di quanto prevede il contratto collettivo per lo stesso lavoro, cioè circa un terzo in meno. Riguarda circa 19mila persone, che in carcere fanno pulizie, cucina, distribuzione dei pasti, manutenzione, magazzino, lavori di sartoria, falegnameria e calzoleria, lavori agricoli nelle colonie penali, compiti amministrativi o assistenza ad altri detenuti.\n\nDa ora quei due terzi diventano solo il minimo: il detenuto che dimostra di aver svolto un lavoro dello stesso livello di quello di un lavoratore libero può chiedere la paga piena, e un'eventuale riduzione dovrà essere giustificata da una ragione valida. Non c'è però un aumento automatico: sono i singoli a doverlo chiedere e, se l'amministrazione non si adegua, possono rivolgersi a un giudice. Poiché la Corte non ha limitato nel tempo gli effetti della sentenza, potrebbero essere chiesti anche gli arretrati.\n\nIl caso è partito dal ricorso di un detenuto alla sezione lavoro del tribunale di Roma. Per i giudici la riduzione automatica violava l'articolo 36 della Costituzione, che garantisce una retribuzione adeguata al lavoro svolto, e contrastava con lo scopo della pena, che deve aiutare il reinserimento; il lavoro in carcere è considerato uno degli strumenti che riducono il rischio di tornare a commettere reati. La Corte ha scritto che sarebbe opportuno che le carceri adeguassero subito le paghe, per evitare una valanga di ricorsi.",
+          "perche": "Perché conta: cambia i costi per l'amministrazione penitenziaria e potrebbe aprire migliaia di ricorsi, anche per il lavoro già svolto.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/09/lavoro-carcere-stipendio-corte-costituzionale/"
+            }
+          ],
+          "parole": [
+            "Corte costituzionale",
+            "carceri",
+            "detenuti",
+            "lavoro",
+            "stipendi",
+            "articolo 36"
+          ]
+        },
+        {
+          "titolo": "Ucraina, oggi Meloni in Parlamento: il centrosinistra non trova l'accordo e presenta cinque risoluzioni diverse",
+          "testo": "Oggi la presidente del Consiglio Giorgia Meloni fa le sue comunicazioni alle Camere, e dopo il suo intervento i gruppi votano le risoluzioni, cioè i testi che danno un indirizzo al governo. Sull'Ucraina l'opposizione si presenterà divisa: la riunione dei capigruppo del centrosinistra, che stanno lavorando a un programma comune di governo, si è chiusa mercoledì sera senza un'intesa, e Pd, Movimento 5 Stelle, Alleanza Verdi e Sinistra, Italia Viva e Più Europa presenteranno ciascuno una propria risoluzione.\n\nIl capogruppo del Pd al Senato Francesco Boccia ha minimizzato: ha detto che la questione si sta valutando insieme, che non è una priorità e che, visto l'ordine del giorno, una risoluzione comune non è necessaria perché ci sono sensibilità diverse sul modo di fare opposizione; ha aggiunto che, quando il centrosinistra sarà maggioranza, presenterà testi unitari. Al punto stampa c'erano anche i capigruppo Luca Pirondini (M5S), Peppe De Cristofaro (AVS) e Raffaella Paita (Italia Viva). I capigruppo potrebbero rivedersi venerdì.\n\nPer la maggioranza, l'ANSA segnala una bozza di risoluzione del centrodestra dedicata al sostegno finanziario all'Ucraina per il 2027. I giornali di oggi mettono queste divisioni tra le notizie politiche principali della giornata.",
+          "perche": "Perché conta: il voto di oggi indica la linea dell'Italia sull'Ucraina e mostra quanto il centrosinistra sia ancora lontano da una posizione comune in politica estera.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/manca-lintesa-su-kiev-non-ce-la-risoluzione-unitaria-del-centrosinistra_0cc89d13-1841-4693-8450-cc8552d7f63e.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/10/le-prime-pagine-di-oggi-4759"
+            }
+          ],
+          "parole": [
+            "Ucraina",
+            "Meloni",
+            "risoluzioni",
+            "centrosinistra",
+            "Pd",
+            "M5S",
+            "Boccia"
+          ]
+        }
+      ]
+    },
+    "mondo": {
+      "articoli": [
+        {
+          "titolo": "Israele, oggi la fiducia al governo Eisenkot: Netanyahu passa all'opposizione",
+          "testo": "Oggi pomeriggio la Knesset, il parlamento israeliano, vota la fiducia al nuovo governo guidato da Gadi Eisenkot, ex capo di stato maggiore dell'esercito; subito dopo è previsto il giuramento del 38° governo della storia del paese. È un governo di minoranza: conta 53 deputati su 120 contro i 46 del blocco di Benjamin Netanyahu. I 53 sono i 46 del cosiddetto «blocco del cambiamento», guidato da Avigdor Liberman, Yair Lapid e Yair Golan, più i 7 del partito ultraortodosso Ebraismo Unito. Il partito arabo islamico Ra'am (8 seggi) ha detto che voterà a favore, mentre la Lista Araba Unita (11 seggi) dovrebbe astenersi.\n\nLa svolta è stata l'accordo con gli ultraortodossi, che hanno lasciato la loro storica alleanza con Netanyahu in cambio di ampie concessioni: resta lo status quo sulle questioni religiose, su cui avranno diritto di veto, ed entro 90 giorni dovrà essere presentata una legge fondamentale sull'esenzione dal servizio militare per gli studenti religiosi, condizione per approvare il bilancio. Due deputati ultraortodossi potrebbero votare contro e uno del blocco del cambiamento si è detto deluso, ma secondo l'ANSA la fiducia non dovrebbe essere in pericolo.\n\nIl programma prevede una commissione d'inchiesta sul 7 ottobre entro 14 giorni, l'adesione al piano in 20 punti di Donald Trump per Gaza (con l'arrivo della forza internazionale atteso a gennaio), l'impegno a impedire che l'Iran abbia armi nucleari, una stretta sui coloni violenti e l'annullamento entro 30 giorni di alcune decisioni dell'ex ministro Bezalel Smotrich sulla Cisgiordania. Netanyahu, all'opposizione per la prima volta dal 2021, ha parlato a una manifestazione davanti al parlamento promettendo battaglia contro quello che ha definito un governo truffa.",
+          "perche": "Perché conta: dopo anni di governi Netanyahu cambia la guida di Israele, con effetti su Gaza, sull'Iran e sui rapporti con l'Europa; ma la maggioranza è fragile.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/09/-al-via-il-governo-eisenkot-netanyahu-capo-dellopposizione-_da09447c-1bd3-42aa-974e-07f1f45e1941.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/10/le-prime-pagine-di-oggi-4759"
+            }
+          ],
+          "parole": [
+            "Israele",
+            "Eisenkot",
+            "Netanyahu",
+            "Knesset",
+            "ultraortodossi",
+            "Gaza"
+          ]
+        },
+        {
+          "titolo": "Germania, Weidel (AfD): «Se governiamo taglieremo i fondi all'Unione europea e non pagheremo i debiti di Roma e Parigi»",
+          "testo": "Il giorno dopo l'elezione di Ulrich Siegmund a governatore della Sassonia-Anhalt, il primo di Alternative für Deutschland a guidare uno stato tedesco, la leader del partito Alice Weidel ha detto in una conferenza stampa a Berlino che, se AfD andasse al governo nazionale, ridurrebbe i contributi della Germania al bilancio dell'Unione europea e non accetterebbe di finanziare i debiti di altri paesi, citando espressamente Italia e Francia. Ha attaccato la presidente della Commissione Ursula von der Leyen, sostenendo che l'Unione ha un deficit di democrazia, e la Banca centrale europea, che secondo lei continuerà ad aiutare i paesi più indebitati.\n\nWeidel ha chiesto al cancelliere Friedrich Merz di rompere il «muro tagliafuoco», cioè la regola dei partiti tradizionali di non collaborare con AfD, sostenendo che la CDU potrebbe mantenere le sue promesse solo alleandosi con lei. A una domanda dell'ANSA sulla possibilità di ammorbidire le posizioni come ha fatto il partito di Giorgia Meloni, ha risposto rimandando al programma del partito; ha evitato invece le domande sui rapporti con la Russia.\n\nMerz, contestato in parlamento da Verdi e Sinistra perché alcuni deputati della CDU avrebbero votato in segreto per Siegmund, cosa che lui nega, ha detto che la Germania non tornerà a un nazionalismo rozzo né uscirà dalla NATO. Il leader della CSU bavarese Markus Söder ha escluso collaborazioni con AfD così com'è oggi. Molti giornali italiani di oggi aprono proprio con le parole di Weidel sul bilancio europeo.",
+          "perche": "Perché conta: la Germania è il primo contribuente del bilancio europeo; la crescita di AfD rende più difficili le trattative sui fondi europei, compresi quelli che arrivano all'Italia.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/09/weidel-taglieremo-fondi-alla-ue-e-non-finanzieremo-i-debiti-degli-altri-stati_30518b06-8a07-4653-8a44-8c680185e0d9.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/10/le-prime-pagine-di-oggi-4759"
+            }
+          ],
+          "parole": [
+            "Germania",
+            "AfD",
+            "Alice Weidel",
+            "Unione europea",
+            "bilancio europeo",
+            "Merz"
+          ]
+        },
+        {
+          "titolo": "Messico, Sheinbaum dice no alle operazioni degli Stati Uniti contro i cartelli sul suo territorio",
+          "testo": "La presidente del Messico Claudia Sheinbaum ha escluso che agenti statunitensi possano condurre operazioni di sicurezza in territorio messicano. Ha risposto così a dichiarazioni del segretario alla Sicurezza interna degli Stati Uniti, Markwayne Mullin, dicendo in sostanza che Washington vorrebbe agire direttamente in Messico ma che questo non è possibile.\n\nSheinbaum ha spiegato che la collaborazione con gli Stati Uniti contro i cartelli della droga resta limitata allo scambio di informazioni di intelligence, mentre gli interventi sul terreno spettano solo alle forze messicane. Ha anche chiesto alla DEA, l'agenzia antidroga statunitense, di chiarire il suo ruolo nella «guerra alla droga» cominciata circa vent'anni fa, collegando quella strategia e le ingerenze americane all'aumento della violenza nel paese.\n\nLa presidente ha parlato nella sede del ministero della Sicurezza a Città del Messico, mostrando un grafico sull'andamento medio degli omicidi volontari. Per ora ha escluso una protesta diplomatica formale, sostenendo che la posizione del Messico sulla sovranità nazionale è già nota all'amministrazione di Donald Trump.",
+          "perche": "Perché conta: è uno dei punti di attrito più delicati tra Stati Uniti e Messico, legato anche a commercio e migrazioni.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/messico-sheinbaum-respinge-lipotesi-di-operazioni-usa-contro-i-cartelli_a2040fd8-1b4d-4f0c-baab-53a3449388a7.html"
+            }
+          ],
+          "parole": [
+            "Messico",
+            "Sheinbaum",
+            "Stati Uniti",
+            "cartelli",
+            "DEA",
+            "sovranità"
+          ]
+        },
+        {
+          "titolo": "Iran, un giorno di chiusura generale per risparmiare gas: la guerra aggrava la crisi energetica",
+          "testo": "Il governo iraniano ha dichiarato mercoledì 9 dicembre giorno festivo in tutto il paese per risparmiare energia, soprattutto il gas usato per il riscaldamento, e anche per rallentare la diffusione dell'influenza. Sono rimasti chiusi uffici pubblici, scuole, università, impianti sportivi e negozi; gli studenti hanno potuto seguire le lezioni online.\n\nL'Iran ha alcune delle riserve di gas naturale più grandi al mondo, ma soffre da anni di carenze stagionali: d'inverno per il riscaldamento delle case, d'estate per l'elettricità dei condizionatori. Nel nord del paese le temperature invernali scendono spesso sotto zero. La guerra in corso con Israele e Stati Uniti ha peggiorato la situazione, perché gli attacchi hanno colpito infrastrutture importanti per la produzione e la distribuzione del gas.\n\nGià nelle settimane scorse il governo aveva chiesto ai cittadini di ridurre i consumi e aveva annunciato limitazioni nella distribuzione dell'elettricità. L'8 dicembre la portavoce del governo, Fatemeh Mohajerani, ha chiesto a tutta la popolazione di collaborare, ricordando che sono le famiglie a consumare la quota più grande di gas. Negli ultimi mesi Il Post ha raccontato anche la mancanza di elettricità e riscaldamento e il rapido peggioramento dell'economia iraniana.",
+          "perche": "Perché conta: le difficoltà interne dell'Iran pesano sulla guerra nel Golfo, che fa salire i prezzi di gas e petrolio anche in Italia.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/09/iran-chiusure-risparmio-carburante/"
+            }
+          ],
+          "parole": [
+            "Iran",
+            "gas",
+            "crisi energetica",
+            "guerra",
+            "riscaldamento"
+          ]
+        }
+      ]
+    },
+    "economia": {
+      "articoli": [
+        {
+          "titolo": "La Fed alza ancora i tassi, all'unanimità. Trump: «Vuole distruggere l'economia»",
+          "testo": "La Federal Reserve, la banca centrale degli Stati Uniti, ha alzato i tassi d'interesse di 0,25 punti, portandoli tra il 4 e il 4,25 per cento. La decisione, presa all'unanimità dal comitato che decide la politica monetaria, era attesa dagli analisti ed è il secondo rialzo dell'anno dopo quello di settembre, il primo in tre anni. Le previsioni dei membri della Fed indicano almeno altri due rialzi nel 2027, il doppio di quanto stimato a settembre.\n\nIl motivo è l'inflazione, arrivata al 3,7 per cento, il livello più alto da tre anni, spinta soprattutto dalla crisi energetica legata alla guerra in Medio Oriente. Il presidente della Fed Kevin Warsh ha detto che i prezzi restano troppo alti e che l'obiettivo è riportare l'inflazione al 2 per cento; ha descritto un'economia che cresce, con consumi e investimenti solidi e disoccupazione quasi stabile. Ha anche avvertito che qualcuno sta usando l'intelligenza artificiale per attaccare banche e aziende e destabilizzare il sistema finanziario.\n\nDonald Trump, che aveva voluto Warsh alla guida della Fed e chiedeva un taglio deciso, ha scritto che la banca centrale sta facendo di tutto per distruggere l'economia e che i tassi andrebbero abbassati per ridurre il debito pubblico. Nel fine settimana una sua assistente, Natalie Harp, aveva scritto ai membri del consiglio della Fed per conto del presidente; Warsh ha detto di non aver ricevuto quel messaggio e di avere un ottimo rapporto con Trump. Tassi più alti rendono più cari mutui e prestiti e rallentano l'economia; il rischio, ricorda Il Post, è una recessione.",
+          "perche": "Perché conta: le decisioni della Fed influenzano il dollaro, le Borse e le scelte della Banca centrale europea, e quindi anche i tassi dei mutui in Italia.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi.-la-furia-di-trump-vuole-distruggere-leconomia_45b630df-d655-4ee5-840a-aca82da4e6b3.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/09/federal-reserve-tassi-dinteresse-inflazione-dicembre-2026/"
+            }
+          ],
+          "parole": [
+            "Federal Reserve",
+            "tassi d'interesse",
+            "Warsh",
+            "Trump",
+            "inflazione",
+            "Stati Uniti"
+          ]
+        },
+        {
+          "titolo": "Euro digitale, accordo tra Parlamento europeo e governi: sarà gratuito, e i negozi non potranno rifiutare i contanti",
+          "testo": "Nella notte Parlamento europeo e Consiglio dell'Unione europea, cioè i governi, hanno raggiunto un accordo politico sulle regole dell'euro digitale, la moneta elettronica emessa direttamente dalla Banca centrale europea, e su una serie di norme per proteggere l'uso dei contanti. L'euro digitale sarà un mezzo di pagamento valido in tutta l'area euro, utilizzabile anche senza connessione internet, e affiancherà carte e app private. I cittadini avranno un portafoglio digitale collegato al proprio conto in banca.\n\nLe funzioni di base, cioè tenere, inviare e ricevere euro digitali, saranno gratuite per i consumatori; le banche potranno far pagare solo servizi aggiuntivi, e le commissioni a carico dei negozianti avranno un tetto. La Bce fisserà una cifra massima che ciascuno potrà tenere nel portafoglio, dentro un limite deciso dai governi e rivedibile ogni due anni; la cifra non è ancora nota. I negozi fisici avranno 18 mesi dal lancio per cominciare ad accettarlo. Sono previste misure per le persone più fragili.\n\nPer il contante, salvo poche eccezioni, sarà vietato rifiutare banconote e monete, e gli Stati dovranno garantire che si possano prelevare in tutto il territorio, anche in caso di gravi guasti ai pagamenti elettronici. Il ministro delle Finanze irlandese Simon Harris, per la presidenza di turno, ha parlato di un accordo storico. L'obiettivo dichiarato è rendere l'Europa meno dipendente dai circuiti di pagamento stranieri. I testi devono ancora essere approvati formalmente; una sperimentazione è attesa nel 2027 e la data del lancio la deciderà la Bce.",
+          "perche": "Perché conta: in pochi anni anche in Italia si potrà pagare con una moneta digitale pubblica, e il diritto di pagare in contanti sarà garantito per legge europea.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/accordo-tra-parlamento-europeo-e-consiglio-ue-ok-alleuro-digitale_78f9b521-524b-4c43-a6b9-104b4639cdfe.html"
+            }
+          ],
+          "parole": [
+            "euro digitale",
+            "BCE",
+            "contanti",
+            "Unione europea",
+            "pagamenti"
+          ]
+        },
+        {
+          "titolo": "Spotify licenzia circa 400 dipendenti, il 5 per cento, e prepara altri tagli nel 2027",
+          "testo": "Spotify, la più grande piattaforma di musica in streaming, ha annunciato il licenziamento di circa 400 dipendenti, più o meno il 5 per cento del personale. Lo hanno comunicato i due amministratori delegati, Alex Norström e Gustav Söderström. Sono i primi licenziamenti di massa dal 2023, quando l'azienda svedese aveva tagliato in più fasi circa 1.500 posti.\n\nSecondo i due dirigenti l'azienda è in buona salute economica, ma il settore sta vivendo il cambiamento più grande dai tempi della pirateria e del passaggio all'ascolto sugli smartphone, e questo è il momento di semplificare l'organizzazione. Spotify valuta di chiudere la sede nei Paesi Bassi e di ridurre il personale in Germania, concentrando il lavoro in pochi grandi centri: Stoccolma, Londra, San Paolo, New York, Singapore e Los Angeles. Altri cambiamenti, che secondo l'ANSA potrebbero toccare circa 250 posti nel 2027, devono essere discussi con le rappresentanze dei lavoratori.\n\nChi viene licenziato manterrà stipendio e, dove previsto, assicurazione sanitaria fino alla fine dell'anno e riceverà una buonuscita. L'ANSA colloca la decisione nel clima di preoccupazione del settore per la musica prodotta con l'intelligenza artificiale, che rischia di riempire i cataloghi; l'azienda però non ha indicato l'intelligenza artificiale come motivo dei tagli.",
+          "perche": "Perché conta: è un segnale di quanto stia cambiando l'industria musicale, e Spotify è il servizio usato da milioni di italiani.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/09/spotify-licenziamenti/"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/spotify-taglia-400-posti-di-lavoro-non-esclude-altre-riduzioni-nel_4e4d3ad9-5f5a-40a6-b070-653202f382eb.html"
+            }
+          ],
+          "parole": [
+            "Spotify",
+            "licenziamenti",
+            "musica",
+            "streaming",
+            "lavoro"
+          ]
+        },
+        {
+          "titolo": "Stati Uniti, la Camera approva limiti alla compravendita di azioni per parlamentari, presidente e giudici",
+          "testo": "La Camera dei rappresentanti degli Stati Uniti ha approvato una legge che limita la compravendita di azioni da parte del presidente, del vicepresidente, dei membri del Congresso e dei giudici della Corte suprema, con l'obiettivo di impedire che traggano profitto dalle informazioni a cui hanno accesso. Le regole valgono anche per coniugi e figli a carico. Chi possiede già titoli potrà tenerli o venderli.\n\nLa proposta è del deputato repubblicano Bryan Steil ed è stata esaminata con una procedura accelerata, che richiedeva i due terzi dei voti: è passata grazie al sostegno di decine di deputati democratici. L'ANSA non riporta il conteggio dei voti. È una versione più morbida di un'altra proposta repubblicana, quella di Anna Paulina Luna, che avrebbe vietato anche le scommesse sui «mercati delle previsioni» e coinvolto un numero più ampio di funzionari federali.\n\nIl testo passa ora al Senato, dove le sue possibilità restano incerte e non ci sono ancora tempi. Da anni a Washington si discute dei conflitti di interesse dei politici che investono in Borsa, e le proposte per vietarlo hanno sostegno in entrambi i partiti ma si sono sempre arenate.",
+          "perche": "Perché conta: se diventasse legge, sarebbe una delle regole anticorruzione più importanti degli ultimi anni negli Stati Uniti.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/camera-usa-approva-stretta-a-trading-di-borsa-per-legislatori-e-massimi-funzionari_983ba78b-6fc6-42d3-92f1-a0676a059e9d.html"
+            }
+          ],
+          "parole": [
+            "Stati Uniti",
+            "Congresso",
+            "Borsa",
+            "conflitto di interessi",
+            "Bryan Steil"
+          ]
+        }
+      ]
+    },
+    "tech": {
+      "articoli": [
+        {
+          "titolo": "Scandalo Nvidia, l'azienda rivela di aver ricevuto un mandato dei giudici su Megaspeed già prima del caso Huang",
+          "testo": "Nvidia, la più importante azienda al mondo di chip per l'intelligenza artificiale, ha reso noto per la prima volta di aver ricevuto un mandato di comparizione da un gran giurì federale degli Stati Uniti riguardo a Megaspeed, un suo cliente con sede a Singapore indagato per aver portato illegalmente chip in Cina. L'informazione è contenuta nel rapporto trimestrale che l'azienda ha depositato mercoledì in ritardo, alla fine di un periodo di tolleranza di cinque giorni: se avesse mancato anche quella scadenza avrebbe rischiato di essere esclusa dal Nasdaq, la Borsa dei titoli tecnologici.\n\nSecondo il documento, il mandato era arrivato prima che emergessero i rapporti tra Alice Huang, ex dirigente di primo piano di Nvidia, e l'amministratore delegato Jensen Huang. Il 7 dicembre si era saputo che il dipartimento della Giustizia indaga su Alice Huang come possibile agente straniero, e nei giorni scorsi tre persone sono state incriminate per aver portato chip in Cina per conto di Megaspeed.\n\nL'ANSA non riporta commenti di Nvidia, di Megaspeed o delle autorità, né i dettagli delle accuse. Sulla stessa pagina l'agenzia segnala che Jensen Huang ha accettato uno stipendio annuo di un dollaro, senza collegare le due notizie.",
+          "perche": "Perché conta: lo scandalo tocca l'azienda simbolo del boom dell'intelligenza artificiale e la sfida tecnologica tra Stati Uniti e Cina.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/nvidia-ricevuto-mandato-di-comparizione-su-megaspeed-prima-dello-scandalo-huang_3d41699e-7a46-425c-a101-b87e8bb47ae4.html"
+            }
+          ],
+          "parole": [
+            "Nvidia",
+            "Megaspeed",
+            "Jensen Huang",
+            "Alice Huang",
+            "chip",
+            "Cina"
+          ]
+        },
+        {
+          "titolo": "Il Regno Unito vieterà i social ai minori di 16 anni dal 26 maggio 2027",
+          "testo": "Il governo britannico ha fissato la data: dal 26 maggio 2027 le aziende non potranno più offrire i social network ai minori di 16 anni. Tecnicamente non si vieta ai ragazzi di usarli, ma si proibisce alle piattaforme di accettarli, con lo scopo dichiarato di proteggerne la salute mentale e lo sviluppo. Il divieto era stato annunciato a giugno, ma finora mancava la data.\n\nUna lista ufficiale non c'è ancora: le aziende dovranno dichiararsi entro fine aprile e si stima che i servizi coinvolti siano circa 200. Rientrano quelli con più di un milione di utenti al mese e funzioni come lo scorrimento infinito o la condivisione di contenuti degli utenti; secondo il ministero competente ci saranno YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest e Threads. Restano esclusi videogiochi, musica e podcast in streaming, app di messaggi come WhatsApp e Signal e siti di informazione. Chi non rispetta le regole rischia multe fino a 18 milioni di sterline o al 10 per cento del fatturato mondiale, e il blocco nel paese; genitori e ragazzi non saranno puniti.\n\nA controllare sarà Ofcom, l'autorità delle comunicazioni, che riceverà 20 milioni di sterline in più e pubblicherà a breve le linee guida; la sua direttrice Melanie Dawes ha invitato le aziende a prepararsi subito. La commissaria per l'infanzia Rachel de Souza approva ma vorrebbe arrivare ai 18 anni per le piattaforme più rischiose, mentre alcuni esperti chiedono che i limiti non danneggino privacy e libertà d'espressione dei ragazzi. Non c'è ancora consenso scientifico sull'efficacia di questi divieti. Misure simili esistono o sono annunciate in Australia, Malesia, Francia e Spagna.",
+          "perche": "Perché conta: dopo l'Australia anche un grande paese europeo applica il divieto, e il dibattito è aperto anche in Italia e nell'Unione europea.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/09/regno-unito-divieto-social-minori-16-anni-maggio-2027/"
+            }
+          ],
+          "parole": [
+            "Regno Unito",
+            "social network",
+            "minori",
+            "Ofcom",
+            "divieto",
+            "TikTok"
+          ]
+        },
+        {
+          "titolo": "Australia, TikTok è la prima piattaforma multata per la legge che vieta i social ai minori di 16 anni",
+          "testo": "eSafety, l'autorità indipendente australiana che vigila sui social network, ha multato TikTok per 364mila dollari australiani, poco più di 220mila euro. È la prima sanzione applicata in base alla legge che dal dicembre 2025 vieta i social ai minori di 16 anni, la prima di questo tipo al mondo.\n\nIl motivo non è aver lasciato iscritti dei ragazzini, ma non aver fornito tutte le informazioni richieste durante un'indagine aperta a marzo, che riguarda anche Facebook, Instagram, Snapchat e YouTube: eSafety dubita che queste aziende stiano facendo abbastanza per rispettare il divieto. Per questo tipo di violazione considerata minore la cifra è il massimo previsto, ma resta piccola rispetto ai ricavi di TikTok; per le violazioni gravi le multe possono superare i 100 milioni di dollari australiani, dopo che a settembre il governo ha raddoppiato i massimi.\n\nLa legge obbliga le piattaforme a verificare che gli utenti abbiano almeno 16 anni, chiedendo l'età o usando sistemi di verifica e controlli incrociati. Gli esperti hanno dubitato fin dall'inizio della sua efficacia, e una delle critiche principali è che molti account di minori già attivi non sono stati chiusi. La stessa ministra delle Comunicazioni Anika Wells ha ammesso di recente che la legge non funziona come sperato, attribuendo la colpa allo scarso impegno delle aziende. Il Post non riporta una risposta di TikTok.",
+          "perche": "Perché conta: l'Australia è il modello a cui guardano Regno Unito ed Europa, e i suoi problemi di applicazione mostrano quanto sia difficile far rispettare questi divieti.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/09/tiktok-multato-australia-legge-divieto-minori-16-anni/"
+            }
+          ],
+          "parole": [
+            "Australia",
+            "TikTok",
+            "eSafety",
+            "social network",
+            "minori",
+            "multa"
+          ]
+        },
+        {
+          "titolo": "Giappone, piano del governo per avere 350mila robot guidati dall'intelligenza artificiale entro il 2030",
+          "testo": "Il governo giapponese della prima ministra Sanae Takaichi ha presentato un piano di crescita basato sulla collaborazione tra Stato e imprese per rilanciare l'economia puntando sulla robotica e sulla cosiddetta intelligenza artificiale «fisica», quella che permette a macchine e robot di muoversi e lavorare da soli.\n\nGli obiettivi per il 2030 sono ambiziosi: 350mila robot controllati dall'intelligenza artificiale in funzione, circa il 30 per cento del mercato mondiale della robotica, vendite per oltre 2.000 miliardi di yen (circa 11,4 miliardi di euro), vendite di semiconduttori prodotti in Giappone per 15mila miliardi di yen, il triplo del 2020, e 10mila veicoli a guida autonoma in strada. Il piano individua 55 prodotti e tecnologie in 17 settori strategici, di cui 28 considerati prioritari, a partire da chip e intelligenza artificiale.\n\nÈ previsto anche un mercato interno di tecnologie a doppio uso, civile e militare, da circa 9mila miliardi di yen entro il 2031. Il governo punta ad attirare oltre 370mila miliardi di yen di investimenti pubblici e privati entro il 2040, con i prossimi cinque anni considerati decisivi. Il piano deve essere approvato formalmente dal governo entro la fine dell'anno. L'ANSA non indica come saranno divisi gli investimenti tra pubblico e privato.",
+          "perche": "Perché conta: il Giappone scommette sui robot per rilanciare la sua economia; è una sfida diretta a Cina e Stati Uniti in un settore dove anche l'industria europea è in gara.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/topnews/2026/12/10/giappone-piano-per-350.000-robot-con-ai-entro-il-2030_16db2a2f-0360-4557-8a6b-8e76d31cc003.html"
+            }
+          ],
+          "parole": [
+            "Giappone",
+            "robot",
+            "intelligenza artificiale",
+            "Takaichi",
+            "semiconduttori"
+          ]
+        }
+      ]
+    },
+    "clima": {
+      "articoli": [
+        {
+          "titolo": "La Commissione europea propone di vietare le gabbie negli allevamenti di polli e l'uccisione dei pulcini maschi",
+          "testo": "La Commissione europea ha proposto di vietare l'allevamento di pollame in gabbia in tutti i paesi dell'Unione e l'uccisione sistematica dei pulcini maschi, che nella produzione di uova vengono soppressi pochi giorni dopo la nascita, di solito triturati o soffocati, perché non depongono uova. Al loro posto la Commissione indica tecniche come il riconoscimento del sesso già dentro l'uovo. Le nuove regole varrebbero anche per il pollame importato da fuori dall'Unione.\n\nPer adeguarsi gli allevatori avrebbero tempi lunghi: dodici anni per eliminare le gabbie e cinque per smettere di uccidere i pulcini. La proposta prevede anche criteri uguali in tutta l'Unione per valutare il benessere degli animali e chiede al settore delle pellicce di abbandonare volontariamente l'allevamento di animali da pelliccia. Entro la prima metà del 2027 la Commissione intende proporre anche nuove regole per i maiali, sostituendo le gabbie individuali con recinti più ampi.\n\nPer diventare legge la proposta dovrà essere approvata dal Parlamento europeo e dai governi. Alcuni paesi si sono già mossi: Francia e Germania vietano l'uccisione dei pulcini dal 2022, l'Italia lo farà dal 2027. Il Post non riporta stime dei costi né reazioni di allevatori e associazioni.",
+          "perche": "Perché conta: cambierebbe il modo in cui si producono uova e carne di pollo in Europa, con effetti su allevatori e prezzi anche in Italia.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/09/europa-proposta-divieto-gabbie-pulcini-pollame/"
+            }
+          ],
+          "parole": [
+            "benessere animale",
+            "allevamenti",
+            "pollame",
+            "pulcini",
+            "Commissione europea",
+            "uova"
+          ]
+        },
+        {
+          "titolo": "Texas, l'amministrazione Trump porta in tribunale i proprietari di terre di Big Bend per costruire il muro al confine",
+          "testo": "Il dipartimento della Giustizia degli Stati Uniti ha fatto causa ai proprietari di sette terreni lungo il Rio Grande, nella regione texana di Big Bend, per ottenere l'accesso e poter fare i rilievi necessari al muro di confine con il Messico: barriere, luci, telecamere e sensori. Le cause riguardano proprietà nelle contee di Hudspeth e Presidio, da 20 a oltre 2.200 acri. Di solito il governo prima misura i terreni, poi prova a comprarli e, se i proprietari rifiutano, può espropriarli.\n\nTra i proprietari ci sono Concepcion Prieto, un veterano di 88 anni la cui famiglia vive lì da generazioni, e Bill Guerra-Addington, 70 anni, che da oltre un secolo ha con la sua famiglia un ranch e che fa già parte di una causa per fermare i lavori. Gli oppositori dicono che il muro d'acciaio, alto circa nove metri, danneggerebbe agricoltura e allevamento, taglierebbe l'accesso al fiume per persone e animali selvatici e rovinerebbe i cieli notturni bui della zona. Per accelerare i lavori il governo ha sospeso decine di leggi, comprese quelle sulle specie in pericolo e sulla valutazione ambientale.\n\nA ottobre un tribunale aveva fermato i lavori in tre contee, ma a novembre la Corte suprema ha permesso di riprenderli in attesa della sentenza. Quella di Big Bend è la zona di frontiera più grande ma quella con meno migranti fermati. Anche la commissaria repubblicana alle terre del Texas, Dawn Buckingham, ha sostenuto in tribunale che il progetto minaccia il diritto di proprietà. Il governo non ha risposto alle domande di Inside Climate News.",
+          "perche": "Perché conta: mostra come la politica sui migranti di Trump si scontri con la tutela di una delle aree naturali più intatte degli Stati Uniti.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/09122026/trump-administration-sues-landowners-over-border-wall-access/"
+            }
+          ],
+          "parole": [
+            "Texas",
+            "Big Bend",
+            "muro di confine",
+            "Trump",
+            "Rio Grande",
+            "ambiente"
+          ]
+        },
+        {
+          "titolo": "Oregon, riportare le lontre marine per salvare le foreste di alghe: i pescatori di granchi sono preoccupati",
+          "testo": "Lungo la costa dell'Oregon cresce la spinta per riportare le lontre marine, sparite all'inizio del Novecento a causa della caccia per le pellicce: l'ultima sarebbe stata uccisa nel 1906. Oggi vivono in Alaska, Canada, nel nord dello stato di Washington e in California centrale, ma tra le due popolazioni c'è un vuoto di circa 1.300 chilometri. Un piano ufficiale non esiste ancora, ma tribù native, scienziati e associazioni stanno raccogliendo fondi e dati.\n\nIl motivo è anche climatico. Dal 2010 l'Oregon ha perso circa due terzi delle sue foreste di alghe giganti: il riscaldamento del mare ha favorito i ricci di mare, mentre una malattia ha decimato le stelle marine che li mangiavano, e i ricci hanno divorato le alghe. Le lontre mangiano ricci e studi in California e Alaska mostrano che dove ci sono loro le foreste di alghe sono più resistenti e trattengono molta più anidride carbonica. Queste foreste proteggono anche le coste dalle mareggiate.\n\nI pescatori di granchi, con oltre 400 barche autorizzate, temono che le lontre, che mangiano ogni giorno circa un quarto del proprio peso, svuotino il mare, come accaduto in Alaska. Un tentativo negli anni Settanta fallì. I promotori rispondono che le lontre si riproducono lentamente e resterebbero poche per decenni, e che potrebbero portare turismo; gli esperti di alghe suggeriscono di partire dal ripopolamento delle stelle marine.",
+          "perche": "Perché conta: è un esempio di come si provi a rendere gli ecosistemi più resistenti al riscaldamento del mare, e di quanto sia difficile conciliarlo con chi vive di pesca.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/09122026/oregon-sea-otter-reintroduction/"
+            }
+          ],
+          "parole": [
+            "Oregon",
+            "lontre marine",
+            "alghe",
+            "riscaldamento degli oceani",
+            "pesca"
+          ]
+        }
+      ]
+    }
+  }
+}
