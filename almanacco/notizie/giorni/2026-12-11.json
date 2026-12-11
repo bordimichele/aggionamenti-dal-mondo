@@ -1,0 +1,418 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-11",
+  "aggiornamenti": [
+    "07:17"
+  ],
+  "sezioni": {
+    "italia": {
+      "articoli": [
+        {
+          "titolo": "Manovra, il governo ritira lo «spalma-Superbonus» e presenta cinque nuove modifiche",
+          "testo": "Il governo ha fatto marcia indietro su una delle norme più contestate della legge di bilancio per il 2027. Giovedì ha depositato in commissione Bilancio della Camera un secondo pacchetto di cinque emendamenti, e il primo cancella l'articolo che avrebbe diluito su dieci anni circa 20,5 miliardi di crediti d'imposta del Superbonus, che chi li possiede avrebbe altrimenti potuto usare per pagare meno tasse già nel 2027. Secondo il governo il ritiro cambia i conti dello Stato ma non mette a rischio gli obiettivi di bilancio. È la seconda retromarcia dopo quella sui tagli alla scuola.\n\nGli altri emendamenti, secondo l'ANSA, portano 525 milioni nel 2027-28 alla Difesa contro le cosiddette minacce ibride, 60 milioni per aiutare le piccole e medie imprese a usare intelligenza artificiale e sicurezza informatica, 5 milioni alle tv locali, 31,7 milioni per la presidenza italiana del Consiglio dell'Unione europea del 2028, un piccolo allargamento dell'Ape sociale (circa 200 persone in più) e più autonomia all'organismo che controlla la sanità.\n\nRestano fuori i temi più pesanti, su cui la maggioranza discute ancora: pensioni, scuola, fondi in più per la sanità (si parla di circa 600 milioni) e il condono edilizio, per il quale il ministero delle Infrastrutture ha preparato una nuova bozza con più tutele contro terremoti e frane e con il termine per presentare domanda spostato a fine 2027. Si valuta anche un intervento per le banche sull'Irap. Le modifiche su questi punti sono attese la prossima settimana.",
+          "perche": "Perché conta: chi ha ancora crediti del Superbonus da usare non vedrà i tempi allungati a dieci anni; le decisioni su pensioni, sanità e condono arriveranno nei prossimi giorni.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/dietrofront-sul-superbonus-piu-fondi-per-lia_a9989c02-1412-49f4-9bdc-8c6c03cd25fb.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/10/manovra-depositati-5-emendamenti-del-governo-dal-superbonus-allia_fa34124c-3498-48b8-9fcb-89702eaa21b5.html"
+            }
+          ],
+          "parole": [
+            "manovra",
+            "legge di bilancio",
+            "Superbonus",
+            "emendamenti",
+            "condono",
+            "pensioni",
+            "governo Meloni"
+          ]
+        },
+        {
+          "titolo": "Consiglio europeo, la Camera approva la linea di Meloni. Sul bilancio Ue: «Proposta non ricevibile»",
+          "testo": "La Camera ha approvato giovedì la risoluzione della maggioranza sulle comunicazioni di Giorgia Meloni in vista del Consiglio europeo di dicembre, con 188 voti a favore e 133 contrari. Le risoluzioni delle opposizioni sono state tutte respinte: il centrosinistra non era riuscito a trovare un testo comune sull'Ucraina e si era presentato diviso.\n\nNel suo intervento la presidente del Consiglio ha detto che la proposta di bilancio pluriennale dell'Unione europea, per l'Italia, non è accettabile così com'è e che un accordo le sembra ancora lontano; ha aggiunto che il governo affronterà la trattativa con attenzione e determinazione. Sull'Ucraina ha detto che la posizione dell'Italia resterà la stessa. Ha anche raccolto un appello su Gaza annunciando altri 5 milioni di euro di aiuti dopo l'alluvione. Dall'opposizione, la segretaria del PD Elly Schlein ha criticato la distanza della premier dai problemi reali del paese.\n\nLa data del vertice però è in dubbio: il presidente del governo spagnolo uscente Pedro Sánchez ha scritto al presidente del Consiglio europeo António Costa chiedendo di rinviarlo alla seconda metà di gennaio, perché un governo provvisorio come il suo ha poteri limitati e un nuovo esecutivo a Madrid dovrebbe essere pienamente operativo per allora. Il ministro e vicepresidente della Commissione Raffaele Fitto ha detto che è giusto aspettare la Spagna per approvare il bilancio europeo.",
+          "perche": "Perché conta: il bilancio pluriennale dell'Unione decide quanti fondi europei arriveranno all'Italia per anni, a partire da agricoltura e coesione; la trattativa potrebbe slittare a gennaio.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/via-libera-della-camera-alla-risoluzione-di-maggioranza-sullue_3cc1d6ba-c3d7-4019-91da-50f3cefee79a.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/meloni-alla-camera-per-le-comunicazioni-in-vista-del-consiglio-ue_c4f53b19-972b-4d18-b3c6-c647e6e36c63.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/sanchez-chiede-a-costa-rinvio-del-consiglio-europeo-da-dicembre-a-gennaio_912eaadc-762a-4b80-99ad-15ed27b50353.html"
+            }
+          ],
+          "parole": [
+            "Meloni",
+            "Consiglio europeo",
+            "bilancio Ue",
+            "Camera",
+            "Ucraina",
+            "Sánchez",
+            "Schlein"
+          ]
+        },
+        {
+          "titolo": "Milano, un ragazzo di 21 anni confessa l'omicidio del sedicenne Riccardo Argint",
+          "testo": "C'è una confessione per l'omicidio di Riccardo Argint, il ragazzo di 16 anni ucciso con una coltellata martedì sera in un parco di via Dezza, nella zona Solari di Milano. Un giovane di 21 anni si è presentato spontaneamente in procura, ha ammesso di averlo colpito ed è stato arrestato. Anche un secondo ragazzo, maggiorenne, risulta indagato, ma non è stato arrestato e la sua posizione è ancora da chiarire.\n\nIl movente non è confermato. Secondo Il Post, chi indaga pensa a un collegamento con un giro di piccolo spaccio: nella casa del ragazzo sono stati trovati circa cento grammi di hashish e più di 1.100 euro in contanti, e vicino al corpo un bilancino di precisione. La rapina è stata esclusa, perché Riccardo aveva ancora con sé telefono e portafogli. Era uscito di casa verso le 22.30 dicendo alla madre che andava a salutare degli amici; è stato trovato poco dopo le 23 da alcuni passanti con una ferita profonda tra addome e torace ed è morto all'ospedale Fatebenefratelli.\n\nLa procura ha disposto l'autopsia e i carabinieri stanno esaminando il suo telefono e ascoltando testimoni; il parco non è coperto da telecamere. Il ragazzo, il più piccolo di tre fratelli, studiava in un liceo privato, suonava il pianoforte e aveva giocato nelle giovanili del Milan. L'omicidio ha riaperto il dibattito sulla sicurezza in città e sull'uso dei coltelli tra i giovanissimi.",
+          "perche": "Perché conta: è il seguito del caso che ha scosso Milano; il tema dei coltelli tra i ragazzi è al centro della discussione politica sulla sicurezza.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/10/arresto-omicidio-riccardo-argint-16enne-milano/"
+            }
+          ],
+          "parole": [
+            "Milano",
+            "Riccardo Argint",
+            "omicidio",
+            "coltelli",
+            "giovani",
+            "sicurezza"
+          ]
+        }
+      ]
+    },
+    "mondo": {
+      "articoli": [
+        {
+          "titolo": "Israele, la Knesset dà la fiducia al governo Eisenkot. Netanyahu: «Ogni giorno lavorerò per farlo cadere»",
+          "testo": "Gadi Eisenkot, ex capo di stato maggiore dell'esercito, è diventato giovedì sera il nuovo primo ministro di Israele: il parlamento ha approvato il suo governo di minoranza con 58 voti a favore e 50 contrari, al termine di una seduta molto agitata, con proteste dell'ex ministro di estrema destra Itamar Ben Gvir. Il governo conta 24 ministri. Benjamin Netanyahu, dopo anni al potere, diventa capo dell'opposizione; i due non si sono stretti la mano.\n\nNel discorso di insediamento Eisenkot ha detto che le guerre non sono finite e che gli obiettivi non sono stati raggiunti, citando Hamas a Gaza e la minaccia dell'Iran; ha promesso più reclute per un esercito a corto di soldati, ha confermato l'impegno nel piano di Trump per Gaza e si è rivolto ai cittadini arabi di Israele promettendo condizioni di vita dignitose. Ha detto che, se non riuscirà a raggiungere i suoi obiettivi, lascerà decidere agli elettori. Si è commosso ricordando il figlio Gal, ucciso a Gaza tre anni fa.\n\nNetanyahu ha definito il nuovo governo pericoloso e ha promesso una battaglia quotidiana per farlo cadere. Trump ha telefonato a Eisenkot per congratularsi, secondo il sito Axios, e il presidente del Consiglio europeo Costa ha detto di voler incontrarlo presto. L'Iran ha accolto con favore la sconfitta di Netanyahu. A Tel Aviv centinaia di persone hanno festeggiato in piazza. La maggioranza però è fragile: il governo non ha i 61 voti su 120 della Knesset.",
+          "perche": "Perché conta: dopo anni finisce l'era Netanyahu; il nuovo governo dovrà gestire le guerre aperte con un sostegno parlamentare molto debole, e potrebbe cambiare il rapporto di Israele con l'Europa.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/svolta-in-israele-nasce-il-fragile-governo-di-eisenkot_1c837db4-252a-4c07-9319-defd4a7518ec.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/il-governo-eisenkot-passa-alla-knesset-con-58-voti-a-favore-50-contrari_b8676872-68f4-4f8d-b77b-0430544cec58.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/israele-iran-plaude-a-sconfitta-di-netanyahu-macellaio-di-gaza_062032e2-a32e-4a74-b640-629423aab0a7.html"
+            }
+          ],
+          "parole": [
+            "Israele",
+            "Eisenkot",
+            "Netanyahu",
+            "Knesset",
+            "governo",
+            "Gaza"
+          ]
+        },
+        {
+          "titolo": "Ucraina, Putin: «Il Donetsk è l'obiettivo principale». Nella notte attacchi su Kiev, due morti",
+          "testo": "Vladimir Putin ha parlato giovedì della guerra e dei rapporti con la NATO con toni molto duri. Ha detto che l'obiettivo principale della Russia in Ucraina è conquistare tutta la regione di Donetsk (quella di Luhansk, l'altra metà del Donbass, è già interamente in mano russa) e ha sostenuto che l'arsenale nucleare russo, contando anche le armi tattiche, sia di gran lunga superiore a quello di tutti i paesi della NATO messi insieme. Ha poi detto che i presunti piani occidentali contro l'exclave russa di Kaliningrad, sul Baltico, servirebbero solo a distogliere l'attenzione dal Mar Nero, ma che Mosca rafforzerà comunque le difese della regione.\n\nProprio su Kaliningrad il presidente ucraino Volodymyr Zelensky ha detto che i servizi militari ucraini hanno ottenuto documenti russi secondo cui Mosca vorrebbe portare le truppe nella regione da circa 3.000 a oltre 40.000 soldati, con una nuova armata. L'affermazione non è stata verificata in modo indipendente.\n\nNella notte la Russia ha di nuovo attaccato la zona di Kiev. Secondo le autorità ucraine, nel distretto di Bucha, alla periferia della capitale, due persone sono morte e sei sono rimaste ferite, e due case sono state distrutte da un incendio. Il ministero della Difesa russo ha detto di aver colpito il ponte Yuzhny sul fiume Dnipro, già chiuso da giorni per attacchi precedenti, una sottostazione elettrica e una grande fabbrica aerospaziale a Dnipro.",
+          "perche": "Perché conta: le parole di Putin indicano che Mosca non intende rinunciare a nuovi territori, e la tensione sul Baltico tocca direttamente i paesi della NATO e dell'Unione europea.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-mosca-pianifica-linvio-di-40mila-uomini-a-kaliningrad_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/putin-le-minacce-a-kaliningrad-solo-per-distrarci-dal-mar-nero_28e48b4b-3125-44fa-a027-936c96e891bd.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/attacco-russo-su-periferia-di-kiev-due-morti-e-sei-feriti_0017175d-7ef8-4516-94dd-5f12223d1750.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/raid-russo-su-kiev-colpito-il-ponte-yuzhny_924bf67c-5243-4caa-97c1-a2550ed184bd.html"
+            }
+          ],
+          "parole": [
+            "Ucraina",
+            "Russia",
+            "Putin",
+            "Zelensky",
+            "Kaliningrad",
+            "Kiev",
+            "Donetsk",
+            "NATO"
+          ]
+        },
+        {
+          "titolo": "Libano, i sostenitori di Hezbollah bloccano la sede del governo: salta la riunione dei ministri",
+          "testo": "A Beirut il primo ministro libanese Nawaf Salam ha dovuto rinviare giovedì una riunione del governo perché sostenitori di Hezbollah, il partito e gruppo armato sciita filo-iraniano, hanno bloccato le strade che portano al suo ufficio nel centro della città, impedendo a diversi ministri di arrivare. Salam ha definito deplorevole che i blocchi stradali fermino il lavoro del governo.\n\nL'esercito libanese è stato schierato fin dal mattino su tutte le strade che conducono al palazzo presidenziale di Baabda, alle porte della capitale. Nel pomeriggio era annunciata anche una marcia di donne e ragazze nella periferia sud di Beirut, la zona dove Hezbollah è più forte; gli organizzatori hanno detto che l'iniziativa non è del partito ma di associazioni di quartiere. Secondo un altro lancio dell'ANSA, Hezbollah ha fatto sapere che i suoi sostenitori resteranno in strada finché non avranno ottenuto quello che chiedono.\n\nL'articolo dell'ANSA descrive la protesta come rivolta contro le autorità senza indicare le richieste precise. La protesta arriva mentre tutta la regione è attraversata dalla guerra che coinvolge Israele, l'Iran e il Golfo, e lo stesso giorno in cui in Israele si è insediato il nuovo governo di Gadi Eisenkot. L'esercito libanese ha evitato scontri presidiando gli accessi ai palazzi istituzionali, da Hadath fino alla vecchia strada per Sidone.",
+          "perche": "Perché conta: lo scontro tra Hezbollah e il governo può destabilizzare il Libano, paese dove l'Italia ha da anni un forte impegno militare e diplomatico.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/ansamed/it/notizie/rubriche/politica/2026/12/10/libano-manifestanti-di-hezbollah-bloccano-ingresso-rinviata-riunione-governo_3d0a1281-a7f6-4e53-ae7b-a0c32c9ccf60.html"
+            }
+          ],
+          "parole": [
+            "Libano",
+            "Hezbollah",
+            "Beirut",
+            "Nawaf Salam",
+            "proteste",
+            "Medio Oriente"
+          ]
+        },
+        {
+          "titolo": "Colombia, l'esercito bombarda un campo di ex FARC dissidenti: almeno 20 morti",
+          "testo": "L'esercito colombiano ha bombardato un accampamento di una fazione dissidente delle FARC nel nord-ovest del paese, uccidendo almeno 20 persone. Lo ha annunciato il presidente Abelardo de la Espriella sul social X, dove ha parlato di 20 «criminali» uccisi, due catturati e due che si sono consegnati alla giustizia, definendo l'operazione devastante.\n\nLe FARC, il principale gruppo guerrigliero colombiano, hanno firmato la pace con lo Stato nel 2016, ma alcune fazioni hanno rifiutato l'accordo e hanno continuato a combattere; il governo le accusa di essere legate al narcotraffico. Secondo l'agenzia ANSA, che riprende l'AFP, la fazione colpita è accusata proprio di collaborare con i trafficanti di droga; il suo nome non è stato reso noto.\n\nNon sono state diffuse altre reazioni, né informazioni sull'identità delle persone uccise o sul luogo preciso dell'accampamento. Le notizie arrivano finora solo dal presidente e dall'esercito, e non c'è stata una verifica indipendente del bilancio. L'operazione rientra nell'offensiva militare contro i gruppi armati che controllano parti del territorio e delle rotte della droga.",
+          "perche": "Perché conta: la Colombia è il principale produttore mondiale di cocaina e la guerra ai gruppi armati influisce sul traffico di droga che arriva anche in Europa.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/bombardato-campo-ribelli-in-colombia-almeno-20-morti_104eb93f-0d30-458e-ade0-9a58b27a2f72.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/bombardato-campo-ribelli-in-colombia-almeno-20-morti_aa704dc8-36b4-4ec2-8b32-86d9c3da004b.html"
+            }
+          ],
+          "parole": [
+            "Colombia",
+            "FARC",
+            "de la Espriella",
+            "bombardamento",
+            "narcotraffico"
+          ]
+        },
+        {
+          "titolo": "Giappone, secondo i media le spese militari saliranno al 3% del PIL entro il 2031",
+          "testo": "Il governo giapponese starebbe preparando un piano di difesa per gli anni 2027-2031 che porterebbe la spesa militare dal 2% al 3% del prodotto interno lordo. Lo riferiscono i media giapponesi, ripresi dall'ANSA: si tratta quindi di indiscrezioni, non di un annuncio ufficiale. Lo stanziamento complessivo sarebbe tra 70mila e 80mila miliardi di yen, fino a circa 460 miliardi di euro, quasi il doppio dei 43mila miliardi del piano attuale.\n\nGran parte dei soldi andrebbe a droni e missili a lungo raggio, e le voci considerate spese per la sicurezza passerebbero da 4 a 12, includendo lo spazio, la protezione civile e quella che viene chiamata guerra cognitiva, cioè la disinformazione. Il piano dovrebbe entrare nei tre documenti fondamentali sulla sicurezza nazionale, che il governo sta rivedendo.\n\nDietro la decisione c'è soprattutto la pressione degli Stati Uniti: l'amministrazione Trump giudica insufficiente lo sforzo di Tokyo e il segretario alla Difesa Pete Hegseth ha indicato come modello la Corea del Sud, che punta al 3,5%. La prima ministra conservatrice Sanae Takaichi, al governo da circa un anno, ha scelto fin dall'inizio di stringere l'alleanza con Washington. Il Giappone aveva già raggiunto il 2% nel 2025, in anticipo sui programmi.",
+          "perche": "Perché conta: è un altro segnale della corsa al riarmo che coinvolge anche l'Europa, dove gli Stati Uniti chiedono agli alleati, Italia compresa, di spendere molto di più per la difesa.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/media-in-giappone-spese-difesa-verso-il-3-del-pil-entro-il-2031_42084ac2-5c7e-4113-be93-b3dabbf2fff6.html"
+            }
+          ],
+          "parole": [
+            "Giappone",
+            "difesa",
+            "spese militari",
+            "Takaichi",
+            "Stati Uniti",
+            "riarmo"
+          ]
+        }
+      ]
+    },
+    "economia": {
+      "articoli": [
+        {
+          "titolo": "Stati Uniti, l'inflazione resta al 3,7%: i carburanti costano il 22% in più di un anno fa",
+          "testo": "A novembre i prezzi negli Stati Uniti sono cresciuti del 3,7% rispetto a un anno prima, lo stesso ritmo del mese precedente e molto sopra il 2% che le banche centrali considerano sano. Il dato è stato pubblicato giovedì, il giorno dopo che la Federal Reserve, la banca centrale americana, aveva alzato ancora i tassi d'interesse proprio per frenare il costo della vita.\n\nA tenere alta l'inflazione è soprattutto l'energia. Rispetto a ottobre i suoi prezzi sono scesi del 4,6%, ma su base annua sono ancora più alti del 13,9%, e i carburanti costano il 22,2% in più di un anno fa: secondo Il Post è l'aumento più forte da quando esistono le statistiche. La causa principale è la crisi energetica cominciata con l'attacco degli Stati Uniti all'Iran a fine febbraio e con la guerra che ne è seguita nel Golfo.\n\nPer il presidente Donald Trump, eletto promettendo di abbassare il costo della vita, il dato è imbarazzante: nei giorni scorsi aveva detto, senza basi, che l'inflazione non esiste, e dopo la decisione della Fed ha di nuovo attaccato la banca centrale, accusandola di voler danneggiare l'economia. Secondo l'ANSA, le borse europee hanno chiuso in calo dopo la pubblicazione del dato, con Milano a -0,6%.",
+          "perche": "Perché conta: un'inflazione alta in America significa tassi alti più a lungo, che pesano anche sui mercati europei, sul cambio dell'euro e sui mutui.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/10/novembre-stati-uniti-inflazione-prezzi/?homepagePosition=19.2"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/borsa-leuropa-resta-debole-dopo-linflazione-usa-milano-06_82c481af-ac62-4d02-8404-5d6be298a781.html"
+            }
+          ],
+          "parole": [
+            "inflazione",
+            "Stati Uniti",
+            "Federal Reserve",
+            "carburanti",
+            "energia",
+            "Trump"
+          ]
+        },
+        {
+          "titolo": "Treni e voli per le feste: secondo Il Post costano spesso il doppio, a volte dieci volte di più",
+          "testo": "Chi deve tornare a casa per Natale paga molto più che in un periodo normale. Il Post ha confrontato circa 22mila biglietti, i treni di Trenitalia e i voli trovati su Google Flights, mettendo a paragone le partenze prima di Natale e i rientri di inizio gennaio con gli stessi giorni della settimana tra fine gennaio e inizio febbraio, e usando il prezzo mediano per escludere i casi estremi.\n\nSui treni, in 57 tratte su 81 tra grandi città il prezzo per partire il 18, 19, 22 o 23 dicembre è nettamente più alto, spesso più del doppio: un Torino-Catania passa da 89 a 220 euro, un Milano-Palermo da 88 a 200. Sugli aerei va peggio: su quasi metà delle 26 tratte dirette esaminate i voli di Natale costano circa dieci volte di più. Un Bologna-Catania del 23 dicembre costa 344 euro contro 55, un Verona-Palermo 231,50 contro 15. Al ritorno gli aumenti sono più contenuti.\n\nLa ragione è il prezzo dinamico, che cambia con la domanda: le compagnie aeree lo usano da anni, Trenitalia lo ha introdotto sulle Frecce dall'inizio del 2026, mentre Italo non lo usa ancora. Le associazioni dei consumatori protestano: Codacons lo chiama una «tassa sugli affetti», Assoutenti chiede più trasparenza e più treni tra Nord e Sud. Ci sono alcune offerte speciali, come il treno Sicilia Express Torino-Palermo da 29,90 euro e quattro Frecciarossa straordinari Torino-Lecce con forti sconti per gli under 30.",
+          "perche": "Perché conta: per chi viaggia tra Nord e Sud o verso le isole, comprare presto e cercare le corse speciali può far risparmiare centinaia di euro.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/10/aumento-prezzi-treni-voli-natale"
+            }
+          ],
+          "parole": [
+            "Natale",
+            "treni",
+            "voli",
+            "prezzi",
+            "Trenitalia",
+            "consumatori",
+            "Sicilia"
+          ]
+        },
+        {
+          "titolo": "Brasile, il Senato approva più tasse per banche e grandi aziende tecnologiche",
+          "testo": "Il Senato brasiliano ha approvato giovedì, con 47 voti a favore e 25 contrari, una legge che aumenta le tasse su banche, grandi aziende tecnologiche e alcuni investimenti finora esenti. Fa parte del pacchetto con cui il governo del presidente Luiz Inácio Lula da Silva vuole aumentare le entrate dello Stato e contenere la crescita della spesa pubblica.\n\nLe misure principali, secondo l'ANSA, sono tre. Le grandi aziende tecnologiche pagheranno una nuova imposta del 5% sui loro ricavi in Brasile. Per le banche sale dal 20 al 25% un contributo che si paga sugli utili. E alcuni titoli molto usati dai risparmiatori, legati al settore immobiliare e all'agricoltura, che finora non erano tassati, avranno un'imposta del 5%. La legge riduce inoltre i fondi a otto enti che si occupano di formazione professionale e assistenza alle imprese.\n\nPoiché il Senato ha modificato il testo, la legge deve tornare alla Camera dei deputati, che dovrebbe votarla nei prossimi giorni, prima della pausa di Natale. L'articolo non indica quanto dovrebbe incassare lo Stato né le reazioni di banche e aziende. Il provvedimento arriva mentre Lula ha appena ricevuto il diploma che lo proclama presidente per la quarta volta, annunciando nuove riforme.",
+          "perche": "Perché conta: il Brasile si aggiunge ai paesi che tassano direttamente i ricavi delle grandi piattaforme digitali, un tema su cui anche l'Italia e l'Europa discutono con gli Stati Uniti.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/brasile-senato-approva-aumento-delle-tasse-su-banche-e-big-tech_953b81ef-858b-4d1b-b289-71bd7e9e652e.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/brasile-lula-riceve-il-diploma-presidenziale-per-la-quarta-volta-e-annuncia-riforme_53fd029e-dc29-401e-8065-9f49bd6a30bc.html"
+            }
+          ],
+          "parole": [
+            "Brasile",
+            "Lula",
+            "tasse",
+            "banche",
+            "big tech",
+            "web tax"
+          ]
+        }
+      ]
+    },
+    "tech": {
+      "articoli": [
+        {
+          "titolo": "Dario Amodei, capo di Anthropic, è la persona dell'anno della rivista Time",
+          "testo": "La rivista americana Time ha scelto come persona dell'anno 2026 Dario Amodei, amministratore delegato di Anthropic, l'azienda di intelligenza artificiale che sviluppa l'assistente Claude. La notizia è stata data giovedì ed è stata ripresa subito dai giornali di tutto il mondo; Il Post la segnala come articolo in aggiornamento, rimandando all'articolo pubblicato dalla rivista.\n\nSecondo l'ANSA, la scelta premia una figura che rappresenta bene le contraddizioni di questa rivoluzione tecnologica: da una parte è tra i protagonisti dello sviluppo dell'intelligenza artificiale, dall'altra è una delle voci più ascoltate nel mettere in guardia dai suoi rischi, anche quelli potenzialmente catastrofici per l'umanità.\n\nÈ il secondo anno di fila che Time dedica la sua copertina più importante all'intelligenza artificiale: nel 2025 aveva scelto, come gruppo, gli «architetti dell'IA», tra cui c'era già lo stesso Amodei. Il titolo di persona dell'anno, assegnato dal 1927, non è un premio ma un riconoscimento a chi, nel bene o nel male, ha influenzato di più le notizie dell'anno. La scelta di un imprenditore dell'intelligenza artificiale per due anni consecutivi, prima come parte di un gruppo e ora da solo, dice molto di quanto questa tecnologia abbia segnato il dibattito pubblico.",
+          "perche": "Perché conta: conferma quanto l'intelligenza artificiale sia diventata uno dei temi centrali del 2026, con il dibattito su benefici e rischi che riguarda lavoro, scuola e informazione.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_e77042cf-1d50-481e-ba55-5198877ba71e.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/10/dario-amodei-persona-anno-time/"
+            }
+          ],
+          "parole": [
+            "Dario Amodei",
+            "Anthropic",
+            "Time",
+            "persona dell'anno",
+            "intelligenza artificiale"
+          ]
+        },
+        {
+          "titolo": "Il divieto dei social ai minori di 13 anni in Italia arriverà più tardi del previsto",
+          "testo": "Il divieto di usare i social network per i bambini sotto i 13 anni, voluto dal governo, non entrerà in vigore a dicembre come previsto. La norma, inserita nel decreto sulla sicurezza approvato dopo gli scontri di metà ottobre a Milano e in altre città, vieta del tutto l'accesso sotto i 13 anni e lo permette tra i 13 e i 15 solo con un account collegato a quello di un genitore. Riguarda piattaforme come Instagram, Facebook e TikTok, ma anche YouTube. Il Parlamento deve trasformare il decreto in legge entro il 21 dicembre.\n\nLa maggioranza ha però modificato il testo: ora la norma diventa efficace solo dopo la procedura europea prevista per le regole tecniche sui servizi digitali. L'Italia dovrà notificarla alla Commissione europea e aspettare almeno tre mesi, che possono diventare fino a 18 se ci sono obiezioni o se il tema è già oggetto di una proposta europea. E la Commissione a settembre ha presentato una proposta, chiamata EU Kids Act, chiedendo ai paesi di non muoversi da soli per un anno. Secondo fonti di maggioranza citate da Repubblica, l'invito a rispettare la procedura sarebbe venuto dal Quirinale.\n\nDopo il via libera, l'autorità per le comunicazioni Agcom avrà nove mesi per fissare le regole tecniche, compresi i controlli sull'età, che dovrà pagare con il proprio bilancio. Nel caso peggiore servirebbero circa due anni e mezzo. Intanto altri paesi vanno avanti: l'Australia ha appena compiuto un anno di divieto sotto i 16 anni e il Regno Unito lo introdurrà a maggio 2027.",
+          "perche": "Perché conta: per ora genitori e ragazzi non vedranno cambiamenti; le regole italiane dovranno con ogni probabilità adattarsi a quelle che deciderà l'Unione europea.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/10/divieto-social-minorenni-minori-13-anni-entrata-in-vigore-quando/?homepagePosition=4.2"
+            }
+          ],
+          "parole": [
+            "social network",
+            "minori",
+            "divieto",
+            "Agcom",
+            "Unione europea",
+            "decreto sicurezza"
+          ]
+        },
+        {
+          "titolo": "Inventare aziende che non esistono per addestrare l'intelligenza artificiale",
+          "testo": "Le aziende di intelligenza artificiale hanno quasi esaurito i testi disponibili su internet e cercano nuovi dati, soprattutto quelli del lavoro d'ufficio: email, chat, presentazioni, report. Il Post racconta come alcune startup li producano da zero. La più nota è Mercor, che crea società fittizie con tutto il loro contesto industriale o legale e poi assegna a esperti in carne e ossa ruoli inventati, come socio, investitore o consulente.\n\nQuesti partecipanti si scrivono, discutono e preparano documenti come se lavorassero davvero in quell'azienda. Un esempio citato è una causa immaginaria contro una casa di riposo, con certificato di morte, regolamento interno e la mail di un avvocato che suggerisce di dare la colpa alla fragilità del paziente. Il materiale serve a insegnare agli assistenti digitali a muoversi in situazioni di lavoro realistiche.\n\nC'è anche chi costruisce copie di siti famosi, come cloni di Amazon, Airbnb e Gmail, dove gli agenti di intelligenza artificiale possono provare a fare acquisti o prenotazioni e sbagliare senza conseguenze reali. Intanto i dati veri hanno un mercato: Google, secondo l'articolo, ha comprato all'asta per 10 milioni di dollari i dati resi anonimi della compagnia aerea fallita Spirit Airlines. La rivista Atlantic ha paragonato questo lavoro a una specie di recita aziendale.",
+          "perche": "Perché conta: spiega da dove arrivano le capacità dei nuovi assistenti per il lavoro e quanto valgono oggi i dati, anche quelli delle aziende.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/10/aziende-simulate-per-estrarre-dati-mercor"
+            }
+          ],
+          "parole": [
+            "intelligenza artificiale",
+            "dati",
+            "Mercor",
+            "dati sintetici",
+            "agenti IA"
+          ]
+        },
+        {
+          "titolo": "Arriva in Italia YouTube Health: più spazio ai video sulla salute di ospedali e istituzioni",
+          "testo": "YouTube, la piattaforma video di Google, ha lanciato anche in Italia YouTube Health, uno strumento pensato per dare più visibilità alle informazioni mediche affidabili. I canali di organizzazioni sanitarie riconosciute e di ospedali vengono messi in primo piano nei risultati di ricerca; per oltre 900 malattie e condizioni compare uno spazio dedicato con i video di strutture accreditate.\n\nSotto i video sulla salute dei canali verificati appare inoltre un riquadro che indica che la fonte è accreditata e spiega come funziona la verifica. I criteri per decidere quali canali sono idonei si basano sui principi della National Academy of Medicine americana e sono stati convalidati dall'Organizzazione mondiale della sanità. In Italia il progetto coinvolge istituzioni sanitarie e accademie di ricerca; l'ANSA cita per primo l'Istituto Clinico Humanitas.\n\nGoogle spiega che l'obiettivo è offrire informazioni basate sulle prove scientifiche e ridurre il rischio di imbattersi in contenuti fuorvianti, e precisa che lo strumento non sostituisce in nessun modo il parere, la diagnosi o la cura di un medico.",
+          "perche": "Perché conta: molti italiani cercano informazioni sulla salute su YouTube; ora sarà più facile distinguere i video di fonti affidabili da quelli di dubbia qualità.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/10/arriva-in-italia-youtube-health-priorita-a-contenuti-di-organizzazioni-sanitarie_d3a9f029-d1ea-4a8b-b0f1-a74e566e7429.html"
+            }
+          ],
+          "parole": [
+            "YouTube",
+            "Google",
+            "salute",
+            "disinformazione",
+            "Humanitas"
+          ]
+        }
+      ]
+    },
+    "clima": {
+      "articoli": [
+        {
+          "titolo": "ONU, almeno un quarto delle terre del pianeta è degradato: costa 878 miliardi di dollari l'anno",
+          "testo": "La Convenzione delle Nazioni Unite contro la desertificazione ha presentato il 10 dicembre, alla Conferenza ONU sull'acqua di Abu Dhabi, la terza edizione del suo rapporto principale, il Global Land Outlook. Il quadro è più preoccupante di quello del 2022: almeno un quarto delle terre emerse è degradato, alcuni studi dicono fino al 40%, e l'area rovinata cresce di almeno 100 milioni di ettari l'anno. Circa tre quarti del suolo sono stati profondamente modificati dall'uomo.\n\nLe cause sono la trasformazione di terreni in campi, una gestione non sostenibile, gli incendi e gli effetti del riscaldamento globale. Il danno economico è stimato in 878 miliardi di dollari l'anno, di cui circa 307 legati alla siccità. Quasi metà delle terre ha avuto almeno un mese di siccità nel 2023, e l'area colpita da siccità è circa raddoppiata dal 1900. Circa 1,7 miliardi di persone vivono dove il degrado sta già riducendo i raccolti, e fino a metà dei pascoli del mondo è in declino.\n\nIl rapporto lega il degrado del suolo anche alle migrazioni forzate: siccità e incendi hanno causato circa 812mila sfollati interni nel 2024, e il cambiamento climatico potrebbe costringere a spostarsi fino a 216 milioni di persone entro metà secolo. Secondo gli autori le sole soluzioni tecniche non bastano: servono un nuovo modo di gestire la terra, che coinvolga le comunità locali, e una riforma dei finanziamenti e dei sussidi.",
+          "perche": "Perché conta: anche il Sud Italia è tra le aree europee a rischio desertificazione, e siccità e suolo impoverito pesano su agricoltura e prezzi del cibo.",
+          "fonti": [
+            {
+              "nome": "Carbon Brief",
+              "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people"
+            }
+          ],
+          "parole": [
+            "desertificazione",
+            "suolo",
+            "siccità",
+            "ONU",
+            "agricoltura",
+            "migrazioni"
+          ]
+        },
+        {
+          "titolo": "Prosciugare le torbiere ha causato quasi il 3% del riscaldamento globale dal 1800",
+          "testo": "Le torbiere sono zone umide dove la vegetazione morta, sempre immersa nell'acqua e senza ossigeno, non si decompone e si accumula per migliaia di anni. Coprono circa il 3% della Terra ma contengono più carbonio per metro quadrato di qualsiasi altro ambiente. Uno studio pubblicato sulla rivista Nature e raccontato da Inside Climate News ha calcolato che prosciugarle, per farne campi o pascoli, ha causato circa il 2,7% di tutto il riscaldamento globale dal 1800 a oggi.\n\nLa ricerca è guidata da Jevan Yu, dottorando del MIT, con Etienne Fluet-Chouinard del Pacific Northwest National Laboratory. Il gruppo ha raccolto dati di circa 220 anni da un centinaio di fonti. Quando una torbiera viene drenata, la materia accumulata si decompone e libera grandi quantità di anidride carbonica; le torbiere intatte emettono metano, ma secondo i modelli l'effetto della CO2 liberata dal drenaggio è molto maggiore. La superficie prosciugata dal 1800 è grande almeno quanto l'Ucraina.\n\nIl drenaggio continua, soprattutto nel Sud-Est asiatico, e le torbiere ghiacciate di Russia e Canada si stanno sciogliendo: secondo Fluet-Chouinard potrebbero pesare molto sul rischio che il riscaldamento sfugga al controllo. Ripristinare le zone umide aiuta la natura ma non cancella in tempi brevi le emissioni già fatte, quindi, dice Yu, evitare nuovi drenaggi è uno dei modi più efficaci per limitare il riscaldamento. Gli autori avvertono che i dati dei secoli passati sono incompleti.",
+          "perche": "Perché conta: proteggere le zone umide che restano è una misura per il clima poco costosa e poco conosciuta, che riguarda anche le paludi e le torbiere europee.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/10122026/peatland-drainage-global-warming/"
+            }
+          ],
+          "parole": [
+            "torbiere",
+            "zone umide",
+            "riscaldamento globale",
+            "CO2",
+            "Nature"
+          ]
+        },
+        {
+          "titolo": "Fiume Colorado, la California del Sud farà da sola il 90% dei tagli all'acqua chiesti allo Stato",
+          "testo": "Il fiume Colorado, che dà acqua a circa 40 milioni di persone, a 30 tribù native, a sette stati americani e al Messico, è sempre più povero per decenni di sfruttamento eccessivo e di siccità. Il governo federale ha imposto tagli per i prossimi due anni, e alla California tocca rinunciare a 440mila acri-piedi d'acqua l'anno (un acro-piede basta più o meno a due o tre famiglie per un anno). Il 9 dicembre il grande consorzio idrico della California del Sud, il Metropolitan Water District, ha annunciato che coprirà da solo più del 90% di questi tagli.\n\nIn due anni lascerà nel fiume 818mila acri-piedi, più o meno quanto riceve dal Colorado in un anno normale, e userà invece acqua proveniente dal Nord della California. Il suo direttore Shivaji Deshmukh ha parlato di una decisione non facile e di un contributo straordinario, che vale una sola volta; il consorzio serve 19 milioni di persone. L'accordo dovrebbe essere definitivo entro circa un mese.\n\nResta aperto lo scontro sul lungo periodo: gli stati del bacino non hanno trovato un accordo e non si incontrano da mesi. In agosto il Nevada ha fatto causa al governo federale per i tagli previsti dopo il 2028, e l'Arizona si è unita; lo stesso giorno dell'annuncio il Dipartimento di Giustizia ha chiesto al giudice di archiviare parte del ricorso. Per l'inverno è prevista più pioggia nel Sud della California grazie a un forte El Niño.",
+          "perche": "Perché conta: è un esempio di come il clima più secco costringa a dividere l'acqua tra città, agricoltura e territori, un problema che si pone anche in Italia con le siccità ricorrenti.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts/"
+            }
+          ],
+          "parole": [
+            "fiume Colorado",
+            "California",
+            "acqua",
+            "siccità",
+            "Stati Uniti"
+          ]
+        }
+      ]
+    }
+  }
+}
