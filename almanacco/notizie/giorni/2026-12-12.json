@@ -1,0 +1,370 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-12",
+  "aggiornamenti": [
+    "07:19"
+  ],
+  "sezioni": {
+    "italia": {
+      "articoli": [
+        {
+          "titolo": "Oggi l'anagrafe è ferma in tutta Italia dalle 8 alle 17: niente certificati né carte d'identità",
+          "testo": "Sabato 12 dicembre, dalle 8 alle 17, nessun ufficio anagrafe dei comuni italiani può rilasciare certificati anagrafici o carte d'identità. Per quelle ore il ministero dell'Interno sospende l'ANPR, l'Anagrafe nazionale della popolazione residente, cioè la banca dati unica in cui sono registrate le persone che vivono in Italia e gli italiani iscritti all'AIRE che vivono all'estero: in tutto più di 66 milioni di persone.\n\nIl blocco serve ad aggiornare la banca dati dopo la nascita di quattro nuove province in Sardegna: Sulcis Iglesiente, Medio Campidano, Ogliastra e Gallura Nord-Est. Bisogna inserire le nuove sigle, l'elenco dei comuni di ciascuna provincia e nuovi criteri di sicurezza per l'accesso, e i comuni sardi interessati riceveranno nuove credenziali. Il cambiamento riguarda solo la Sardegna, ma siccome la banca dati è una sola deve essere fermata per tutto il Paese.\n\nI disagi sono concreti perché il sabato è il giorno in cui molte persone che lavorano prenotano gli appuntamenti per documenti e certificati. A Bergamo diversi appuntamenti sono stati spostati e l'assessore ai servizi demografici Giacomo Angeloni ha criticato la scelta del sabato invece di un orario serale. Roma ha annullato gli «open day» per la carta d'identità elettronica di sabato e anche di domenica, quest'ultimo per prudenza, non essendoci tempo per controllare che il servizio riparta bene.\n\nL'ANPR serve anche per certificati di residenza, stato di famiglia, cittadinanza e stato civile, per i cambi di residenza e per le pratiche che li richiedono, come mutui, successioni e atti dal notaio. Chi aveva un appuntamento per oggi deve contattare il proprio comune per spostarlo.",
+          "perche": "Perché conta: chi oggi ha bisogno di un documento o di un certificato all'anagrafe non potrà averlo fino alle 17, e conviene verificare con il comune se l'appuntamento è stato spostato.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/11/anagrafe-uffici-chiusura/"
+            }
+          ],
+          "parole": [
+            "anagrafe",
+            "ANPR",
+            "carta d'identità",
+            "Sardegna",
+            "province",
+            "ministero dell'Interno"
+          ]
+        },
+        {
+          "titolo": "Manovra, vertice a Palazzo Chigi: niente superbollo per molti Suv nel 2027. Sul condono resta lo scontro tra Giuli e Salvini",
+          "testo": "Venerdì la presidente del Consiglio Giorgia Meloni ha riunito a Palazzo Chigi i vicepresidenti Matteo Salvini e Antonio Tajani e il leader di Noi Moderati Maurizio Lupi per fare il punto sulle modifiche alla legge di bilancio, che va approvata entro la fine di dicembre. Nello stesso giorno i relatori hanno presentato in commissione Bilancio della Camera un nuovo gruppo di emendamenti. Uno riguarda il superbollo, la tassa aggiuntiva per le auto più potenti: solo per il 2027 la soglia oltre la quale si paga sale da 185 a 200 kW, e così molti Suv non la pagheranno più.\n\nSulla sanità il ministro Orazio Schillaci ha detto che i fondi in più per quest'anno arrivano a 3,4 miliardi e salirebbero a 4 miliardi con i 600 milioni annunciati da Meloni per il Fondo sanitario nazionale; secondo lui vanno usati per chi lavora solo per il servizio pubblico e per la prevenzione.\n\nIl punto più conteso resta il condono edilizio, che vuole chiudere le vecchie domande dei condoni del 1985, 1994 e 2003 con il silenzio-assenso: se il comune non risponde entro i tempi previsti, la domanda è accolta. Secondo Il Post, il ministro della Protezione civile Nello Musumeci ha ottenuto che il silenzio-assenso non valga nelle zone a rischio idrogeologico; il ministro della Cultura Alessandro Giuli si oppone ancora per le zone con vincoli paesaggistici e culturali, dove le Soprintendenze avrebbero sei mesi per esaminare le pratiche, tempo che considera troppo breve. Salvini, il cui ministero scrive il testo, vuole un accordo generale. Secondo l'ANSA, l'ultima versione esclude dall'accoglimento automatico chi ha condanne definitive per mafia o riciclaggio.\n\nChi aveva una domanda di condono senza risposta potrà riattivarla fino al 31 dicembre 2027 (prima si parlava del 30 aprile), ripresentando i documenti e pagando un contributo straordinario. Le opposizioni, negli articoli letti, non sono citate.",
+          "perche": "Perché conta: la legge di bilancio decide tasse e spese del 2027; il condono riguarda migliaia di case costruite senza permesso e il loro rapporto con la tutela del paesaggio.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/11/governo-accordo-condono-legge-bilancio-ministro-giuli/"
+            }
+          ],
+          "parole": [
+            "manovra",
+            "legge di bilancio",
+            "superbollo",
+            "condono edilizio",
+            "Giuli",
+            "Salvini",
+            "Meloni",
+            "Schillaci"
+          ]
+        },
+        {
+          "titolo": "Strage di Crans-Montana, la procura di Roma chiede alla Svizzera i documenti sui controlli del comune",
+          "testo": "I magistrati di Roma che indagano sull'incendio del locale «Le Constellation» di Crans-Montana, in Svizzera, stanno per mandare una nuova rogatoria, cioè una richiesta formale di collaborazione alle autorità svizzere. Nell'incendio della notte di Capodanno morirono 41 persone, tra cui sei italiani. I pubblici ministeri vogliono gli atti amministrativi da aprile in poi, soprattutto quelli che riguardano il lavoro del sindaco di Crans: autorizzazioni e controlli sul locale. La richiesta sarà formalizzata nei prossimi giorni.\n\nL'inchiesta, coordinata dal pm Stefano Opilio, ha per ora due indagati, Jacques Moretti e la moglie Jessica, gestori del locale; le accuse ipotizzate sono omicidio colposo, disastro colposo e lesioni aggravate. La nuova richiesta potrebbe portare ad altri indagati. All'inizio del 2027 gli inquirenti pensano di tornare in Svizzera per prendere materialmente i documenti, come era già successo tra febbraio e marzo.\n\nSecondo i racconti dei sopravvissuti riportati dall'ANSA, nel locale non c'erano materiali ignifughi e le uscite di sicurezza erano chiuse; un ferito ricorda un estintore a terra mai usato. In Svizzera la procura del Vallese ha emesso giovedì un nuovo mandato d'arresto per Jacques Moretti, che è già in carcere da agosto per un altro procedimento, per presunte violenze sulla moglie: il mandato scatterebbe se in quel caso fosse scarcerato. A gennaio era stato arrestato e poi liberato con una cauzione di circa 241mila euro.",
+          "perche": "Perché conta: tra le vittime ci sono sei italiani e l'indagine si allarga ora alle responsabilità di chi doveva controllare la sicurezza del locale.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/11/rogatoria-dei-pm-di-roma-per-crans-verifiche-su-controlli-e-autorizzazioni_25a819fa-a76b-4f08-9dbc-1708d3398fc3.html"
+            }
+          ],
+          "parole": [
+            "Crans-Montana",
+            "Le Constellation",
+            "procura di Roma",
+            "Moretti",
+            "Svizzera",
+            "incendio"
+          ]
+        }
+      ]
+    },
+    "mondo": {
+      "articoli": [
+        {
+          "titolo": "Ucraina, Trump annuncia una tregua per Capodanno e il Natale ortodosso dopo una telefonata con Putin",
+          "testo": "Giovedì sera Donald Trump ha detto di aver avuto una telefonata «molto produttiva» con Vladimir Putin e ha annunciato un cessate il fuoco in Ucraina per le feste. Secondo Trump, Putin ha accettato di fermare i combattimenti il 31 dicembre, l'1, il 6 e il 7 gennaio (il Natale ortodosso). Trump ha chiesto di aggiungere anche il 24, 25 e 26 dicembre, e le due parti stanno valutando la proposta. Il Cremlino ha confermato e sostiene che l'idea delle due tregue sia partita da Putin.\n\nTrump ha anche annunciato uno scambio di prigionieri concordato nei negoziati di Abu Dhabi: 3.404 persone in tutto, 1.702 per parte. Avrebbe inoltre annunciato la liberazione di Mikhail Akinchenko, giornalista della televisione russa arrestato di recente negli Stati Uniti. Trump ha scritto di sperare in «una nuova era di pace» con l'anno nuovo.\n\nVolodymyr Zelensky, che ha parlato con Trump subito dopo, si è detto d'accordo con la tregua delle feste e ha scritto che questi momenti possono servire a fermare la guerra e a trattare una pace duratura; ha però accusato chi blocca gli aiuti militari a Kiev di essere complice delle uccisioni. Putin in passato aveva già concesso brevi tregue per ricorrenze come la Pasqua ortodossa o il Giorno della Vittoria, mentre Kiev chiede da tempo tregue più stabili, come quella sul Mar Nero, che Mosca ha respinto; una tregua sugli impianti energetici annunciata a ottobre, secondo l'ANSA, non è mai stata rispettata davvero.\n\nNello stesso giorno i 27 paesi dell'Unione europea hanno approvato il 22° pacchetto di sanzioni contro la Russia e prolungato di 36 mesi le sanzioni sui settori economici russi.",
+          "perche": "Perché conta: dopo mesi di trattative bloccate è il primo accordo annunciato tra le due parti da tempo, anche se limitato a pochi giorni.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/mondo/2026/12/11/ucraina-putin-sente-trump-quattro-giorni-di-tregua-per-le-feste_0678f67b-52cb-4db5-8a82-a2377561b23e.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/11/i-27-danno-il-via-libera-al-22esimo-pacchetto-sanzioni-ue-contro-mosca_37b25edd-e91d-44a5-a09d-57395148aff8.html"
+            }
+          ],
+          "parole": [
+            "Ucraina",
+            "Russia",
+            "tregua",
+            "Trump",
+            "Putin",
+            "Zelensky",
+            "scambio di prigionieri",
+            "sanzioni"
+          ]
+        },
+        {
+          "titolo": "Ucraina, un'autobomba uccide un generale nel centro di Kiev. A Zaporizhzhia almeno 20 morti su un minibus, poi droni ucraini sulle fabbriche russe",
+          "testo": "Venerdì mattina un'auto è esplosa nel centro di Kiev, vicino alla cattedrale di Santa Sofia, uccidendo il generale Serhii Sirchenko, 51 anni, e altri tre militari. Secondo Il Post è l'ufficiale ucraino più alto in grado ucciso dal 2014: aveva comandato l'11° Corpo d'armata fino ad aprile ed era vicecomandante delle forze nel nord del paese. Zelensky ha parlato di «attacco terroristico» e ha detto che il sospettato è un ex militare in pensione legato alla Russia, già scappato in Polonia e poi in Bielorussia. Il servizio di sicurezza ucraino accusa Mosca di voler destabilizzare il paese; il sindaco Vitali Klitschko ha precisato che l'esplosione non c'entra con i missili russi caduti su Kiev nella notte.\n\nSempre giovedì un attacco russo contro un minibus a Zaporizhzhia ha fatto almeno 20 morti secondo le autorità locali citate dall'ANSA nel pomeriggio; in serata l'ANSA parlava di due attacchi contro autobus con 25 morti e 11 feriti, tra cui un bambino, e nella notte di almeno 26 morti. Zelensky lo ha definito «folle e bestiale».\n\nNella notte tra venerdì e sabato, secondo il Kyiv Independent ripreso dall'ANSA, l'Ucraina ha risposto con droni e missili su fabbriche russe: un impianto chimico a Novomoskovsk, nella regione di Tula, a circa 200 chilometri da Mosca; una centrale termoelettrica a Vladimir; due stabilimenti di semiconduttori, a Veliky Novgorod e a Bolkhov, uno dei quali produce componenti radio militari. Sono notizie di canali di monitoraggio, non confermate da Kiev o da Mosca.\n\nTutto questo è avvenuto nelle stesse ore dell'annuncio della tregua per le feste, che quindi parte da un momento di forte violenza.",
+          "perche": "Perché conta: mostra quanto sia fragile la tregua appena annunciata e porta la guerra anche dentro la capitale ucraina con un attentato.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://ilpost.it/2026/12/11/esplosione-auto-kyiv-morti/?homepagePosition=6"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/ucraina-lancia-attacco-in-russia-su-impianti-chimici-elettrici-e-di-semiconduttori_ba357aa2-ac72-4972-a6c3-dc6d7800be62.html"
+            }
+          ],
+          "parole": [
+            "Ucraina",
+            "Kiev",
+            "autobomba",
+            "Sirchenko",
+            "Zaporizhzhia",
+            "droni",
+            "Russia"
+          ]
+        },
+        {
+          "titolo": "Cuba, secondo The Atlantic e il New York Times gli Stati Uniti valutano un'azione militare entro fine anno",
+          "testo": "Secondo un articolo di The Atlantic ripreso dall'ANSA, in linea con quanto scritto venerdì dal New York Times, l'amministrazione Trump sta preparando piani per un'azione militare contro Cuba con l'obiettivo di cambiare chi governa l'isola. Il giornale cita sei persone che conoscono il dossier: i piani aspetterebbero solo il via libera del segretario di Stato Marco Rubio e del presidente Donald Trump. Sono indiscrezioni da fonti anonime, non annunci ufficiali.\n\nTre di queste fonti dicono che l'autorizzazione potrebbe arrivare già a dicembre, prima che a inizio gennaio entri in carica il nuovo Congresso, dove i Democratici avranno la maggioranza. Nel frattempo Washington avrebbe invitato i dirigenti cubani a lasciare il paese e andare in esilio, minacciando altrimenti un intervento.\n\nSecondo The Atlantic, nell'ultimo anno gli Stati Uniti hanno cercato di ottenere un cambio di governo trattando: hanno aumentato la pressione economica su Cuba e offerto ai suoi capi un passaggio sicuro verso l'esilio. Trump in passato aveva già lasciato intendere di poter rovesciare il governo comunista dell'isola, e Rubio aveva invitato i cubani a collaborare con i servizi segreti americani. Negli articoli letti non ci sono reazioni ufficiali né di Washington né dell'Avana.",
+          "perche": "Perché conta: un intervento militare americano a Cuba sarebbe il primo da decenni contro un paese delle Americhe di questo peso e avrebbe conseguenze su tutta la regione.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/media-gli-usa-valutano-blitz-militare-contro-cuba-possibile-entro_721c6d4b-5ac2-422e-a075-c9df1b9eda03.html"
+            }
+          ],
+          "parole": [
+            "Cuba",
+            "Stati Uniti",
+            "Trump",
+            "Rubio",
+            "intervento militare",
+            "The Atlantic"
+          ]
+        },
+        {
+          "titolo": "Unione europea, la discussione sul bilancio 2028-2034 slitta a gennaio",
+          "testo": "Il presidente del Consiglio europeo António Costa ha rinviato a gennaio 2027 la discussione sul bilancio pluriennale dell'Unione per gli anni 2028-2034, che doveva essere al centro del vertice dei capi di Stato e di governo del 17 dicembre. Molti governi speravano di chiudere un accordo entro l'anno o almeno di fare passi avanti.\n\nIl rinvio l'ha chiesto il primo ministro spagnolo Pedro Sánchez: dopo aver perso le elezioni del 29 novembre resta in carica solo per gli affari correnti e non può impegnare la Spagna su un bilancio di sette anni. Il nuovo governo, di Partito Popolare e Vox, dovrebbe nascere a gennaio. Il francese Emmanuel Macron, che a novembre aveva detto di non voler trattare nel 2027 per via delle presidenziali di maggio, ha accettato dopo una telefonata con Costa; secondo Il Post il timore è una vittoria di Marine Le Pen, che vuole ridurre il contributo francese e smettere di finanziare l'Ucraina.\n\nI nodi sono grandi. Il cancelliere tedesco Friedrich Merz non vuole approvare il bilancio finché tutti i paesi non accetteranno di contribuire ai nuovi aiuti all'Ucraina, a partire da un prestito di 45 miliardi per il 2027, a cui si oppongono Ungheria, Slovacchia e Repubblica Ceca. I paesi «frugali», guidati dalla Germania, non vogliono aumenti di spesa, soprattutto per l'agricoltura; Francia, Spagna e Italia sono più favorevoli. La proposta di Costa vale circa 1.800 miliardi di euro, 200 in meno di quella della Commissione: troppo per Berlino, troppo poco per Parigi.\n\nIl bilancio va approvato entro la fine del 2027, e Il Post dubita che basti la riunione di gennaio.",
+          "perche": "Perché conta: il bilancio europeo decide quanti fondi arriveranno all'Italia, per esempio per l'agricoltura e la coesione, e quanto l'Europa potrà aiutare l'Ucraina.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/11/discussione-bilancio-europeo-rimandata-rischio/"
+            }
+          ],
+          "parole": [
+            "Unione europea",
+            "bilancio europeo",
+            "Costa",
+            "Sánchez",
+            "Macron",
+            "Merz",
+            "Ucraina"
+          ]
+        }
+      ]
+    },
+    "economia": {
+      "articoli": [
+        {
+          "titolo": "Borse in forte calo per i timori sull'intelligenza artificiale. Il petrolio scende ai minimi da agosto",
+          "testo": "Venerdì è stata una giornata pesante per i mercati. In Asia i titoli dei semiconduttori hanno perso più del 5% per i dubbi sulla tenuta dei grandi investimenti nell'intelligenza artificiale, con Nvidia tra le aziende più osservate: Tokyo ha chiuso a -3,76%, Seul e Taiwan perdevano circa il 5,3%, mentre Hong Kong e Shanghai hanno perso meno dell'1%.\n\nL'Europa ha seguito: a metà mattina, secondo l'ANSA, Piazza Affari perdeva il 3% con il FTSE MIB a 48.276 punti, Francoforte il 2,6%, Madrid il 2,1%, Parigi l'1,9% e Londra l'1,8%. Il settore tecnologico perdeva il 3% e quello dell'energia oltre il 4%, trascinato dal petrolio. Nel corso della giornata Milano ha dimezzato le perdite, scendendo a circa -1,5%, e lo spread tra titoli di Stato italiani e tedeschi è calato a 101 punti; le Borse europee hanno chiuso deboli ma lontane dai minimi.\n\nIl petrolio ha continuato a scendere: il Brent è sceso sotto gli 85 dollari al barile e a New York il greggio ha chiuso a 77,20 dollari, con un calo del 5,75%, ai livelli più bassi da agosto. In giornata è arrivato anche l'annuncio della tregua per le feste in Ucraina, ma gli articoli letti non collegano esplicitamente le due cose. Anche il gas è sceso in apertura, a 76,67 euro al megawattora.",
+          "perche": "Perché conta: il calo del petrolio può tradursi nelle prossime settimane in carburanti meno cari, mentre i dubbi sull'intelligenza artificiale pesano sui risparmi investiti in Borsa.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/borsa-lasia-chiude-in-netto-calo-timori-per-lintelligenza-artificiale_b06f9f17-82fc-40d4-9378-6982de24273b.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-milano-scivola-a-3-con-leuropa_8275c078-555c-457f-a383-c94f7d3fcda5.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/il-petrolio-chiude-in-forte-calo-a-new-york-a-7720-dollari_b1e02ad9-a2bd-4a69-90e7-d5e374b5412a.html"
+            }
+          ],
+          "parole": [
+            "Borsa",
+            "Piazza Affari",
+            "intelligenza artificiale",
+            "semiconduttori",
+            "petrolio",
+            "Brent",
+            "spread"
+          ]
+        },
+        {
+          "titolo": "Avio, Leonardo sale quasi al 30% per frenare l'acquisto da parte della finlandese Iceye",
+          "testo": "Leonardo, il gruppo della difesa in cui lo Stato ha una quota importante, vuole salire dal 18% al 29,9% di Avio comprando azioni in Borsa. Avio, con sede a Colleferro vicino a Roma e circa 1.500 dipendenti, costruisce i razzi europei Vega per mettere in orbita satelliti ed è l'unica azienda europea che produce il propellente per i missili antiaerei SAMP/T. L'azienda finlandese Iceye ha lanciato un'offerta per comprarla tutta e toglierla dalla Borsa.\n\nLa soglia del 29,9% è scelta apposta: dal 30% in su la legge obbliga a fare un'offerta su tutte le azioni. Con Leonardo così in alto, Iceye potrebbe arrivare al massimo al 70,1%, e la sua offerta funziona solo se raggiunge almeno il 66,67%: dovrebbe convincere quasi tutti gli altri azionisti. Leonardo ha escluso una controfferta e ha definito l'interesse di Iceye «un segnale positivo».\n\nIl capo di Iceye, Rafal Modrzewski, dice di essere disposto a gestire Avio insieme a Leonardo e anche ad accettare un ingresso diretto dello Stato, con l'obiettivo di creare un grande gruppo europeo dello spazio; l'amministratore delegato di Avio Giulio Ranzo si è mostrato d'accordo con lui. Il governo valuta se usare il golden power, il potere di bloccare o condizionare operazioni nei settori strategici. Secondo Il Post il ministro della Difesa Guido Crosetto preferisce condizioni leggere, come mantenere produzione, posti di lavoro e dirigenti in Italia, mentre Giancarlo Giorgetti e Adolfo Urso vorrebbero un intervento più duro. Meloni ha detto alla Camera di volere «campioni europei» ma non la svendita delle aziende strategiche.",
+          "perche": "Perché conta: si decide se un'azienda chiave per lo spazio e la difesa italiana resterà sotto controllo italiano o entrerà in un gruppo europeo guidato da altri.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/11/avio-leonardo-quota-iceye-opa-governo/"
+            }
+          ],
+          "parole": [
+            "Avio",
+            "Leonardo",
+            "Iceye",
+            "golden power",
+            "spazio",
+            "difesa",
+            "Crosetto",
+            "Giorgetti"
+          ]
+        },
+        {
+          "titolo": "Inps: nei prossimi dieci anni un dipendente pubblico su tre avrà l'età per la pensione",
+          "testo": "Secondo i dati dell'Inps sul 2025, in Italia hanno lavorato almeno un giorno per la pubblica amministrazione 3.760.103 persone, lo 0,6% in più dell'anno prima. Lo stipendio medio annuo è stato di 36.838 euro, il 4,2% in più, e le giornate pagate in media 285.\n\nIl dato più importante riguarda l'età. La fascia più numerosa è quella tra i 55 e i 59 anni, con 642.770 persone, il 17,1% del totale. Tre dipendenti pubblici su quattro, il 76%, hanno almeno 40 anni, e circa 1,4 milioni, il 37,25%, avevano già superato i 55 anni nel 2025.\n\nConsiderando l'età normale di pensione di 67 anni, e lasciando da parte i casi con regole speciali, l'Inps calcola che nei prossimi dieci anni circa un terzo degli attuali dipendenti pubblici arriverà all'età per andare in pensione. Sono quindi più di un milione di persone che potrebbero lasciare il lavoro entro la metà degli anni Trenta. L'articolo dell'ANSA riporta solo i dati e non commenti di governo o sindacati; i numeri riguardano tutta la pubblica amministrazione, dagli uffici dei ministeri e dei comuni fino a scuole e sanità.",
+          "perche": "Perché conta: se le uscite non saranno compensate da nuove assunzioni, uffici pubblici, scuole e sanità rischiano di avere meno personale nei prossimi anni.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/inps-nei-prossimi-10-anni-un-terzo-lavoratori-pubblici-avra-leta-per_3e51b318-aa22-4acf-ae02-b391e380eed3.html"
+            }
+          ],
+          "parole": [
+            "Inps",
+            "dipendenti pubblici",
+            "pensioni",
+            "pubblica amministrazione",
+            "stipendi"
+          ]
+        }
+      ]
+    },
+    "tech": {
+      "articoli": [
+        {
+          "titolo": "Ryanair, rubati i dati di 500mila passeggeri in un attacco informatico a un fornitore dei pagamenti",
+          "testo": "Ryanair ha confermato venerdì che i dati personali di circa 500mila suoi passeggeri sono stati violati in un attacco informatico. L'attacco non ha colpito i sistemi della compagnia aerea ma quelli di Apexx, una società che gestisce i servizi di pagamento per varie aziende e che Ryanair usa per far passare e ottimizzare i pagamenti dei clienti.\n\nSecondo quanto riferito, sono finiti nelle mani degli attaccanti i nomi, i recapiti e i codici delle prenotazioni. I dati delle carte e dei pagamenti, invece, non sono stati toccati. Apexx collega Ryanair con diversi sistemi e operatori di pagamento, e per questo tratta informazioni su clienti e transazioni.\n\nRyanair sta avvisando i passeggeri coinvolti e ha sospeso i pagamenti che passano da Apexx finché l'incidente non sarà risolto; non sono stati indicati tempi. Non ci sono, per ora, commenti di Apexx o delle autorità per la protezione dei dati, e l'articolo non dice chi abbia compiuto l'attacco né quando sia avvenuto esattamente. La compagnia ha tenuto a ribadire che la falla riguarda solo il fornitore esterno e non i propri sistemi di prenotazione.",
+          "perche": "Perché conta: Ryanair è la compagnia più usata in Italia; chi riceve l'avviso deve fare attenzione a possibili tentativi di truffa via email o SMS.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/11/violazione-dati-500mila-clienti-ryanair/"
+            }
+          ],
+          "parole": [
+            "Ryanair",
+            "Apexx",
+            "attacco informatico",
+            "dati personali",
+            "pagamenti",
+            "truffe"
+          ]
+        },
+        {
+          "titolo": "Anthropic: l'intelligenza artificiale potrebbe superare gli esseri umani entro il 2028. Rinviato un nuovo modello",
+          "testo": "Un rapporto dell'Anthropic Institute, l'istituto di ricerca dell'azienda che sviluppa Claude, sostiene che c'è più del 50% di probabilità che entro la fine del 2028, se non si interviene per rallentare, esista un'intelligenza artificiale molto più capace dei migliori esseri umani nella maggior parte dei lavori intellettuali. L'elenco va dalla programmazione alla matematica, dalla medicina alla progettazione di chip, ma comprende anche attività creative, gestione del denaro, sostegno psicologico e ripetizioni scolastiche. Gli autori, cinque economisti di Anthropic e un ricercatore di Stanford, ammettono che le stime potrebbero essere sbagliate.\n\nIl rapporto ipotizza che i modelli progettino sempre di più i propri successori, un lavoro finora degli sviluppatori umani. In un altro testo l'azienda spiega di aver rinviato di almeno sei settimane, a gennaio 2027, il suo nuovo modello, chiamato «Modello 7»: il prototipo avrebbe superato una soglia critica nella capacità di fare ricerca sull'IA, e Anthropic dice di non essere sicura che le sue protezioni possano accorgersi o impedire che il modello venga usato internamente senza autorizzazione.\n\nIl contesto: il capo dell'azienda Dario Amodei è stato appena nominato persona dell'anno da Time. Il presidente di Microsoft Brad Smith ha avvertito che l'IA sfugge al controllo delle aziende, e Barack Obama ha detto al New York Times di aver ricevuto avvertimenti sinceri da Musk, Altman e Amodei, notando però che chi denuncia i rischi è anche chi accelera lo sviluppo.",
+          "perche": "Perché conta: un'azienda tra le più importanti del settore rallenta un proprio prodotto per motivi di sicurezza e prevede cambiamenti rapidi per molti lavori.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/11/anthropic-lia-potrebbe-superare-le-capacita-umane-entro-il-2028_883e1e00-737e-401b-83b6-f2baec7f0978.html"
+            }
+          ],
+          "parole": [
+            "Anthropic",
+            "intelligenza artificiale",
+            "Amodei",
+            "sicurezza dell'IA",
+            "Modello 7",
+            "lavoro"
+          ]
+        },
+        {
+          "titolo": "Manovra, regole più severe per gli acquisti di intelligenza artificiale dello Stato: solo aziende europee e server in Italia",
+          "testo": "Un emendamento dei relatori alla legge di bilancio cambia le regole con cui le amministrazioni pubbliche compreranno potenza di calcolo per l'intelligenza artificiale. Le amministrazioni dovranno passare dagli strumenti di Consip, la centrale acquisti dello Stato, e sarà una struttura della Presidenza del Consiglio a stabilire di che cosa hanno bisogno.\n\nGli acquisti potranno essere fatti solo da aziende con sede nell'Unione europea, non controllate da paesi esterni all'Unione e capaci di fornire i servizi da infrastrutture che si trovano in Italia. Le aziende dovranno anche rispettare requisiti di protezione dei dati e di sicurezza informatica, con una qualificazione dell'Agenzia per la cybersicurezza nazionale o una certificazione europea equivalente.\n\nPer le esigenze di difesa e sicurezza nazionale, Consip potrà usare procedure negoziate senza pubblicare prima un bando di gara. L'articolo dell'ANSA non indica quanti soldi sono previsti né le scadenze, e non riporta commenti politici.",
+          "perche": "Perché conta: decide a chi lo Stato potrà affidare i dati dei cittadini quando userà l'intelligenza artificiale negli uffici pubblici.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/11/manovra-relatori-stretta-sulla-sicurezza-per-gli-acquisti-pubblici-di-ia_39fa59b9-e6ec-48f8-9600-f95f9acd9e56.html"
+            }
+          ],
+          "parole": [
+            "manovra",
+            "intelligenza artificiale",
+            "Consip",
+            "cybersicurezza",
+            "ACN",
+            "pubblica amministrazione"
+          ]
+        }
+      ]
+    },
+    "clima": {
+      "articoli": [
+        {
+          "titolo": "Mercato europeo delle emissioni, niente accordo tra i ministri dell'Ambiente dopo dieci ore: tutto rinviato al 2027",
+          "testo": "I ministri dell'Ambiente dei paesi dell'Unione europea non sono riusciti a mettersi d'accordo sulla riforma dell'ETS, il sistema europeo di scambio delle quote di emissione. Secondo fonti citate dall'ANSA, dopo più di dieci ore di trattative nella notte tra venerdì e sabato non c'era la maggioranza qualificata necessaria per approvare il testo di compromesso, e la presidenza di turno irlandese ha deciso di rimandare la discussione al prossimo semestre, cioè al 2027.\n\nL'ETS è lo strumento principale con cui l'Europa riduce le emissioni: le industrie, le centrali elettriche e le compagnie aeree devono comprare un permesso per ogni tonnellata di anidride carbonica che emettono, e il numero di permessi diminuisce ogni anno. La riforma serve a decidere come funzionerà il sistema nei prossimi anni.\n\nIl Parlamento europeo invece si era mosso: come riassumeva Carbon Brief l'8 dicembre, la commissione Ambiente aveva approvato la sua posizione, sostenuta da cinque gruppi politici, anche se con divisioni nel Partito popolare europeo. Sempre secondo Carbon Brief, il presidente del Consiglio europeo António Costa starebbe valutando di non usare più i ricavi dell'ETS per finanziare il nuovo bilancio europeo, cosa che sarebbe una vittoria per Polonia e Italia. Gli articoli letti non dicono quali paesi abbiano bloccato l'accordo.",
+          "perche": "Perché conta: dall'ETS dipendono una parte delle bollette elettriche e i costi delle industrie italiane; il rinvio lascia incertezza su come cambieranno.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/topnews/2026/12/12/fonti-fumata-nera-sulla-revisione-ets-e-i-paesi-ue-rinviano-lintesa_9aab6dd3-3557-4520-a2e7-ba22b64ec815.html"
+            },
+            {
+              "nome": "Carbon Brief",
+              "url": "https://www.carbonbrief.org/daily-briefing-ets-hurdle-cleared-el-nino-cost-shanghai-heat-record"
+            }
+          ],
+          "parole": [
+            "ETS",
+            "emissioni",
+            "Unione europea",
+            "ministri dell'Ambiente",
+            "mercato del carbonio",
+            "presidenza irlandese"
+          ]
+        },
+        {
+          "titolo": "I laghi del mondo si scaldano dieci volte più in fretta che negli ultimi 20mila anni",
+          "testo": "Uno studio pubblicato sulla rivista Science Advances, raccontato da Inside Climate News, ha calcolato che i laghi del pianeta si stanno riscaldando circa dieci volte più velocemente della media degli ultimi 20mila anni. Lo hanno guidato Can Zhang, dell'Istituto di geografia e limnologia di Nanchino dell'Accademia cinese delle scienze, e Iestyn Woolway dell'Università di Bangor, in Galles.\n\nPer ricostruire le temperature del passato i ricercatori hanno studiato i sedimenti sul fondo dei laghi, in particolare i grassi lasciati da microrganismi che cambiano con la temperatura dell'acqua, e li hanno confrontati con le misure di termometri e satelliti. Hanno usato i dati di oltre 300 laghi già studiati e ne hanno campionati 58 in Cina, dal livello del mare a oltre 4.000 metri sull'altopiano del Tibet.\n\nNell'ultimo secolo la temperatura media della superficie dei laghi è salita di circa 1,2 gradi. Alla fine dell'ultima glaciazione erano serviti circa 8.400 anni per un aumento di 3,6 gradi; al ritmo attuale si potrebbe arrivare a circa 3,5 gradi entro la fine di questo secolo. Il riscaldamento è più rapido nelle zone più a nord, dove l'aria si scalda quasi quattro volte più della media.\n\nSecondo gli autori conta la velocità, non solo l'aumento: piante e animali hanno meno tempo per adattarsi, e l'acqua più calda contiene meno ossigeno, cosa che mette già in difficoltà pesci d'acqua fredda come le trote. Suggeriscono di ridurre le altre pressioni sui laghi, come l'eccesso di sostanze nutritive.",
+          "perche": "Perché conta: anche i grandi laghi italiani, come il Garda, il Maggiore e il Como, sono riserve d'acqua e di pesca che soffrono il riscaldamento.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/11122026/global-lakes-warming-at-unprecedented-rate/"
+            }
+          ],
+          "parole": [
+            "laghi",
+            "riscaldamento globale",
+            "Science Advances",
+            "ecosistemi",
+            "trote",
+            "acqua dolce"
+          ]
+        },
+        {
+          "titolo": "El Niño può scatenare epidemie: i satelliti aiutano a prevederle, ma solo dove ci sono dati",
+          "testo": "Quest'anno è in corso un El Niño fortissimo, il riscaldamento periodico del Pacifico che cambia piogge e temperature in mezzo mondo, con un aumento record della temperatura del mare di circa 2 gradi o più. Inside Climate News spiega che questi cambiamenti possono far esplodere malattie: la febbre della Rift Valley, trasmessa dalle zanzare al bestiame e alle persone nell'Africa orientale, la malaria e il colera dove piove di più, dengue e chikungunya nelle zone tropicali più secche, dal Sud-est asiatico al Brasile e all'America centrale.\n\nL'esempio positivo è il Kenya del 2016. Assaf Anyamba, scienziato della NASA, usando i dati dei satelliti su temperatura del Pacifico, piogge e vegetazione aveva previsto con cinque mesi di anticipo piogge più forti e quindi più zanzare. Il Kenya vaccinò il bestiame in anticipo e non ci furono epidemie. Nel 2006-2007, invece, un allarme simile arrivò tardi agli allevatori e in un'azienda morì circa l'80% delle pecore.\n\nIl metodo però non si può copiare ovunque. Servono lunghe serie di dati sanitari, che in gran parte del mondo mancano perché vengono raccolti solo durante le crisi e poi abbandonati quando finiscono i fondi. Kayoko Shioda, epidemiologa della Boston University, non è riuscita a trovare un legame chiaro tra El Niño e dengue in alcune zone povere di dati. Anyamba ricorda che il fatto che non si segnalino focolai non vuol dire che non ci siano, e sta provando a usare un programma di intelligenza artificiale per raccogliere i dati sparsi in rete.",
+          "perche": "Perché conta: il forte El Niño di quest'anno aumenta il rischio di epidemie in molte zone tropicali, e prevenirle costa molto meno che curarle.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/11122026/el-nino-disease-outbreaks/"
+            }
+          ],
+          "parole": [
+            "El Niño",
+            "epidemie",
+            "febbre della Rift Valley",
+            "dengue",
+            "Kenya",
+            "NASA",
+            "satelliti"
+          ]
+        }
+      ]
+    }
+  }
+}
