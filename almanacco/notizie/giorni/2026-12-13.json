@@ -1,0 +1,361 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-13",
+  "aggiornamenti": [
+    "07:20"
+  ],
+  "sezioni": {
+    "italia": {
+      "articoli": [
+        {
+          "titolo": "Il centrosinistra si blocca sull'Ucraina: fermo il tavolo sul programma, primarie in dubbio",
+          "testo": "Sabato sera si è interrotto il tavolo in cui i capigruppo dei partiti di centrosinistra stavano scrivendo un programma comune. Lo scoglio è la linea sull'Ucraina, in particolare l'invio di armi a Kiev. Nella riunione sono state discusse altre proposte di mediazione, senza risultato, e non è stata fissata una nuova data per rivedersi.\n\nA pesare sono state le parole di Giuseppe Conte, leader del Movimento 5 Stelle, che dal palco di Atreju, la festa di Fratelli d'Italia, ha chiesto di smettere di mandare armi all'Ucraina. Il Pd, con il capogruppo al Senato Francesco Boccia, ha risposto che i leader avevano deciso di fare prima un programma unitario e poi le primarie, e che senza programma non si può andare avanti. Secondo l'ANSA il Pd chiedeva di scrivere in modo esplicito il sostegno militare a Kiev; il M5S dice invece di aver proposto un testo che parlava di «aiuti» e che a far saltare l'incontro sia stata la richiesta del Pd.\n\nGli altri alleati si dividono. Alleanza Verdi e Sinistra giudica sbagliato mettere a rischio la coalizione per calcoli legati alle primarie e chiede a chi vuole guidare il governo di trovare una soluzione. Per +Europa, Benedetto Della Vedova sostiene che senza un accordo su tutto non c'è accordo su niente, mentre Riccardo Magi ribadisce l'appoggio all'Ucraina.\n\nOra le primarie per scegliere il candidato premier del centrosinistra, previste in vista delle elezioni politiche del 2027, sono in bilico. Conte ha detto che non possono saltare senza un'intesa sul programma, e molti nella coalizione si aspettano da lui una mossa per sbloccare la situazione.",
+          "perche": "Perché conta: se il centrosinistra non trova un accordo sull'Ucraina, rischia di presentarsi diviso alle elezioni del 2027 e senza un candidato comune scelto con le primarie.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/si-ferma-il-tavolo-del-centrosinistra-sul-nodo-ucraina.-per-il-pd-impossibile-andare_1feb49e4-2c7f-4503-acd8-fe71858a26db.html"
+            },
+            {
+              "nome": "Sky TG24",
+              "url": "https://tg24.sky.it/politica/video/2026/12/12/aiuti-kiev-centrosinistra-1147095"
+            }
+          ],
+          "parole": [
+            "centrosinistra",
+            "Pd",
+            "Movimento 5 Stelle",
+            "Giuseppe Conte",
+            "Francesco Boccia",
+            "Ucraina",
+            "primarie"
+          ]
+        },
+        {
+          "titolo": "Corteo a Roma contro carovita e spese militari: scontri, otto agenti feriti e un arresto",
+          "testo": "Sabato pomeriggio a Roma si è svolta una manifestazione nazionale contro il carovita, l'aumento delle spese militari e il governo Meloni. L'ha organizzata il sindacato di base Usb insieme a gruppi di studenti, associazioni e movimenti. Il corteo è partito verso le 14 da piazza della Repubblica, vicino alla stazione Termini, ed è arrivato in piazza San Giovanni. Il Comune si aspettava circa 100.000 persone.\n\nLungo il percorso ci sono stati momenti di tensione. Vicino a Termini un gruppo staccatosi dal corteo ha lanciato oggetti e fumogeni contro la polizia, che ha risposto con una carica. Più avanti, in via Labicana, dopo lanci di bottiglie e petardi, gli agenti hanno usato gli idranti fino a piazza San Giovanni. Alcuni manifestanti a volto coperto hanno bruciato immagini di Giorgia Meloni e di figure del fascismo e del neofascismo.\n\nIn serata la polizia ha fatto sapere che otto agenti sono rimasti feriti, tra cui un funzionario colpito a una gamba. Un ragazzo di 21 anni di Bergamo è stato arrestato per violenza e resistenza a pubblico ufficiale, e un diciassettenne di Moncalieri è stato denunciato. Già dalla mattina la Questura aveva identificato 130 persone con controlli preventivi, soprattutto intorno all'università La Sapienza.\n\nGli organizzatori hanno parlato di salari bassi, lavoro sfruttato, diritto alla casa e fondi per la scuola pubblica. Uno dei gruppi studenteschi ha già annunciato nuove proteste a Roma per il Consiglio europeo di marzo.",
+          "perche": "Perché conta: la protesta mostra il malcontento per il costo della vita e per l'aumento delle spese militari, temi che toccano le tasche di tutti e che restano al centro dello scontro politico.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/cronaca/2026/12/12/corteo-a-roma-contro-il-carovita-e-il-riarmo.-tensione-con-la-polizia-usati-gli_91e8bab2-27cb-4056-a260-59aa847aa792.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/scontri-a-corteo-roma-arrestato-un-ragazzo-di-21-anni_bd856976-1826-4250-996f-4447ae2a3ebf.html"
+            },
+            {
+              "nome": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/12/manifestazione-nazionale-12-dicembre-usb-roma"
+            }
+          ],
+          "parole": [
+            "Roma",
+            "Usb",
+            "carovita",
+            "spese militari",
+            "polizia",
+            "manifestazione"
+          ]
+        },
+        {
+          "titolo": "Atreju, Meloni parla alla festa di Fratelli d'Italia dopo lo spagnolo Abascal",
+          "testo": "Sabato sera Giorgia Meloni è intervenuta ad Atreju, la festa annuale di Fratelli d'Italia, che quest'anno si tiene al Circo Massimo di Roma dal 4 al 13 dicembre. Prima di lei ha parlato Santiago Abascal, leader del partito spagnolo di estrema destra Vox, che ha detto di sentirsi a casa e ha lodato Meloni per aver dato stabilità all'Italia difendendo gli interessi nazionali.\n\nNel suo discorso la presidente del Consiglio ha rivendicato il successo dell'evento, con 730 relatori e migliaia di partecipanti, sostenendo che in Europa non esiste nulla di simile. Ha spiegato che il partito invita anche avversari politici perché non teme il confronto, ma che Fratelli d'Italia non si confonde con gli altri. Sul palco nei giorni scorsi sono passati anche leader dell'opposizione, come Giuseppe Conte, mentre Elly Schlein ha rifiutato l'invito.\n\nAtreju è nata alla fine degli anni Novanta come festa dei giovani di Alleanza Nazionale; la prima edizione, nel 1998, la organizzò proprio Meloni. Quest'anno è durata dieci giorni, la più lunga di sempre, e si è spostata al Circo Massimo perché i lavori della metropolitana impedivano di usare Castel Sant'Angelo. Il titolo scelto, «Il futuro ci chiama ancora», guarda alle elezioni politiche del 2027. Tra gli ospiti c'è stata anche Marine Le Pen, leader della destra francese.\n\nAccanto ai dibattiti ci sono stati un mercatino di Natale, una pista di pattinaggio e spettacoli con personaggi della televisione e dello sport. Secondo il Post, l'organizzazione ha richiesto circa mille volontari, in gran parte giovani del partito.",
+          "perche": "Perché conta: dal palco di Atreju la premier e i suoi alleati europei lanciano i messaggi con cui la destra si prepara alle elezioni del 2027.",
+          "fonti": [
+            {
+              "nome": "Sky TG24",
+              "url": "https://tg24.sky.it/politica/2026/12/12/atreju-2026-meloni-abascal-oggi"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/12/atreju-festa-partito-fratelli-ditalia-meloni-donzelli/"
+            }
+          ],
+          "parole": [
+            "Atreju",
+            "Giorgia Meloni",
+            "Fratelli d'Italia",
+            "Santiago Abascal",
+            "Vox",
+            "Circo Massimo"
+          ]
+        },
+        {
+          "titolo": "Il Papa a 3.000 preti italiani: l'Italia invecchia e la fede non è più scontata",
+          "testo": "Papa Leone XIV ha incontrato sabato nella basilica di San Pietro oltre 3.000 sacerdoti arrivati in Vaticano da tutta Italia. Davanti a loro ha descritto un Paese che invecchia, con meno famiglie e meno bambini, in cui sta finendo un'epoca in cui la fede cristiana era data quasi per scontata, anche se resta un grande patrimonio di storia e di devozione popolare.\n\nIl Papa ha riconosciuto le fatiche dei preti: parrocchie accorpate, edifici da mantenere, sempre più pratiche burocratiche e sempre meno forze. Per rispondere ha chiesto di considerare l'Italia una nuova terra di missione e di coinvolgere davvero i laici nella gestione delle comunità, con nuove forme di organizzazione che lascino ai sacerdoti il tempo per l'essenziale.\n\nHa parlato anche del calo delle vocazioni, chiedendo ai preti se le loro parrocchie siano luoghi in cui un giovane possa pensare di dedicare la vita alla Chiesa. Ha poi ammesso la solitudine e i momenti difficili legati al celibato, sostenendo però che queste fragilità non ne cancellano il valore.\n\nNella stessa giornata il Papa ha celebrato la messa per la Madonna di Guadalupe, patrona del Messico, e ha telefonato alla presidente messicana Claudia Sheinbaum. Ai giornalisti ha detto di voler visitare presto il Messico; una data non c'è ancora, e secondo l'ANSA si pensa al 2027.",
+          "perche": "Perché conta: con meno preti e meno fedeli, le parrocchie italiane potrebbero cambiare organizzazione e affidare più compiti ai laici, con effetti sulla vita di molte comunità locali.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/vaticano/notizie/2026/12/12/il-papa-al-clero-italiano-condividere-i-pesi-con-i-laici_ee161e2e-f8d6-496c-b9c3-7c19b988528e.html"
+            }
+          ],
+          "parole": [
+            "Papa Leone XIV",
+            "Vaticano",
+            "sacerdoti",
+            "Chiesa italiana",
+            "laici",
+            "vocazioni"
+          ]
+        }
+      ]
+    },
+    "mondo": {
+      "articoli": [
+        {
+          "titolo": "Serbia, esplosioni in una fabbrica di esplosivi vicino a Belgrado: almeno 11 morti e oltre 1.700 feriti",
+          "testo": "Nella notte fra venerdì e sabato, verso le 3:30 ora locale, una serie di esplosioni ha distrutto parte di una fabbrica di esplosivi a Barič, un paese di circa 6.000 abitanti a una trentina di chilometri da Belgrado, lungo il fiume Sava. I boati si sono sentiti a chilometri di distanza e l'istituto sismologico serbo ha registrato scosse compatibili con le esplosioni. Finestre e tetti delle case vicine sono stati sventrati.\n\nIl bilancio è cresciuto durante la giornata. Le prime notizie parlavano di un morto e di centinaia di persone in ospedale, poi di circa 700 feriti; in serata Al Jazeera riportava almeno 11 morti, fra cui un vigile del fuoco, e più di 1.700 feriti, con una prima pagina che parlava di quasi 1.800. Fra i ricoverati ci sono 41 bambini e 14 cittadini cinesi. Tutto il paese è stato evacuato per paura di nuovi scoppi e agli abitanti è stato detto di non bere l'acqua del rubinetto.\n\nLa fabbrica è la Prva Iskra, di proprietà dello Stato, fondata nel 1938: produce esplosivi e materiali per l'industria della difesa e per usi civili. Già nel 2006 un incidente aveva ucciso tre operai. La causa non è nota: il ministro della Difesa ad interim Bratislav Gašić ha detto che non si esclude nulla, nemmeno un sabotaggio, ma finora non sono state mostrate prove in questo senso. Indaga la procura per la criminalità organizzata insieme a polizia, esercito e servizi di sicurezza.\n\nIl governo uscente ha proclamato tre giorni di lutto nazionale. La disgrazia arriva in un momento delicato: dopo le elezioni di ottobre un nuovo governo guidato dal movimento degli studenti non è ancora entrato in carica. Unione Europea, Italia, Francia, Russia, Stati Uniti e Israele hanno espresso solidarietà e offerto aiuto.",
+          "perche": "Perché conta: è uno dei peggiori incidenti industriali in Europa degli ultimi anni, in un Paese vicino all'Italia; capire se è stato un guasto o un sabotaggio peserà anche sulla sicurezza delle fabbriche di armi in Europa.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+            }
+          ],
+          "parole": [
+            "Serbia",
+            "Belgrado",
+            "esplosione",
+            "fabbrica",
+            "Prva Iskra",
+            "lutto nazionale"
+          ]
+        },
+        {
+          "titolo": "Yemen, la guerra si allarga: drone su Aden e città di Taiz isolata dagli Houthi",
+          "testo": "Sabato un attacco con droni ha colpito il comando della guardia costiera ad Aden, la città del sud dove ha sede il governo yemenita riconosciuto all'estero. Secondo le autorità locali i morti sono almeno quattro, i feriti tre e due persone risultano disperse. L'esercito governativo parla di tre droni suicidi e accusa gli Houthi, il movimento armato sostenuto dall'Iran che controlla la capitale Sanaa; alcuni media yemeniti parlano invece di missili. L'attacco è arrivato due giorni dopo il blocco di una nave sospettata di portare armi iraniane agli Houthi.\n\nNello stesso tempo si combatte intorno a Taiz, città del sud-ovest in mano al governo e circondata dagli Houthi dall'inizio di ottobre. Gli Houthi hanno chiuso l'ultimo varco d'accesso e tagliato telefoni e internet. Il comitato di emergenza della città dice che oltre 1,6 milioni di civili sono senza rifornimenti di cibo, medicine e carburante. Le agenzie dell'ONU segnalano centinaia di migliaia di persone senza cure e casi di colera e diarrea in aumento.\n\nIl governo yemenita, appoggiato dall'Arabia Saudita, dice di aver respinto diversi assalti e di aver compiuto più di venti raid aerei. Gli Houthi, dal canto loro, denunciano 11 morti in bombardamenti su un quartiere di Sanaa. Negli ultimi mesi i due fronti si scambiano attacchi quasi ogni giorno, compresi lanci di missili e droni degli Houthi verso Riad, la capitale saudita.\n\nLa tregua che reggeva da quattro anni è saltata a luglio e da allora gli scontri sono cresciuti. Il governo yemenita definisce l'attacco ad Aden una pericolosa escalation e promette di continuare a fermare le navi sospette.",
+          "perche": "Perché conta: lo Yemen si affaccia sullo stretto di Bab el-Mandeb, da cui passano le navi fra Asia e Mediterraneo; più la guerra si allarga, più crescono i rischi per il traffico merci verso l'Europa e per una popolazione già alla fame.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city"
+            }
+          ],
+          "parole": [
+            "Yemen",
+            "Houthi",
+            "Aden",
+            "Taiz",
+            "Arabia Saudita",
+            "assedio"
+          ]
+        },
+        {
+          "titolo": "Stati Uniti, il Senato approva i fondi: evitata la chiusura degli uffici federali fino a marzo",
+          "testo": "Il Senato degli Stati Uniti ha approvato con 82 voti a favore e 14 contrari una legge provvisoria che finanzia le agenzie federali fino al 19 marzo. Il voto è arrivato poche ore prima della mezzanotte di venerdì, quando sarebbe scattato lo shutdown, cioè il blocco di molti uffici pubblici per mancanza di fondi. La Camera aveva già dato il suo sì all'inizio della settimana: ora manca solo la firma del presidente Donald Trump, che dovrebbe arrivare.\n\nLa legge lascia la spesa più o meno ai livelli attuali, ma aggiunge soldi per la costruzione di navi militari e per programmi di difesa informatica e intelligenza artificiale. Contiene anche una norma che dà a Trump il controllo dell'Ufficio federale per il diritto d'autore, un punto che secondo Al Jazeera favorisce le aziende di intelligenza artificiale. Il voto è stato ritardato per ore dal senatore repubblicano Rick Scott, che voleva aggiungere senza successo l'ora legale permanente.\n\nDa quando Trump è tornato alla Casa Bianca, nel gennaio 2025, il governo federale si è già fermato tre volte, per scontri su immigrazione, tagli decisi dal presidente e costi della sanità. Questa volta sia i repubblicani sia i democratici hanno detto di non volere un nuovo blocco.\n\nIl quadro sta per cambiare: dal 3 gennaio, con il nuovo Congresso, i democratici avranno la maggioranza sia alla Camera sia al Senato. Il capo dei senatori repubblicani John Thune ha detto che le grandi questioni andranno negoziate fra Trump e i democratici. Prima di allora la maggioranza attuale vuole approvare una legge sull'agricoltura e confermare una dozzina di giudici.",
+          "perche": "Perché conta: un nuovo blocco del governo americano avrebbe fermato servizi e pagamenti e pesato sull'economia mondiale; da gennaio Trump dovrà trattare con un Congresso in mano ai democratici, e questo cambierà molte scelte di Washington.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"
+            }
+          ],
+          "parole": [
+            "Stati Uniti",
+            "Senato",
+            "shutdown",
+            "bilancio",
+            "Trump",
+            "Congresso"
+          ]
+        },
+        {
+          "titolo": "Catalogna, Puigdemont atteso a Barcellona dopo nove anni di esilio in Belgio: che cosa può cambiare",
+          "testo": "Sabato Carles Puigdemont, l'ex presidente della Catalogna che guidò il tentativo di indipendenza del 2017, era atteso a Barcellona dopo quasi nove anni passati a Waterloo, in Belgio. Il programma prevedeva un ricevimento ufficiale con tutti gli onori nel Parlamento catalano. Puigdemont ha annunciato che giovedì prossimo presenterà un piano per rilanciare la causa indipendentista.\n\nIl ritorno è stato reso possibile dall'amnistia approvata nel 2024 dal governo socialista di Pedro Sánchez in cambio dei voti di Junts, il partito di Puigdemont, e di un'altra forza catalana. A ottobre la Corte costituzionale ha stabilito che l'amnistia copre anche l'accusa di uso illecito di fondi pubblici, e la Corte suprema ha ritirato il mandato d'arresto; a novembre il processo è stato chiuso. Il Partito Popolare e Vox hanno sempre definito l'amnistia un favore politico che mette a rischio l'unità della Spagna.\n\nIl clima politico, però, è cambiato. A novembre il Partito Popolare ha vinto le elezioni anticipate e, con Vox, ha i seggi per governare senza i partiti catalani, che così contano meno. In Catalogna i quattro partiti indipendentisti sono divisi e un sondaggio di luglio dava il 45% a favore dell'indipendenza e il 51% contrario. Alcuni studiosi sentiti da Al Jazeera pensano che la spinta delle grandi manifestazioni si sia esaurita; altri che la pressione di Madrid possa riunire gli indipendentisti.\n\nOra si guarda alle trattative fra Popolari e Vox per il nuovo governo spagnolo, che ha promesso più insegnamento in spagnolo nelle scuole, un tema molto sentito in Catalogna.",
+          "perche": "Perché conta: il ritorno di Puigdemont riapre la questione catalana proprio mentre in Spagna sta per nascere un governo di destra; da come andrà dipende la stabilità politica di un grande Paese vicino all'Italia.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont"
+            }
+          ],
+          "parole": [
+            "Spagna",
+            "Catalogna",
+            "Puigdemont",
+            "amnistia",
+            "indipendenza",
+            "Barcellona"
+          ]
+        }
+      ]
+    },
+    "economia": {
+      "articoli": [
+        {
+          "titolo": "Mercato europeo della CO2, ora si sa chi ha fermato la riforma: una minoranza di Paesi guidata dall'Italia",
+          "testo": "È il seguito della notizia di ieri: nella notte fra venerdì e sabato i ministri dell'Ambiente dei Paesi dell'Unione europea si sono lasciati senza un accordo sulla revisione dell'ETS, il sistema con cui le imprese più inquinanti pagano per ogni tonnellata di anidride carbonica che emettono. Dopo oltre dieci ore di trattative (dodici secondo il ministro italiano) il testo di compromesso non ha raggiunto la maggioranza qualificata necessaria. La presidenza irlandese del Consiglio ha rinviato la discussione al prossimo anno. La novità è che ora si sa chi ha bloccato l'accordo.\n\nA fermare l'intesa è stata una «minoranza di blocco» di Paesi guidata dall'Italia. Il ministro dell'Ambiente Gilberto Pichetto Fratin ha spiegato che il testo non era ancora accettabile e che servono più tempo e soluzioni su competitività dell'industria e sugli effetti dell'ETS2, la nuova versione del sistema che toccherà anche riscaldamento e carburanti di famiglie e imprese. Ha detto che l'Italia non vuole indebolire gli obiettivi sul clima, ma raggiungerli tenendo conto degli interessi di tutti. Fonti di Palazzo Chigi hanno espresso soddisfazione e chiesto, fra l'altro, interventi sul prezzo della CO2.\n\nLe reazioni sono opposte. Il ministro irlandese Darragh O'Brien ha parlato di un risultato deludente; il commissario europeo Wopke Hoekstra ha sostenuto che la maggioranza degli Stati era pronta al compromesso e che un gruppo di Paesi ha deciso di non accordarsi senza aver visto il testo finale. In Italia il presidente di Confindustria Emanuele Orsini ha lodato il governo e chiesto un tetto al prezzo della CO2 e lo stop definitivo all'ETS2; il ministro delle Imprese Adolfo Urso ha detto che l'Italia è disposta a un'intesa, ma non a ogni costo.\n\nLe trattative dovrebbero riprendere direttamente nel nuovo anno; non c'è ancora una data.",
+          "perche": "Perché conta: dal modo in cui verrà riscritto il mercato della CO2 dipendono i costi dell'energia per le fabbriche italiane e, con l'ETS2, anche quanto potrebbero salire bollette del riscaldamento e carburanti per le famiglie.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/12/pichetto-litalia-ferma-il-dossier-ets-guidando-le-minoranze-di-blocco_b5c648b1-c193-469b-b031-ed397ac0a8a1.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/fonti-fumata-nera-sulla-revisione-ets-e-i-paesi-ue-rinviano-lintesa_595f3a77-b2c7-4be9-af24-e83b45cae9dc.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/orsini-sugli-ets-bene-litalia-il-meccanismo-va-rivisto-in-profondita_76408291-e3aa-478e-a290-f76c9015bcfe.html"
+            }
+          ],
+          "parole": [
+            "ETS",
+            "CO2",
+            "Unione europea",
+            "Pichetto Fratin",
+            "minoranza di blocco",
+            "industria",
+            "ETS2"
+          ]
+        },
+        {
+          "titolo": "Pensioni, la Cisl chiede di cancellare la stretta sugli aumenti legati all'inflazione",
+          "testo": "Sabato a Roma la Cisl ha chiuso la sua mobilitazione nazionale sulla legge di Bilancio, dopo le tappe di Genova e Gioia Tauro. La segretaria generale Daniela Fumarola ha chiesto modifiche alla manovra fino all'ultimo giorno utile e ha indicato come punto più critico la stretta sulla rivalutazione delle pensioni, cioè l'adeguamento degli assegni al costo della vita, che secondo lei va eliminata.\n\nLa manovra prevede l'adeguamento pieno all'inflazione solo per le pensioni fino a quattro volte il minimo, circa 2.440 euro lordi al mese. Fumarola sostiene che la misura è ingiusta perché i suoi effetti durano per tutta la vita del pensionato, non per un solo anno, e perché colpisce anche chi ha versato contributi per quarant'anni o più. La Cisl chiede inoltre di rendere davvero utilizzabile Opzione donna, di rendere stabile l'Ape sociale, di creare una pensione di garanzia per i giovani e di aprire un confronto sulla flessibilità in uscita.\n\nIl sindacato riconosce alla manovra alcune misure positive, come il taglio dell'Irpef per il ceto medio e le tasse più basse sugli aumenti dei contratti. Allo stesso tempo dice no a nuovi condoni e alla flat tax fino a 100mila euro e chiede più fondi per la sanità. Per ora non parla di sciopero, ma non esclude altre forme di protesta; lo stesso giorno la Cgil ha manifestato a Cosenza sul Mezzogiorno. Gli articoli non riportano una risposta del governo.\n\nMercoledì 16 dicembre è prevista la firma ufficiale dell'accordo di San Martino su contratti e rappresentanza; intanto prosegue in Parlamento l'esame della legge di Bilancio.",
+          "perche": "Perché conta: chi ha una pensione sopra i 2.440 euro lordi al mese rischia aumenti più bassi dell'inflazione, e la differenza si porta dietro negli anni successivi.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/12/il-pressing-cisl-sulle-pensioni-avanti-con-il-patto-sociale_9b562d42-c401-46e5-869b-1e7a37198cd2.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/fumarola-la-stretta-sulla-rivalutazione-delle-pensioni-e-ingiusta-va-cancellata_e4efdb8c-1d39-444a-bb94-76270a19fc5a.html"
+            }
+          ],
+          "parole": [
+            "pensioni",
+            "rivalutazione",
+            "Cisl",
+            "Fumarola",
+            "legge di Bilancio",
+            "inflazione"
+          ]
+        },
+        {
+          "titolo": "Supermercati Gs, sciopero il 23 dicembre: l'azienda chiude i negozi diretti anche il 24",
+          "testo": "I sindacati del commercio Filcams Cgil, Fisascat Cisl e Uiltucs hanno proclamato uno sciopero nazionale di un'intera giornata per il 23 dicembre nei supermercati Gs, la catena che prima si chiamava Carrefour e che oggi è controllata dal gruppo NewPrinces della famiglia Mastrolia. Lo sciopero riguarda anche i negozi in franchising. L'azienda ha risposto annunciando che tutti i punti vendita gestiti direttamente resteranno chiusi sia il 23 sia il 24 dicembre, mentre quelli in franchising resteranno aperti.\n\nI sindacati accusano l'azienda di decidere da sola, senza un piano industriale credibile. Contestano la cessione di 15 ipermercati al gruppo Tosano, che secondo loro contraddice gli impegni presi a luglio, e denunciano le difficoltà di alcuni negozi in franchising, alcuni falliti, con centinaia di addetti che non riceverebbero lo stipendio. Temono anche tagli al costo del lavoro nel 2027. Dopo l'incontro dell'11 novembre, riferiscono, la presidenza ha interrotto il dialogo e fissato il prossimo appuntamento a giugno 2027.\n\nIl presidente di Gs e NewPrinces, Angelo Mastrolia, ha definito lo sciopero profondamente irresponsabile e dannoso per imprese, clienti e lavoratori. Rivendica investimenti per centinaia di milioni di euro, il rientro in azienda di 2.500 lavoratori, il ritorno alla gestione diretta di 64 negozi e nuovi tipi di punto vendita; queste cifre sono dell'azienda.\n\nAl momento non sono previsti altri incontri prima dello sciopero, che cade nei giorni più intensi per la spesa di Natale.",
+          "perche": "Perché conta: chi fa la spesa da Gs troverà chiusi il 23 e il 24 dicembre i supermercati a gestione diretta, proprio alla vigilia di Natale; aperti solo quelli in franchising.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/12/supermercati-gs-sciopero-a-natale-il-23-dicembre.-azienda-chiude-anche-il-24_eb0e84b7-cf6b-4876-a93e-8afaf521e5a2.html"
+            }
+          ],
+          "parole": [
+            "Gs",
+            "Carrefour",
+            "sciopero",
+            "supermercati",
+            "NewPrinces",
+            "Mastrolia",
+            "Natale"
+          ]
+        },
+        {
+          "titolo": "Borse, un 2026 più lento: Milano guadagna il 9,5%, Wall Street quasi ferma",
+          "testo": "A poche settimane dalla fine dell'anno, i conti delle principali Borse mostrano un 2026 positivo ma molto meno brillante del 2025. Secondo i dati raccolti dall'ANSA al 12 dicembre, Piazza Affari a Milano guadagna il 9,5% da gennaio, contro il 31,5% dell'anno scorso, e resta sotto i massimi toccati ad agosto. L'insieme delle Borse europee sale dell'8,9%.\n\nIn Europa le differenze sono ampie: Stoccolma cresce del 14% e Zurigo del 12%, mentre Francoforte si ferma al 3,3% e Parigi a circa l'1%, frenata dai timori per il debito pubblico francese e per le elezioni presidenziali della prossima primavera. Negli Stati Uniti l'anno è stato quasi piatto: l'indice S&P 500 sale del 3,2%, il Dow Jones dell'1,9% e il Nasdaq, il listino dei titoli tecnologici, dell'1,5%, dopo forti rialzi nel 2025. Pesano le vendite sui titoli tecnologici e i rialzi dei tassi della Federal Reserve. In Asia Tokyo guadagna il 14%, mentre Hong Kong perde il 13% per i dubbi sulla ripresa dell'economia cinese.\n\nPer il 2027 gli esperti sentiti dall'agenzia si aspettano una ripartenza selettiva. Herman Bots di Aberdeen Investments consiglia di guardare a mercati emergenti e piccole società e di diversificare; Gianni Piazzoli di Vontobel e l'analista Mario Montagnani sostengono che il ciclo legato all'intelligenza artificiale non sia finito e che non convenga abbandonare Wall Street. Si tratta di previsioni, non di certezze.",
+          "perche": "Perché conta: chi ha risparmi investiti in fondi o azioni può confrontare l'andamento del proprio portafoglio con quello dei mercati, ricordando che un anno positivo come il 2026 è stato molto meno generoso del precedente.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/12/borse-verso-fine-2026-con-il-freno-a-mano.-milano-in-rialzo-pur_e888da45-0810-45e4-9463-adb2c9852276.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/12/le-borse-si-avviano-a-chiudere-lanno-fra-le-turbolenze-a-milano-il-segno-e-positivo_080da735-3b16-4012-bcbe-73db76cf663f.html"
+            }
+          ],
+          "parole": [
+            "Borse",
+            "Piazza Affari",
+            "Wall Street",
+            "2026",
+            "investimenti",
+            "risparmio"
+          ]
+        }
+      ]
+    },
+    "tech": {
+      "articoli": []
+    },
+    "clima": {
+      "articoli": [
+        {
+          "titolo": "Fumo dagli incendi in Indonesia: El Niño ha seccato tutto, ma le torbiere drenate hanno acceso il fuoco",
+          "testo": "Quest'autunno il Sud-Est asiatico ha respirato il fumo peggiore da oltre dieci anni. A Singapore, fra inizio settembre e fine ottobre, l'aria è stata giudicata malsana per 33 giorni e molto malsana per altri 5. In Indonesia un'analisi di Greenpeace ha contato più di 17.000 punti da cui saliva fumo in 23 distretti, con 81 giorni di foschia nel Kalimantan centrale e 61 a Sumatra meridionale. In una località del Kalimantan, a fine ottobre, le polveri sottili hanno toccato in media oltre 1.800 microgrammi per metro cubo, più di cinque volte la soglia peggiore usata negli Stati Uniti.\n\nIl forte El Niño di quest'anno ha spostato le piogge lontano dall'Indonesia e ha reso tutto più secco. Ma secondo gli scienziati sentiti da Inside Climate News la causa vera è umana: per fare spazio alle piantagioni sono stati scavati canali che prosciugano le torbiere. La torba secca brucia anche sotto terra, dove il fuoco è difficile da vedere e da spegnere, e libera molta anidride carbonica.\n\nC'è anche un capitolo politico. L'agenzia indonesiana per il recupero delle torbiere, nata nel 2016, ha perso i suoi compiti poco dopo l'arrivo del presidente Prabowo Subianto nell'ottobre 2024; per quasi due anni il paese è rimasto senza un ente dedicato, fino a quello nuovo creato nell'ottobre 2026, quando il fumo si stava già allargando. A metà novembre Prabowo si è scusato con Singapore e Malesia e il governo dice di aver revocato 17 permessi d'uso del suolo e di indagare su alcune aziende.\n\nPer i prossimi mesi El Niño dovrebbe indebolirsi ma restare fino a maggio; poi potrebbe arrivare La Niña, più piovosa, che darebbe qualche anno di tregua. Greenpeace chiede di punire le aziende responsabili, ritirare i permessi sulle torbiere e allagarle di nuovo.",
+          "perche": "Perché conta: mostra che un fenomeno naturale come El Niño diventa un disastro sanitario soprattutto quando il territorio è stato rovinato dall'uomo; le torbiere che bruciano liberano carbonio che scalda il clima di tutti, Italia compresa.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze/"
+            }
+          ],
+          "parole": [
+            "Indonesia",
+            "Singapore",
+            "incendi",
+            "torbiere",
+            "El Niño",
+            "inquinamento dell'aria",
+            "Greenpeace"
+          ]
+        },
+        {
+          "titolo": "Texas, prime autorizzazioni a scaricare nei fiumi l'acqua di scarto dei pozzi di petrolio",
+          "testo": "L'ente ambientale del Texas ha preparato tre bozze di autorizzazione che, per la prima volta nello Stato, permetterebbero a delle aziende di trattare l'acqua salata e inquinata che esce dai pozzi di petrolio e di scaricarla nel bacino del fiume Pecos, nell'ovest del Texas. Finora erano ammessi solo piccoli scarichi da pozzi tradizionali. Insieme, i tre permessi arrivano fino a circa 33 milioni di galloni al giorno, cioè intorno a 125 milioni di litri.\n\nLe aziende coinvolte sono Texas Pacific Water Resources, NGL Water Solutions e Western Midstream. Le bozze fissano limiti per sostanze come il radio radioattivo, che può arrivare a dodici volte il livello ammesso per l'acqua da bere, e il benzene; precisano però che nelle 50 miglia a valle (circa 80 chilometri) non ci sono prese d'acqua potabile e chiedono test di tossicità. Le aziende parlano di anni di studi e di una nuova risorsa d'acqua; gruppi come il Sierra Club e gli Amici del fiume Pecos dicono che la consultazione è una formalità e che servono più ricerche indipendenti.\n\nIl contesto: oggi quest'acqua viene per lo più iniettata sotto terra, una pratica collegata a terremoti ed eruzioni di pozzi nel bacino petrolifero del Permiano, e l'industria teme che senza alternative la produzione debba calare. Pochi Stati americani consentono questi scarichi; il vicino Nuovo Messico no.\n\nOra si sono aperti 30 giorni per le osservazioni del pubblico, con un incontro per ogni permesso a gennaio. Un attacco informatico ha però reso irraggiungibile il sito dell'ente: una copia stampata delle bozze è disponibile nella biblioteca della contea di Reeves.",
+          "perche": "Perché conta: è un banco di prova su come smaltire le enormi quantità di acque di scarto del petrolio; se il modello texano passa potrebbe essere copiato altrove, con dubbi ancora aperti sulla sicurezza per fiumi e campi.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/"
+            }
+          ],
+          "parole": [
+            "Texas",
+            "petrolio",
+            "acque reflue",
+            "fiume Pecos",
+            "inquinamento",
+            "Stati Uniti"
+          ]
+        },
+        {
+          "titolo": "California, aperto il più grande ponte per animali selvatici del mondo sopra un'autostrada",
+          "testo": "Il 2 dicembre è stato inaugurato ad Agoura Hills, a nord di Los Angeles, il Wallis Annenberg Wildlife Crossing: un ponte coperto di vegetazione che scavalca tutte e dieci le corsie dell'autostrada 101, descritto come il più grande passaggio per animali selvatici del mondo. È costato 114 milioni di dollari. Inside Climate News ne racconta la storia in un'intervista, pubblicata sabato, con il giornalista Ben Goldfarb, autore di un libro sull'ecologia delle strade.\n\nIl ponte serve a ricollegare gli ambienti di orsi, tassi, lucertole e soprattutto puma. Quelli delle montagne di Santa Monica sono chiusi fra le autostrade e rischiano di perdere varietà genetica. Il simbolo della battaglia è stato P-22, un puma che riuscì ad attraversare due autostrade e visse anni in un parco cittadino di Los Angeles senza mai trovare una compagna, finché fu investito e dovette essere soppresso. Per proteggere gli animali, il ponte ha barriere di piante, terra e roccia contro rumore e luci, e le piante sono state coltivate in un vivaio sul posto.\n\nSecondo le stime di Goldfarb, negli Stati Uniti le auto uccidono ogni giorno più di un milione di animali vertebrati, e per alcune specie minacciate le strade sono la prima causa di morte. Gli scontri con i cervi costano oltre 8 miliardi di dollari l'anno e centinaia di vite umane. Ogni specie, spiega, ha bisogno di passaggi diversi: alcune preferiscono i ponti, altre i sottopassi.\n\nGuardando avanti, Goldfarb avverte che in paesi ricchi di natura come India, Nepal e Brasile si stanno costruendo molte strade nuove, e che progettarle subito con passaggi per animali costa meno che correggerle dopo.",
+          "perche": "Perché conta: anche in Italia strade e autostrade dividono boschi e montagne e causano incidenti con cinghiali e caprioli; i passaggi per animali sono una soluzione concreta che protegge sia la fauna sia chi guida.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/12122026/worlds-largest-wildlife-crossing/"
+            }
+          ],
+          "parole": [
+            "California",
+            "fauna selvatica",
+            "puma",
+            "autostrade",
+            "biodiversità",
+            "ponte verde"
+          ]
+        }
+      ]
+    }
+  }
+}
