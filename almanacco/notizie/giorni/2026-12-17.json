@@ -1,0 +1,444 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-17",
+  "aggiornamenti": [
+    "07:21"
+  ],
+  "sezioni": {
+    "italia": {
+      "articoli": [
+        {
+          "titolo": "Ucraina, Salvini chiede di non mandare più armi a Kiev: la maggioranza si divide sul decreto in scadenza",
+          "testo": "Il leader della Lega e vicepresidente del Consiglio Matteo Salvini ha annunciato mercoledì che il suo partito chiederà agli alleati di non inviare più armi all'Ucraina, almeno finché resterà in carica l'attuale governo. Lo ha detto in un'intervista televisiva a Mattino Cinque, spiegando che per lui conta più la diplomazia e che la richiesta va oltre i decreti sugli aiuti già approvati.\n\nLa presa di posizione arriva in un momento delicato: il decreto che regola gli aiuti all'Ucraina, anche militari, scade a fine anno e va rinnovato. Il giorno prima la presidente del Consiglio Giorgia Meloni, dal G20 di Miami, aveva detto di ritenere personalmente necessario il rinnovo, perché non farlo vanificherebbe gli sforzi fatti finora, e aveva aggiunto che ne avrebbe parlato con Salvini. Alla domanda su cosa succederà se gli alleati non saranno d'accordo, Salvini ha risposto soltanto che se ne parlerà; ha escluso una rottura nella maggioranza e ha detto che Meloni rappresenta bene l'Italia all'estero.\n\nNelle opposizioni il senatore del Partito Democratico Sensi ha ironizzato sulle parole di Salvini, collegandole alle discussioni del centrosinistra, dove il programma comune parla per ora di un generico sostegno a Kiev. Secondo Il Post, le divisioni sugli aiuti all'Ucraina sono il tema di apertura di molte prime pagine dei giornali di giovedì.\n\nNei prossimi giorni il governo dovrà decidere se e come rinnovare il decreto prima della scadenza di fine anno. Non è stata indicata una data per il confronto tra Meloni e Salvini.",
+          "perche": "Perché conta: dal rinnovo del decreto dipende se l'Italia continuerà a mandare aiuti militari all'Ucraina nel 2027, e lo scontro mostra una divisione aperta dentro il governo.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/salvini-chiedero-di-non-inviare-piu-armi-allucraina_574cf5d3-1c19-4f65-95fc-b271d50c5aa4.html"
+            },
+            {
+              "nome": "Sky TG24",
+              "url": "https://tg24.sky.it/politica/2026/12/16/salvini-armi-ucraina"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/17/le-prime-pagine-di-oggi-4766"
+            }
+          ],
+          "parole": [
+            "Matteo Salvini",
+            "Giorgia Meloni",
+            "Lega",
+            "Ucraina",
+            "armi",
+            "decreto Ucraina",
+            "maggioranza"
+          ]
+        },
+        {
+          "titolo": "Ex Ilva, il governo sceglie Arvedi: trattativa in esclusiva per vendere l'acciaieria",
+          "testo": "Il ministro delle Imprese Adolfo Urso ha confermato mercoledì alla Camera, durante il question time, che per l'ex Ilva si va avanti con una trattativa in esclusiva con il gruppo siderurgico Arvedi. I commissari che gestiscono l'azienda in amministrazione straordinaria hanno confrontato le due offerte arrivate, quella di Arvedi e quella dell'indiana Jindal, e hanno giudicato migliore la prima. Il ministero ha detto di condividere la scelta per la solidità del progetto industriale, il valore economico e l'affidabilità dell'acquirente, pur ammettendo che alcuni problemi non sono ancora del tutto risolti.\n\nSecondo Sky TG24 il piano di Arvedi prevede due forni elettrici con una tecnica già usata dal gruppo a Cremona, che trasforma l'acciaio liquido in nastri sottili in modo continuo. Un impianto per produrre ferro con un processo diverso dall'altoforno sarebbe possibile solo in una seconda fase e dipenderebbe dal consenso delle istituzioni e degli abitanti di Taranto. Gli articoli letti non danno cifre ufficiali su investimenti e posti di lavoro.\n\nI sindacati chiedono chiarezza. La Fim Cisl di Taranto ha detto all'ANSA che più del nome dell'acquirente contano i piani per la produzione, l'occupazione e l'ambiente, si oppone a una divisione degli impianti e chiede tutele straordinarie per tutti i lavoratori, compresi quelli delle ditte dell'indotto.\n\nGiovedì 17 dicembre i sindacati sono convocati a Palazzo Chigi: secondo Urso lì verranno presentati il piano, le misure del ministero del Lavoro e le iniziative per le zone coinvolte.",
+          "perche": "Perché conta: l'ex Ilva è la più grande acciaieria d'Italia e da questa vendita dipendono migliaia di posti di lavoro a Taranto e negli altri stabilimenti, oltre al futuro ambientale della città.",
+          "fonti": [
+            {
+              "nome": "Sky TG24",
+              "url": "https://tg24.sky.it/economia/2026/12/16/ex-ilva-arvedi-urso"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/attesa-oggi-al-question-time-lufficialita-sulla-scelta-per-lex-ilva_e533c933-3ad5-4a13-8f91-a8bcf799045b.html"
+            }
+          ],
+          "parole": [
+            "ex Ilva",
+            "Arvedi",
+            "Adolfo Urso",
+            "Jindal",
+            "Taranto",
+            "sindacati",
+            "acciaio"
+          ]
+        },
+        {
+          "titolo": "Il decreto sicurezza è legge: minori imputabili dai 14 anni e pene più dure per le violenze nei cortei",
+          "testo": "Mercoledì il Senato ha votato la fiducia chiesta dal governo sul decreto sicurezza, con 106 voti a favore, 62 contrari e un astenuto. Con questo voto il decreto, già approvato dalla Camera la settimana scorsa sempre con la fiducia, è diventato legge. Il provvedimento contiene misure urgenti sulla sicurezza pubblica e sulla criminalità dei minorenni.\n\nLa novità più discussa riguarda i ragazzi: dai 14 anni in su si presume che un minore sia capace di intendere e di volere, e quindi possa essere processato, a meno che non si dimostri il contrario. Secondo la scheda pubblicata da Sky TG24 quando il governo approvò il testo a ottobre, il decreto introduce anche un nuovo reato per chi usa bastoni o lancia oggetti nelle manifestazioni, con pene da 2 a 5 anni, più alte per chi ha il volto coperto, e fino a 12 anni per chi organizza gruppi violenti anche sui social.\n\nSempre secondo quella scheda sono previste multe da 500 a 1.000 euro per i genitori dei minorenni che commettono violenze nei cortei, la possibilità per il questore di vietare ai minori di radunarsi in gruppo quando hanno comportamenti intimidatori, un fermo preventivo più ampio e l'invio di 500 militari a Milano fino al 31 dicembre. Il testo definitivo può essere stato modificato in Parlamento: gli articoli letti non elencano tutte le modifiche.\n\nL'ANSA non riporta le dichiarazioni dei partiti sul voto finale. Ora la legge deve essere pubblicata in Gazzetta Ufficiale.",
+          "perche": "Perché conta: cambiano le regole per i ragazzi dai 14 anni in su e per chi partecipa a manifestazioni, con conseguenze anche per i genitori.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/laula-del-senato-conferma-la-fiducia-sul-dl-sicurezza-con-106-si-ora_afff3acb-fa5b-4f91-801d-acf6b0c0e9f0.html"
+            },
+            {
+              "nome": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/10/21/decreto-sicurezza-cosa-prevede"
+            }
+          ],
+          "parole": [
+            "decreto sicurezza",
+            "Senato",
+            "minori",
+            "manifestazioni",
+            "governo Meloni",
+            "fiducia"
+          ]
+        },
+        {
+          "titolo": "Report, la Rai e Ranucci condannati in appello per aver diffamato Silvio Berlusconi",
+          "testo": "La Corte d'appello di Milano ha condannato la Rai e i giornalisti Sigfrido Ranucci e Luca Bertazzoni, del programma di inchiesta Report, per aver danneggiato la reputazione di Silvio Berlusconi. Dovranno risarcire gli eredi dell'ex presidente del Consiglio, i figli Marina, Pier Silvio, Barbara, Eleonora e Luigi. Si tratta di una causa civile.\n\nLa sentenza riguarda servizi andati in onda nell'ottobre del 2023. Secondo i giudici, quei servizi accostavano Berlusconi ad ambienti mafiosi e in particolare alle stragi del 1993, e lasciavano intendere che avesse dato denaro e beni al suo storico collaboratore Marcello Dell'Utri per comprarne il silenzio su questi rapporti. La corte ha dato particolare peso alla gravità di queste accuse.\n\nLa decisione cambia in parte quella del tribunale di Monza, che aveva giudicato la causa in primo grado nel maggio del 2025. Gli articoli dell'ANSA e del Post consultati non indicano l'importo del risarcimento, né le reazioni di Ranucci e della Rai, né se ci sarà un ricorso in Cassazione.\n\nLa notizia è stata ripresa giovedì anche in prima pagina da alcuni quotidiani, come Libero.",
+          "perche": "Perché conta: la sentenza riguarda uno dei programmi di inchiesta più seguiti della tv pubblica e tocca il confine tra diritto di cronaca e tutela della reputazione.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/diffamarono-silvio-berlusconi-condannata-la-rai-e-sigfrido-ranucci_ba8eddd8-2d23-4364-a1bc-410f75decf57.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/16/sigfrido-ranucci-rai-condannati-diffamazione-silvio-berlusconi/"
+            }
+          ],
+          "parole": [
+            "Sigfrido Ranucci",
+            "Report",
+            "Rai",
+            "Silvio Berlusconi",
+            "Marcello Dell'Utri",
+            "diffamazione",
+            "Corte d'appello di Milano"
+          ]
+        },
+        {
+          "titolo": "Luca Parmitano racconta la missione Artemis III: sarà il pilota della navetta Orion",
+          "testo": "L'astronauta italiano dell'Agenzia spaziale europea Luca Parmitano ha parlato con l'ANSA della missione Artemis III della NASA, nella quale guiderà la navetta Orion. L'occasione è stata la consegna del Premio Luigi Broglio, che ha ricevuto alla Camera dei deputati. Parmitano ha descritto la missione come un sogno per un pilota collaudatore.\n\nArtemis III, secondo quanto riporta l'ANSA, non andrà sulla Luna ma resterà in orbita intorno alla Terra per 14 giorni. Lo scopo è provare per la prima volta diverse parti nuove, tra cui lo scudo termico che protegge la navetta al rientro, e tentare l'aggancio con i due veicoli per scendere sulla Luna costruiti da SpaceX e da Blue Origin. La NASA ha fissato il lancio per l'estate del 2027 e la missione servirà a preparare i futuri voli lunari.\n\nParmitano ha spiegato che sta scrivendo il manuale di volo di Orion, cioè le procedure, e che sta rivedendo programmi e comandi, perché la navetta è stata progettata per lo spazio profondo e in orbita terrestre va riconfigurata di continuo. Secondo lui l'equipaggio sarà pronto nei tempi previsti; l'incognita principale sono i due veicoli lunari, ancora in costruzione, per i quali le aziende non hanno dato una data certa.\n\nDopo le feste l'astronauta tornerà negli Stati Uniti per addestrarsi a Cape Canaveral sui sistemi di emergenza.",
+          "perche": "Perché conta: un italiano avrà un ruolo di primo piano nella missione che prepara il ritorno delle persone sulla Luna.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/16/luna-parmitano-artemis-iii-una-missione-da-sogno_254e88ff-9c7a-4d51-9b41-053e538b9855.html"
+            }
+          ],
+          "parole": [
+            "Luca Parmitano",
+            "Artemis III",
+            "NASA",
+            "ESA",
+            "Orion",
+            "Luna",
+            "spazio"
+          ]
+        }
+      ]
+    },
+    "mondo": {
+      "articoli": [
+        {
+          "titolo": "Vertice Ue a Bruxelles: i 27 confermano il sostegno all'Ucraina, Zelensky accusa Trump di stare con Mosca",
+          "testo": "Dopo il G20 di Miami, i leader dei 27 Paesi dell'Unione europea si sono riuniti a Bruxelles in un vertice ridotto, dedicato soprattutto all'Ucraina. Hanno approvato all'unanimità un testo in cui promettono di restare al fianco di Kyiv «per tutto il tempo necessario» e chiedono ai singoli Stati di aumentare gli aiuti. Il presidente del Consiglio europeo António Costa ha detto che a Miami nessun Paese ha difeso la posizione della Russia e che la voce dell'Ucraina si è sentita anche senza Zelensky al tavolo.\n\nIl presidente ucraino, che è intervenuto brevemente al vertice, ha risposto duramente a Donald Trump, che nei giorni scorsi aveva detto che Putin vuole un accordo e lui no. Per Zelensky questa idea è una sciocchezza e Trump ormai sta dalla parte di Mosca. Ha aggiunto che l'Ucraina è disposta a trattare ma non a cedere il Donbass. Prima di Bruxelles era stato a Parigi da Macron per parlare di «Freyja», uno scudo contro i missili balistici russi che Europa e Ucraina vogliono costruire insieme, con sede in Danimarca e primi test all'inizio del 2027.\n\nResta aperta la questione dei soldi. Secondo ANSA, l'Ucraina avrà bisogno di circa 70 miliardi di euro in più nel 2027 e la Commissione ha proposto un prestito da 45 miliardi. La Germania vorrebbe legarlo al bilancio dell'Ue e decidere a maggioranza invece che all'unanimità, ma l'Italia non è d'accordo: una decisione è attesa non prima di metà gennaio. I leader hanno anche chiesto di rendere più difficili i visti per i cittadini russi e di vietare l'ingresso a chi ha combattuto in Ucraina.\n\nIl Post fa notare che, al G20, gran parte dell'amministrazione Trump si è mostrata più vicina alla Russia: le foto del ministro degli Esteri russo Lavrov in conversazione amichevole con Rubio, Vance e Musk sono state usate dai media russi per dire che Mosca non è isolata. Rubio ha risposto che parlare con entrambe le parti fa parte del suo lavoro.",
+          "perche": "Perché conta: l'Europa, Italia compresa, si prepara a sostenere l'Ucraina sempre più da sola, e il modo in cui verrà finanziato il nuovo prestito divide i governi, con Roma contraria alla proposta tedesca.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/zelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_bf89c2d8-6c96-40e1-a820-91298814bcba.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/costa-al-g20-nessuno-ha-difeso-la-russia-nessuno_843fe8f6-d87e-4a5d-ab1b-4474d4952c3f.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/vertice-ue-stretta-sui-visti-ai-russi-e-stop-allingresso-dei-combattenti_3b803e4b-49f9-47e0-b88b-9512aaae0b63.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/16/trump-russia-amministrazione-rubio/"
+            }
+          ],
+          "parole": [
+            "Ucraina",
+            "Unione europea",
+            "Zelensky",
+            "Trump",
+            "Costa",
+            "Freyja",
+            "Russia"
+          ]
+        },
+        {
+          "titolo": "Siria, un colpo dell'artiglieria israeliana uccide caschi blu nepalesi dell'Onu",
+          "testo": "Mercoledì pomeriggio un colpo di artiglieria sparato dall'esercito israeliano ha colpito una postazione dell'UNDOF, la missione delle Nazioni Unite che controlla la linea tra Israele e Siria sulle alture del Golan. La postazione si trova vicino al villaggio di Arnah, sul lato siriano del monte Hermon, in un settore affidato ai soldati del Nepal. I numeri non coincidono: secondo l'ultimo aggiornamento di ANSA i caschi blu nepalesi morti sono quattro e i feriti otto, mentre Il Post, in un articolo uscito qualche ora prima, parlava di tre morti e almeno 15 feriti. L'Italia non fa parte di questa missione.\n\nL'esercito israeliano dice che si è trattato di un errore: secondo una prima ricostruzione i soldati stavano sparando su zone aperte usate per infiltrarsi e il proiettile ha deviato di circa 1.300 metri. Il nuovo primo ministro Gadi Eisenkot ha espresso profondo rammarico. Il segretario generale dell'Onu Antonio Guterres ha preso atto che Israele riconosce l'errore e ha annunciato un'indagine. La Siria parla invece di un attacco deliberato, parte di un'escalation israeliana sul suo territorio. L'Unione europea ha chiesto a Israele di rispettare la zona cuscinetto smilitarizzata e l'accordo del 1974.\n\nL'UNDOF esiste dal 1974, dopo la guerra dello Yom Kippur. Israele occupa le alture del Golan dal 1967 e dopo la caduta di Bashar al Assad, nel dicembre 2024, ha occupato anche la zona cuscinetto intorno alle aree controllate dall'Onu. Secondo una fonte della Casa Bianca citata da una televisione israeliana, gli Stati Uniti hanno chiesto più volte a Israele di limitare le attività militari in quella zona.\n\nL'incidente arriva pochi giorni prima del primo incontro tra Eisenkot e Trump in Florida e potrebbe aumentare la pressione americana per un ritiro dal sud della Siria. Intanto in Israele ci sono tensioni interne: a Gerusalemme alcuni manifestanti contro il governo hanno aggredito automobilisti arabi, e il governo ha promesso arresti.",
+          "perche": "Perché conta: la morte di soldati dell'Onu rende più difficile per Israele restare nel sud della Siria e mette alla prova il nuovo governo Eisenkot, in una regione già segnata dalla guerra con l'Iran.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/16/attacco-israeliano-siria-onu-morti/"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/16/ue-israele-rispetti-la-zona-cuscinetto-smilitarizzata-in-siria_62401551-c757-47af-b4dd-e9cd9c2d6f77.html"
+            }
+          ],
+          "parole": [
+            "Israele",
+            "Siria",
+            "Onu",
+            "UNDOF",
+            "Nepal",
+            "Golan",
+            "Eisenkot"
+          ]
+        },
+        {
+          "titolo": "Spagna, Sánchez saluta l'Europa al suo ultimo vertice: arriva il governo del popolare Feijóo",
+          "testo": "Il primo ministro spagnolo Pedro Sánchez ha partecipato a Bruxelles al suo ultimo Consiglio europeo, dopo più di otto anni alla guida della Spagna. Il presidente del Consiglio europeo António Costa lo ha ringraziato, è stato mostrato un video sui suoi anni ai vertici e i colleghi lo hanno applaudito; come regalo ha ricevuto una sua foto scattata durante una vecchia riunione. Sánchez ha parlato di bei momenti e ha lasciato un messaggio di fiducia nell'Europa.\n\nIl suo posto sarà preso da Alberto Núñez Feijóo, leader del Partito popolare, indicato da ANSA come futuro capo del governo dopo una campagna elettorale segnata dalle accuse di corruzione contro i socialisti di Sánchez. Le delegazioni dei popolari e del governo uscente devono ancora incontrarsi per preparare il passaggio di poteri; la data dell'insediamento non è stata indicata. Vox, il partito di estrema destra, chiede ministeri importanti come Esteri e Cultura, e secondo il giornale El Mundo non parteciperà a quel primo incontro.\n\nIl cambio di governo a Madrid ha effetti anche sull'Unione europea. Proprio per i tempi della transizione spagnola, Costa ha rinviato alla seconda metà di gennaio il vertice sul bilancio pluriennale dell'Ue, e secondo fonti europee Sánchez si è detto dispiaciuto del rinvio. Con la sua uscita, al tavolo dei 27 restano soltanto tre capi di governo della famiglia socialista.\n\nSánchez lascia un'impronta soprattutto in politica estera, dal riconoscimento dello Stato di Palestina alla gestione delle crisi migratorie. Con Feijóo la Spagna passa al centrodestra, e nelle prossime settimane si capirà quanto peso avrà Vox nel nuovo governo.",
+          "perche": "Perché conta: con il passaggio della Spagna al centrodestra cambiano gli equilibri tra i governi europei, e la trattativa sul prossimo bilancio dell'Ue, che riguarda anche i fondi destinati all'Italia, slitta a gennaio.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/laddio-di-sanchez-al-consiglio-europeo-applausi-e-foto-ricordo-per-il-leader_b9569347-832c-484c-8bbf-934ee95a44a8.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/lultimo-summit-di-sanchez-i-socialisti-perdono-il-loro-faro_3a21ef14-0136-4125-a3cc-ac73ea0af391.html"
+            }
+          ],
+          "parole": [
+            "Spagna",
+            "Sánchez",
+            "Feijóo",
+            "Vox",
+            "Consiglio europeo",
+            "bilancio Ue"
+          ]
+        }
+      ]
+    },
+    "economia": {
+      "articoli": [
+        {
+          "titolo": "Unione Europea e India firmano l'accordo di libero scambio: giù i dazi sul 96,6% dell'export europeo",
+          "testo": "Mercoledì a Bruxelles l'Unione Europea e l'India hanno firmato il loro accordo di libero scambio. Secondo l'ANSA hanno firmato il commissario europeo al Commercio Maroš Šefčovič e il ministro indiano del Commercio Piyush Goyal, alla presenza del primo ministro indiano Narendra Modi, della presidente della Commissione Ursula von der Leyen e del presidente del Consiglio europeo António Costa.\n\nL'intesa elimina o riduce i dazi sul 96,6% delle merci che l'Europa vende all'India: per gli esportatori europei il risparmio stimato è di circa 4 miliardi di euro l'anno. La Commissione prevede che entro il 2037 le esportazioni europee verso l'India crescano del 54% rispetto a quanto accadrebbe senza accordo. Tra i prodotti favoriti ci sono vino, liquori, olio d'oliva e cibi lavorati, oltre a chimica, farmaci, macchinari, dispositivi medici e automobili; restano invece protetti zucchero, riso, carne bovina e di pollo e miele. Oggi gli scambi tra le due economie valgono oltre 180 miliardi di euro l'anno.\n\nLe trattative erano cominciate nel 2007, si erano fermate nel 2013 ed erano ripartite nel 2022; l'accordo politico era stato annunciato a fine gennaio di quest'anno. Come ricorda il Post, per entrambe le parti l'obiettivo è anche dipendere meno dai commerci con Cina e Stati Uniti. Pochi giorni fa l'India aveva annunciato un altro grande accordo commerciale, con il Canada.\n\nOra servono il voto del Parlamento europeo e l'approvazione del governo indiano. Un alto funzionario indiano stima tre o quattro mesi per la ratifica, quindi l'accordo potrebbe entrare in vigore verso la metà del 2027. Von der Leyen ha promesso di procedere in fretta.",
+          "perche": "Perché conta: per le aziende italiane che vendono vino, olio, cibo, macchinari e farmaci si apre un mercato di oltre un miliardo di persone con dazi molto più bassi, dalla seconda metà del 2027.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/ue-e-india-firmano-laccordo-di-libero-scambio_0d8f7a54-5611-413e-bb47-2880cf3b9f68.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/ue-e-india-firmano-laccordo-di-libero-scambio_93efdd22-1617-480c-94c6-b02fd57c40da.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/16/firma-accordo-commerciale-india-unione-europea/"
+            }
+          ],
+          "parole": [
+            "Unione Europea",
+            "India",
+            "dazi",
+            "libero scambio",
+            "Narendra Modi",
+            "Ursula von der Leyen",
+            "esportazioni"
+          ]
+        },
+        {
+          "titolo": "Armani vende il 15% dell'azienda: il 10% a L'Oréal, il 2% a EssilorLuxottica, il resto agli eredi",
+          "testo": "La Fondazione Giorgio Armani, che controlla il gruppo di moda, ha annunciato mercoledì la vendita del 15% della società. L'Oréal, il gruppo francese dei cosmetici, compra il 10%; EssilorLuxottica, il gruppo degli occhiali, il 2%; secondo l'ANSA il restante 3% va agli eredi dello stilista. L'Oréal potrà nominare un membro del consiglio di amministrazione. La Fondazione resta l'azionista principale e, insieme alla famiglia, mantiene un'ampia maggioranza.\n\nIl prezzo non è stato reso noto. Il Post ricorda che nei giorni scorsi circolava, come indiscrezione, una cifra di circa 800 milioni di euro: vorrebbe dire che l'intera azienda vale circa 5,3 miliardi, vicino al valore più basso delle stime fatte finora, comprese tra 5 e 7 miliardi.\n\nLa vendita era stata decisa dallo stesso Giorgio Armani, morto il 4 settembre 2025 senza figli. Nel testamento aveva chiesto di cedere circa il 15% entro 18 mesi e aveva indicato come acquirenti preferiti L'Oréal, EssilorLuxottica e il gruppo del lusso LVMH, che però si è detto non interessato. Con L'Oréal ed EssilorLuxottica il gruppo lavora già da anni per profumi, cosmetici e occhiali. Il presidente della Fondazione, Leo Dell'Orco, ha spiegato che la scelta è caduta sui partner con cui il rapporto era già consolidato.\n\nL'operazione dovrebbe chiudersi all'inizio del 2027 e non richiede autorizzazioni delle autorità. È solo il primo passo: il testamento prevede poi la quotazione in Borsa di una parte dell'azienda oppure la vendita di un'altra quota, tra il 30% e il 54,9%, agli stessi soci entrati ora.",
+          "perche": "Perché conta: uno dei marchi italiani più noti al mondo apre per la prima volta il capitale a gruppi stranieri, seguendo la volontà del fondatore; nei prossimi anni potrebbe arrivare in Borsa o passare in parte sotto controllo francese.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/16/armani-vendita-15-per-cento-dellazienda-loreal-e-essilorluxottica/"
+            }
+          ],
+          "parole": [
+            "Giorgio Armani",
+            "L'Oréal",
+            "EssilorLuxottica",
+            "Fondazione Armani",
+            "moda",
+            "testamento",
+            "Leo Dell'Orco"
+          ]
+        },
+        {
+          "titolo": "Sindacati e imprese firmano le nuove regole sui contratti: stipendi adeguati all'inflazione e rinnovi più rapidi",
+          "testo": "Mercoledì a Roma CGIL, CISL e UIL e tredici associazioni delle imprese, tra cui Confindustria, Confcommercio, Confartigianato e le cooperative, hanno firmato un accordo quadro su contratti, stipendi e rappresentanza nel lavoro privato. L'intesa era stata raggiunta il 12 novembre; la firma è l'ultimo passaggio. Secondo il Post è il primo accordo di questo tipo dal 1993.\n\nLe novità principali riguardano i salari. Ogni uno o due anni i contratti nazionali dovranno controllare se l'inflazione reale è stata più alta di quella prevista e, in quel caso, alzare gli stipendi senza aspettare il rinnovo; il riferimento è un indice dei prezzi che esclude l'energia importata. I rinnovi dovranno partire prima: le richieste dei sindacati sei mesi prima della scadenza, la trattativa entro due mesi, con l'obiettivo di chiudere in 10-12 mesi invece dei quasi 21 di media attuali. Ci sono poi criteri comuni per misurare quanto contano davvero sindacati e associazioni, per frenare i cosiddetti contratti pirata, firmati da sigle poco rappresentative con paghe più basse.\n\nIl problema è concreto: secondo l'Istat a settembre circa 2,5 milioni di dipendenti su 19 milioni avevano il contratto scaduto, 1,1 milioni nel privato. L'accordo estende anche una regola del governo: dopo nove mesi dalla scadenza gli stipendi salgono in automatico di metà dell'inflazione, dal 1° gennaio 2027 per i contratti già scaduti.\n\nLa presidente del Consiglio Giorgia Meloni ha parlato di traguardo storico e la segretaria del PD Elly Schlein di un passaggio di grande rilievo. Il Post nota però alcuni limiti: le regole valgono solo quando ogni categoria le inserisce nel proprio contratto, non coprono gli anni prima del 2026 e proteggono poco dai rincari dell'energia.",
+          "perche": "Perché conta: riguarda quasi tutti i lavoratori dipendenti del settore privato in Italia; se applicato, gli stipendi dovrebbero inseguire meno l'inflazione e restare meno a lungo fermi con il contratto scaduto.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/16/cosa-prevedono-regole-accordo-quadro-sindacati-imprese-contratti/"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/imprese-e-sindacati-firmano-laccordo-su-rappresentanza-e-contratti_52b9276c-4304-4c2e-af70-f405e650a45e.html"
+            }
+          ],
+          "parole": [
+            "contratti di lavoro",
+            "stipendi",
+            "inflazione",
+            "CGIL",
+            "CISL",
+            "UIL",
+            "Confindustria",
+            "contratti pirata"
+          ]
+        }
+      ]
+    },
+    "tech": {
+      "articoli": [
+        {
+          "titolo": "Con l'aiuto dell'intelligenza artificiale scoperti circa 750 studi scientifici con dati sospetti: tra gli autori di uno c'è il Nobel David Baker",
+          "testo": "Due indagini indipendenti, condotte con l'aiuto dell'intelligenza artificiale, hanno segnalato circa 750 articoli scientifici con dati anomali. Secondo chi le ha svolte, in questi studi i numeri non sembrano venire da misure reali fatte in laboratorio, ma da generatori di numeri casuali, cioè programmi che producono sequenze di cifre dall'aspetto casuale. Alcuni degli articoli erano usciti anche su riviste molto prestigiose. La notizia è stata data dal sito della rivista Science e ripresa da ANSA.\n\nLe due ricerche sono di Derik Kauffman, della società Blacklight Science, che sviluppa strumenti di intelligenza artificiale per controllare l'integrità della ricerca, e di Dan Elton, dell'organizzazione senza scopo di lucro Metascience Observatory. Entrambi hanno usato Claude, il modello di Anthropic, per esaminare Europe PubMed Central, un grande archivio che raccoglie milioni di pubblicazioni di biomedicina e biologia. ANSA non spiega nel dettaglio con quali criteri siano state riconosciute le anomalie.\n\nIl caso più notato è uno studio pubblicato su Nature che ha tra gli autori David Baker, biochimico dell'Università di Washington e premio Nobel per la Chimica nel 2024. In una nota diffusa dalla sua università, Baker si è detto molto preoccupato per le anomalie trovate nei dati di uno dei loro articoli, ha annunciato un esame approfondito con un resoconto dettagliato e si è scusato con i lettori e con la rivista.\n\nGli stessi ricercatori avvertono che i numeri anomali non provano per forza una falsificazione voluta: possono dipendere anche da errori o da simulazioni al computer non dichiarate negli articoli. Kauffman, parlando con Science, ha osservato che chi inventa dati oggi deve temere non solo gli strumenti di controllo attuali, ma anche quelli che arriveranno in futuro.",
+          "perche": "Perché conta: l'intelligenza artificiale comincia a essere usata per controllare la ricerca su larga scala; i risultati di studi medici e biologici su cui si basano cure e nuove ricerche potrebbero essere rivisti.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_scienza/notizie/frontiere/2026/12/16/lia-scova-centinaia-di-studi-scientifici-anomali-coinvolto-anche-un-nobel_1eed53e6-3fa6-4eb2-b5f3-a496249f9fb7.html"
+            }
+          ],
+          "parole": [
+            "intelligenza artificiale",
+            "frode scientifica",
+            "David Baker",
+            "Nature",
+            "Claude",
+            "Science",
+            "ricerca"
+          ]
+        },
+        {
+          "titolo": "Android 17, Google distribuisce AI Seal: una «cassaforte» nel telefono per i dati letti dall'intelligenza artificiale",
+          "testo": "Google ha cominciato a distribuire su Android 17 AI Seal, una funzione annunciata nei mesi scorsi. È una specie di cassaforte digitale dentro lo smartphone che custodisce le informazioni personali su cui lavora l'intelligenza artificiale del telefono: email, messaggi, appuntamenti e quello che si fa nelle app.\n\nIl funzionamento, come lo descrive ANSA, è questo: quando si chiede all'assistente di riassumere la giornata o di trovare un'informazione dentro un messaggio, la lettura e l'analisi dei dati avvengono in una parte della memoria tenuta separata dal resto. Secondo Google, anche se il sistema del telefono fosse violato da un attacco, nessuna app esterna potrebbe entrare in quello spazio.\n\nPer ora la protezione completa non arriva su tutti i telefoni. L'unico processore con il supporto confermato è il MediaTek Dimensity 9600 Pro; i chip Qualcomm dovrebbero aggiungersi più avanti, e Google dice di lavorare con i produttori. C'è poi un limite importante: la tutela vale solo per quello che il telefono elabora da solo. Le richieste fatte all'app Gemini o le automazioni sullo schermo passano invece dai server di Google, dove le conversazioni restano salvate per impostazione fino a 18 mesi, oppure 72 ore se si disattiva la cronologia.\n\nGoogle ha anche annunciato che nelle impostazioni della privacy di Android arriverà una schermata per vedere quali assistenti virtuali sono attivi e quali app hanno consultato dati personali nelle ultime 24 ore.",
+          "perche": "Perché conta: gli assistenti con intelligenza artificiale leggono sempre più spesso messaggi e appuntamenti sul telefono; chi ha un Android sa così quali dati restano protetti nel dispositivo e quali invece finiscono sui server di Google.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/16/google-aggiorna-android-17-con-una-funzione-che-protegge-i-dati-usati_d7c1806c-1d4c-45c9-8d92-3ea699afd00c.html"
+            }
+          ],
+          "parole": [
+            "Google",
+            "Android 17",
+            "AI Seal",
+            "privacy",
+            "Gemini",
+            "smartphone"
+          ]
+        },
+        {
+          "titolo": "Pirateria musicale, nel 2026 l'Agcom ha fatto bloccare 67 siti che trasformano i brani in streaming in file da scaricare",
+          "testo": "Nel 2026 l'Agcom, l'autorità italiana per le comunicazioni, ha ordinato il blocco di 67 siti di «stream ripping». Lo ha fatto sapere la FPM, la Federazione contro la pirateria musicale e multimediale, che ha chiesto i blocchi insieme all'IFPI, la federazione internazionale dei discografici. Lo stream ripping è il servizio che prende un brano ascoltato su YouTube o su un'altra piattaforma di streaming e lo trasforma in un file audio da scaricare, senza che artisti e produttori ricevano nulla.\n\nLe richieste presentate all'Agcom sono state più di 50 e riguardavano 69 indirizzi internet. Questi siti cambiano spesso nome o rimandano ad altri indirizzi per restare raggiungibili dopo un blocco. L'Agcom ne ha bloccati 67; per gli altri due non lo ha fatto perché, al momento della decisione, non risultavano più in violazione, anche se gli indirizzi collegati a uno dei due sono rimasti nel provvedimento. I numeri sono quelli comunicati dalla FPM.\n\nSecondo il rapporto 2026 della FIMI, l'associazione dei discografici italiani, nell'ultimo mese il 23,4% delle persone tra 16 e 64 anni ha usato lo stream ripping: quasi il doppio di chi usa i programmi di scambio file (12,7%) e più del doppio dei siti di archiviazione (10,1%). Lo fanno soprattutto i 25-34enni, anche con app non autorizzate come iTube e Snaptube. In tutto la pirateria vale però solo il 3,2% del tempo passato ad ascoltare musica.\n\nIl segretario generale della FPM, Luca Vespignani, ha detto che questo fenomeno toglie valore a chi crea e investe nella musica e che è sempre più frammentato; la federazione continuerà a lavorare con l'Agcom e con gli operatori per rendere questi servizi sempre più difficili da raggiungere.",
+          "perche": "Perché conta: i siti che scaricano musica da YouTube diventano sempre meno raggiungibili dall'Italia, e scaricare brani protetti in questo modo resta una violazione del diritto d'autore.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/16/pirateria-musicale-nel-2026-agcom-ha-disposto-blocco-di-67-siti-di-stream-ripping_273989ce-32e3-4d3d-8567-3fa9f483e7d7.html"
+            }
+          ],
+          "parole": [
+            "pirateria",
+            "Agcom",
+            "stream ripping",
+            "FPM",
+            "FIMI",
+            "musica",
+            "YouTube"
+          ]
+        }
+      ]
+    },
+    "clima": {
+      "articoli": [
+        {
+          "titolo": "Coralli, una previsione annuncia uno sbiancamento di massa da qui a maggio 2027",
+          "testo": "Un nuovo rapporto prevede che nei prossimi sei mesi, da dicembre 2026 a maggio 2027, le barriere coralline del mondo vadano incontro a uno sbiancamento di massa. Secondo lo studio, il 77% delle barriere nell'Oceano Indiano, nella Grande Barriera Corallina australiana e nel cosiddetto Triangolo dei coralli (tra Indonesia, Malesia e Filippine) rischia uno sbiancamento «grave», cioè che colpisce più del 30% dei coralli. In alcune zone, come parti della Grande Barriera e del Triangolo occidentale, si potrebbe superare il 50%.\n\nIl lavoro è firmato dal Climate Risk Lab e dal Barcelona Supercomputing Center e lo racconta Carbon Brief. Gli autori hanno confrontato il clima attuale con un mondo senza riscaldamento causato dall'uomo: per l'89% delle barriere a rischio, la colpa principale è del cambiamento climatico. Sulla Grande Barriera, entro febbraio 2027 le barriere in pericolo sarebbero nove volte di più rispetto a un mondo senza riscaldamento. Il forte El Niño in corso peggiora la situazione, ma secondo gli autori non ne è la causa principale.\n\nDal 1998 ci sono stati quattro sbiancamenti di massa a livello mondiale; la gravità attesa ora è molto maggiore di quella del 2015-16 e del 2023-24. Il biologo David Obura, presidente dell'IPBES, dice che per gli esperti non è una sorpresa e giudica utile il metodo, ma chiede di indicare meglio le incertezze e nota che è stato usato un solo modello climatico.\n\nIl rapporto non è ancora uscito su una rivista scientifica: una parte del metodo deve ancora passare la revisione di altri esperti. Gli autori confronteranno le previsioni con i dati raccolti in mare nei prossimi mesi, per migliorare le prossime stime.",
+          "perche": "Perché conta: le barriere coralline proteggono le coste e nutrono centinaia di milioni di persone; un danno così esteso mostra quanto il riscaldamento stia già cambiando gli oceani.",
+          "fonti": [
+            {
+              "nome": "Carbon Brief",
+              "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months"
+            }
+          ],
+          "parole": [
+            "coralli",
+            "Grande Barriera Corallina",
+            "El Niño",
+            "oceani",
+            "Barcelona Supercomputing Center",
+            "riscaldamento globale"
+          ]
+        },
+        {
+          "titolo": "Florida, piogge record per settimane: alluvioni che non si ritirano",
+          "testo": "In Florida le piogge di novembre e dicembre hanno battuto ogni record e hanno allagato molte comunità. Due tempeste ravvicinate a novembre e un'altra questa settimana hanno inondato case e costretto a chiudere strade e scuole. Secondo il servizio meteorologico nazionale americano, alcune zone dello Stato hanno ricevuto da metà ottobre tra 75 e 100 centimetri di pioggia, da tre a sei volte la norma. Di solito in questo periodo in Florida comincia la stagione secca.\n\nLa parte più colpita è quella orientale, lungo il fiume St. Johns, che scorre lentamente e fatica a smaltire l'acqua. Nella contea di Seminole, dove il responsabile delle emergenze Alan Harris parla di pioggia senza precedenti, sono state colpite tra 620 e 700 case. Il lago Okeechobee è salito a circa 4,6 metri e si teme che gli scarichi d'acqua danneggino gli estuari vicini, come già successo in passato con la diffusione di alghe tossiche.\n\nLa causa è uno degli El Niño più forti mai registrati, un fenomeno naturale del Pacifico che negli inverni rende più piovoso il sud degli Stati Uniti. Associazioni ambientaliste locali dicono di non aver mai visto niente di simile fuori dalla stagione degli uragani e chiedono più terreni dove trattenere l'acqua, come previsto dai progetti di recupero delle Everglades.\n\nLa contea ha protetto ospedali e altre strutture importanti e distribuisce cibo, acqua e materiale per pulire; il governatore Ron DeSantis aveva già mandato centinaia di soccorritori. Secondo Harris l'acqua resterà ancora quattro o cinque settimane, e El Niño dovrebbe toccare il massimo a gennaio: si teme altra pioggia.",
+          "perche": "Perché conta: mostra in concreto gli effetti del fortissimo El Niño di quest'inverno, lo stesso che sta spingendo le temperature mondiali verso nuovi record.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/"
+            }
+          ],
+          "parole": [
+            "Florida",
+            "alluvioni",
+            "El Niño",
+            "fiume St. Johns",
+            "lago Okeechobee",
+            "Ron DeSantis"
+          ]
+        },
+        {
+          "titolo": "Pesca del tonno nel Pacifico, niente divieto ai trasbordi in alto mare",
+          "testo": "Al vertice annuale della Commissione per la pesca del Pacifico centro-occidentale, che si è tenuto a Port Vila, nella repubblica di Vanuatu, non è passato il divieto dei trasbordi in alto mare: lo scambio di pesce e rifornimenti tra pescherecci e navi frigorifere lontano dai porti. La commissione gestisce la più grande zona di pesca di tonnetti e tonni pinna gialla, da cui arriva più della metà del tonno mondiale. Secondo i critici, questa pratica rende difficili i controlli e favorisce la pesca eccessiva e gli abusi sugli equipaggi.\n\nLe Isole Marshall e altri Paesi del Pacifico, appoggiati da Stati Uniti, Unione Europea e Francia, volevano vietarla del tutto. Cina, Taiwan, Corea del Sud e in parte il Giappone si sono opposti, e le regole chiedono l'accordo di tutti. Si è deciso solo di scrivere entro dieci mesi delle linee guida. Dal 2009 i trasbordi in mare sono vietati ai pescherecci con palangari, ma con un'eccezione per i casi in cui tornare in porto costerebbe troppo: un'eccezione mai definita con precisione.\n\nUno studio commissionato dall'associazione Sharks Pacific e dalle autorità delle Isole Marshall ha esaminato con i satelliti oltre 1.600 trasbordi: in più del 40% dei casi un porto adatto era vicino quanto la nave frigorifera. Inside Climate News racconta anche il caso di un marinaio indonese che dice di essere stato trattenuto per oltre un anno su un peschereccio cinese, maltrattato e picchiato; ha fatto causa con altri compagni a un'azienda americana del tonno, che dice di condannare il lavoro forzato.\n\nUna novità c'è: Panama, la cui bandiera copre molte navi frigorifere, ha promesso di portare i trasbordi nei porti o nelle acque nazionali entro il 2028, ma l'impegno non è ancora legge.",
+          "perche": "Perché conta: buona parte del tonno in scatola venduto anche in Europa viene da questi mari, e meno controlli significano più rischio di pesca illegale e di lavoro forzato.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/"
+            }
+          ],
+          "parole": [
+            "tonno",
+            "pesca",
+            "Oceano Pacifico",
+            "Isole Marshall",
+            "Vanuatu",
+            "lavoro forzato",
+            "Panama"
+          ]
+        },
+        {
+          "titolo": "Stati Uniti, la senatrice Warren ripropone 2.000 miliardi per comprare e costruire verde",
+          "testo": "La senatrice democratica Elizabeth Warren ripresenta due proposte di legge, chiamate Buy Green e Build Green, che insieme prevedono fino a 2.000 miliardi di dollari di spesa pubblica per l'energia pulita. Il suo ufficio spiega che la scelta del momento è legata al fatto che i democratici stanno per prendere il controllo del Congresso.\n\nLa prima proposta impegnerebbe 1.500 miliardi in dieci anni per comprare energia rinnovabile, auto elettriche e lavori di risparmio energetico, con l'obiettivo di sostenere le fabbriche americane e abbassare i prezzi; metà di questa cifra andrebbe a un fondo che finanzia Stati, città e comunità native. La seconda darebbe 500 miliardi per rendere elettrici autobus, treni e flotte pubbliche e per sistemare strade, ponti e ferrovie. Almeno il 40% dei soldi andrebbe a progetti nelle comunità più esposte all'inquinamento. Alla Camera le proposte sono portate dai deputati californiani Jared Huffman e Robert Garcia.\n\nLe due leggi erano già state presentate nel 2021 e nel 2024 senza essere approvate. Gli obiettivi di acquisti verdi fissati da Biden erano stati cancellati da Trump nel suo primo giorno del secondo mandato, nel 2025. I promotori ricordano che lo Stato federale spende ogni anno circa 800 miliardi di dollari in beni e servizi e può quindi orientare il mercato.\n\nSecondo Inside Climate News, se il Congresso le approvasse il presidente Trump metterebbe probabilmente il veto. Con la nuova maggioranza, però, i democratici potrebbero far passare alcune parti con altre strade, e Warren guiderà la commissione bancaria del Senato, che si occupa anche di trasporto pubblico. L'articolo non riporta reazioni dei repubblicani.",
+          "perche": "Perché conta: indica la direzione che i democratici vogliono dare alla politica climatica americana, in contrasto con quella di Trump, e le scelte degli Stati Uniti pesano sul clima di tutti.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/"
+            }
+          ],
+          "parole": [
+            "Elizabeth Warren",
+            "Stati Uniti",
+            "Congresso",
+            "energia pulita",
+            "Donald Trump",
+            "trasporto pubblico"
+          ]
+        }
+      ]
+    }
+  }
+}
