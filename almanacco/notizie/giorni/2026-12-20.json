@@ -1,0 +1,417 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-20",
+  "aggiornamenti": [
+    "07:21"
+  ],
+  "sezioni": {
+    "italia": {
+      "articoli": [
+        {
+          "titolo": "Manovra, la commissione Bilancio chiude dopo una notte di votazioni: oggi pomeriggio il testo arriva nell'Aula della Camera",
+          "testo": "La commissione Bilancio della Camera ha finito l'esame della legge di bilancio per il 2027 dopo una seduta andata avanti fino alle prime ore di sabato, e ha dato ai quattro relatori della maggioranza (Angelo Rossi di Fratelli d'Italia, Alberto Gusmeroli della Lega, Mauro D'Attis di Forza Italia e Saverio Romano di Noi Moderati) l'incarico di presentarla in Aula. Il testo arriva a Montecitorio oggi, domenica, alle 16, e la Camera dovrebbe approvarlo a inizio settimana. Poi toccherà al Senato, che deve dare il via libera entro il 31 dicembre e quindi, nota Il Post, lo farà senza una vera discussione.\n\nNelle ultime ore sono entrate diverse misure. Circa 37 milioni di euro serviranno a stabilizzare i precari del CNR e di altri enti pubblici di ricerca: 22 milioni vengono dalla quota di fondi riservata alle proposte delle opposizioni. Nasce un fondo al ministero della Salute per curare dopo il ricovero i grandi ustionati, legato alla tragedia di Crans-Montana, con 10 milioni l'anno dal 2027. Per contrastare la violenza economica, lo stipendio dovrà essere versato su un conto intestato solo a chi lavora.\n\nIl punto più discusso è stato il condono edilizio. Chi ha ancora una domanda aperta dai condoni del 1985, 1994 e 2003 potrà vederla accolta per silenzio-assenso se il Comune non risponde entro 12 o 24 mesi, salvo rischi idrogeologici o di sicurezza: il governo lo chiama un «condono dei condoni», che chiude vecchie pratiche senza aprirne di nuove. Fratelli d'Italia aveva chiesto anche di riaprire i termini del condono del 2003, pensando soprattutto alla Campania; le opposizioni hanno rallentato i lavori per protesta e, secondo Il Post, la proposta non piaceva nemmeno al presidente della Repubblica Sergio Mattarella. Alla fine la maggioranza vi ha rinunciato. Tensioni anche nella maggioranza: sull'idroelettrico la Lega ha ritirato le sue modifiche su richiesta di Giorgia Meloni.",
+          "perche": "Perché conta: è la legge che decide tasse, pensioni e spese dello Stato per il 2027; il testo che la Camera approva in questi giorni sarà con ogni probabilità quello definitivo.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_d5db3131-2877-447d-9374-ff1add2e0f24.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/dal-fondo-per-crans-allindipendenza-economica-delle-donne-le-novita-della_0539bc14-3c69-4056-9747-187054ea5f5f.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/19/ritardo-legge-bilancio-condono/"
+            }
+          ],
+          "parole": [
+            "manovra",
+            "legge di bilancio",
+            "Camera",
+            "condono edilizio",
+            "precari della ricerca",
+            "Crans-Montana",
+            "Mattarella"
+          ]
+        },
+        {
+          "titolo": "Il governo vuole creare una Riserva alimentare nazionale per guerre e crisi: una nuova società pubblica gestirà le scorte di cibo",
+          "testo": "Con un emendamento dei relatori della maggioranza alla legge di bilancio nasce la Riserva Alimentare Nazionale (R.A.N.), una società per azioni pubblica che dovrebbe gestire le scorte di cibo dello Stato da usare in caso di guerre o di crisi negli approvvigionamenti. Avrà due compiti: occuparsi di tutto il ciclo delle scorte (comprarle, controllarle, conservarle, spostarle, venderle o smaltirle) e costruire o comprare magazzini e silos. Ogni anno, entro il 1° marzo, il ministero dell'Agricoltura dovrà decidere con un decreto che cosa e quanto acquistare.\n\nLa società sarà formalmente del ministero dell'Economia, ma sarà il ministero dell'Agricoltura a scegliere di fatto il presidente e due consiglieri e a scrivere lo statuto. Parte con 3 milioni di euro, a cui si aggiungono 175 milioni in tre anni presi dal fondo per la sicurezza alimentare creato nel 2022 e i soldi rimasti a Federconsorzi, stimati in modo molto incerto tra 120 e 330 milioni. Federconsorzi è la vecchia cooperativa che per decenni gestì le riserve di grano dello Stato, legata alla Democrazia Cristiana e alla Coldiretti, finita in scandali e commissariata nel 1991: l'emendamento ne stabilisce lo scioglimento definitivo.\n\nSecondo Il Post il testo lascia molti punti aperti: non dice quali prodotti accumulare né in che quantità, chi decide quando c'è una crisi e come si distribuisce il cibo, come si scelgono i fornitori, e non prevede relazioni al Parlamento. La deputata del Pd Antonella Forattini ne ha chiesto il ritiro, criticando il fatto che la commissione Agricoltura non l'abbia potuta esaminare; secondo Il Fatto Quotidiano l'idea viene dal ministro Francesco Lollobrigida. Con i numeri della maggioranza, l'approvazione è considerata probabile. Negli ultimi anni diversi Paesi europei hanno preparato piani simili per le emergenze.",
+          "perche": "Perché conta: lo Stato torna ad accumulare scorte di cibo come ai tempi di Federconsorzi, con centinaia di milioni di soldi pubblici ma per ora poche regole su come verranno usati.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/19/riserva-alimentare-nazionale-legge-di-bilancio-2027/"
+            }
+          ],
+          "parole": [
+            "Riserva Alimentare Nazionale",
+            "scorte alimentari",
+            "Federconsorzi",
+            "Lollobrigida",
+            "manovra",
+            "sicurezza alimentare"
+          ]
+        },
+        {
+          "titolo": "Dopo il naufragio di Lampedusa: nel 2026 gli arrivi in Italia sono più che dimezzati, ma i morti in mare sono rimasti gli stessi",
+          "testo": "Il bilancio del naufragio di venerdì a Lampedusa, dove un gommone si è schiantato contro gli scogli, è salito: sabato mattina sono stati recuperati altri corpi e secondo Il Post i morti sono almeno 19, molti dei quali donne e bambini. La tragedia è l'occasione per guardare i numeri dell'anno sulla rotta del Mediterraneo centrale, quella che parte da Libia e Tunisia verso l'Italia.\n\nSecondo i dati dell'Alto commissariato ONU per i rifugiati (UNHCR), dal 1° gennaio al 13 dicembre 2026 sono sbarcate in Italia poco meno di 30mila persone, contro circa 65mila nello stesso periodo del 2025 e oltre 157mila nel 2023. I morti e i dispersi registrati dall'Organizzazione internazionale per le migrazioni (OIM) sono invece oltre 1.200, quasi quanti l'anno scorso (1.211). Vuol dire che la traversata è diventata più pericolosa: il tasso di mortalità è del 2%, il più alto dal 2021, contro l'1,4% del 2025. I dati sono comunque incompleti, perché contano solo i naufragi di cui si sa qualcosa.\n\nTra le cause, Il Post indica i metodi sempre più aggressivi delle guardie costiere libica e tunisina, che spingono i trafficanti a far partire le persone in condizioni più rischiose; chi viene riportato in Libia finisce spesso in centri di detenzione dove, secondo rapporti ONU, subisce torture e violenze. Le organizzazioni umanitarie lamentano l'assenza di un sistema europeo di soccorso.\n\nC'è poi il tema delle navi delle ong: nel 2026 hanno accumulato 435 giorni di fermo amministrativo deciso dalle autorità italiane, in base alle regole approvate dal governo Meloni alla fine del 2022, che impongono di raggiungere subito il porto assegnato dopo un salvataggio, spesso lontano. Per il governo servono a far rispettare le procedure; per le ong riducono i soccorsi.",
+          "perche": "Perché conta: il calo degli sbarchi, spesso presentato come un successo, non ha ridotto le morti in mare; la rotta verso l'Italia è oggi più letale di prima.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/19/rotta-mediterraneo-numero-arrivi-morti/"
+            }
+          ],
+          "parole": [
+            "migranti",
+            "Lampedusa",
+            "naufragio",
+            "Mediterraneo centrale",
+            "ong",
+            "UNHCR",
+            "OIM"
+          ]
+        },
+        {
+          "titolo": "Maltempo, allerta arancione in Friuli Venezia Giulia, Liguria, Emilia-Romagna e Toscana: piogge forti e burrasche",
+          "testo": "La Protezione civile ha diramato un'allerta arancione per il maltempo in quattro regioni, Friuli Venezia Giulia, Liguria, Emilia-Romagna e Toscana, e un'allerta gialla in altre undici. La causa è una vasta zona di bassa pressione scesa dal Nord Europa, che porta verso l'Italia correnti umide e instabili da sud-ovest.\n\nDalla tarda serata di sabato sono previste piogge da sparse a diffuse, anche sotto forma di rovesci e temporali, su Liguria, Toscana, Emilia-Romagna, Veneto e Friuli Venezia Giulia, che poi si estendono a Umbria, Lazio, Campania e alla parte occidentale di Abruzzo e Molise. Le piogge potranno essere localmente intense, soprattutto in Friuli Venezia Giulia. Da oggi, domenica, soffiano anche venti forti, fino a burrasca, da sud su Liguria, Appennino emiliano-romagnolo, Umbria, Lazio, Abruzzo e Molise, e poi sulla Puglia meridionale. L'allerta arancione indica che sono possibili frane, allagamenti e piene di fiumi e torrenti con effetti estesi.\n\nÈ la seconda di tre perturbazioni arrivate dall'Atlantico, secondo le previsioni del meteorologo Lorenzo Tedici di iLMeteo.it riprese da ANSA. Oggi i rovesci si spostano dal Centro-Nord verso il Sud e le isole, con neve sulle Alpi dai 700-1.000 metri e sugli Appennini dai 1.000-1.300 metri, e mari molto mossi. Lunedì e martedì arriverà la terza, con piogge soprattutto al Centro-Sud e sul versante adriatico e nevicate abbondanti sulle montagne. Il tempo dovrebbe migliorare dalla vigilia di Natale, con temperature un po' sotto la media, soprattutto al Centro-Sud.",
+          "perche": "Perché conta: il peggioramento arriva proprio nei giorni delle partenze per le feste; chi viaggia nel Centro-Nord deve controllare le allerte del proprio Comune e le condizioni di strade e treni.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/cronaca/2026/12/19/pioggia-e-temporali-allerta-arancione-in-4-regioni_ea2f7a34-0b42-4921-89f0-4a44b2a009f4.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/cronaca/2026/12/18/tre-perturbazioni-in-arrivo-con-piogge-e-neve-in-montagna_2070294b-a2a1-4904-8132-62662ec85a0c.html"
+            }
+          ],
+          "parole": [
+            "maltempo",
+            "allerta arancione",
+            "Protezione civile",
+            "Friuli Venezia Giulia",
+            "Liguria",
+            "Toscana",
+            "Emilia-Romagna"
+          ]
+        }
+      ]
+    },
+    "mondo": {
+      "articoli": [
+        {
+          "titolo": "Serbia, secondo l'intelligence americana dietro l'esplosione della fabbrica di esplosivi c'è il servizio segreto militare russo",
+          "testo": "Secondo il New York Times, che cita funzionari americani, l'intelligence degli Stati Uniti ha concluso che dietro le esplosioni di sabato 12 dicembre nello stabilimento di Prva Iskra, a Baric vicino a Belgrado, c'è il GRU, il servizio di spionaggio militare russo. La fabbrica, di proprietà dello Stato serbo, è uno dei maggiori produttori di tritolo d'Europa. La notizia è stata ripresa da ANSA; finora né il governo serbo né quello russo l'hanno commentata, e le autorità serbe non hanno mai escluso il sabotaggio.\n\nIl bilancio è molto pesante: ANSA parla di almeno 14 morti e oltre 1.700 feriti, mentre Al Jazeera riferisce che le autorità serbe hanno alzato il conto dei morti a 16. Circa 6.000 abitanti sono stati evacuati, i soccorritori hanno estratto 48 persone dalle macerie e l'incendio è stato spento solo mercoledì. I magistrati hanno cominciato a ispezionare l'area giovedì e hanno sequestrato i video delle telecamere; ufficialmente la causa resta sconosciuta. La presidente della Commissione europea Ursula von der Leyen ha promesso 60 milioni di euro per la ricostruzione.\n\nSe il sabotaggio fosse confermato, sarebbe un attacco senza precedenti recenti in Europa fuori dalla guerra in Ucraina, e contro un Paese considerato vicino a Mosca. Nel 2025 però i servizi segreti russi avevano accusato le fabbriche serbe di far arrivare munizioni all'Ucraina passando da Bulgaria e Repubblica Ceca; la Serbia nega forniture dirette. Nel 2026 ci sono stati incendi ed esplosioni in diverse fabbriche di armi europee, in Bulgaria, Polonia, Estonia, Slovacchia e anche a Colleferro, vicino a Roma: per Estonia e Polonia i governi hanno parlato di sabotaggi russi, per altri casi restano possibili gli incidenti.",
+          "perche": "Perché conta: un attacco russo su questa scala contro un Paese europeo, per di più amico di Mosca, alzerebbe molto il livello dello scontro tra Russia ed Europa.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/nyt-per-lintelligence-usa-ce-la-russia-dietro-lesplosione-in-serbia_e7df3b1a-56cb-4aa6-b70d-3ca8529303d7.html"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on"
+            }
+          ],
+          "parole": [
+            "Serbia",
+            "Prva Iskra",
+            "Russia",
+            "GRU",
+            "sabotaggio",
+            "esplosione",
+            "Baric"
+          ]
+        },
+        {
+          "titolo": "Yemen, gli Houthi dicono di aver colpito tre centrali elettriche in Arabia Saudita e chiedono di evacuare i porti sul Mar Rosso",
+          "testo": "Gli Houthi, il gruppo armato sostenuto dall'Iran che controlla gran parte del nord-ovest dello Yemen, hanno annunciato sabato di aver colpito tre centrali elettriche nella regione saudita di Jazan, al confine con lo Yemen, tra cui di nuovo quella di al-Madaya, già attaccata venerdì. Il loro portavoce militare, Yahya Saree, ha parlato di danni estesi e blackout e ha chiesto di evacuare tutti i porti sauditi sulla costa del Mar Rosso. Venerdì gli Houthi avevano rivendicato attacchi anche contro impianti di petrolio, gas ed elettricità in altre zone del Paese, compresa la capitale Riad.\n\nLe versioni sono molto diverse. Il ministero dell'Energia saudita ha confermato l'attacco di venerdì ma ha detto che un trasformatore ha preso fuoco e che solo pochi clienti sono rimasti per un po' senza corrente, senza feriti. La coalizione guidata dall'Arabia Saudita ha detto di aver agito contro tre navi accusate di portare rifornimenti di contrabbando al porto di Ras Isa, controllato dagli Houthi. Secondo l'agenzia Saba degli Houthi, bombardamenti sauditi sulla capitale yemenita Sanaa hanno ucciso sette persone e ne hanno ferite 20. Al Jazeera precisa che le affermazioni delle due parti non sono state verificate in modo indipendente.\n\nLa guerra in Yemen era rimasta relativamente ferma dopo la tregua del 2022, ma i combattimenti sono ripresi a luglio, con attacchi oltre confine sempre più frequenti, sullo sfondo della guerra tra Stati Uniti, Israele e Iran. Kuwait e Bahrein hanno condannato gli attacchi; il Bahrein ha chiesto l'intervento del Consiglio di sicurezza ONU. Il governo yemenita avverte che a Taiz più di 1,6 milioni di persone sono quasi isolate per la chiusura delle strade.",
+          "perche": "Perché conta: attacchi agli impianti energetici sauditi e minacce ai porti del Mar Rosso pesano su una delle principali rotte commerciali verso l'Europa e sui prezzi dell'energia.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+            }
+          ],
+          "parole": [
+            "Houthi",
+            "Yemen",
+            "Arabia Saudita",
+            "Jazan",
+            "Mar Rosso",
+            "centrali elettriche"
+          ]
+        },
+        {
+          "titolo": "Israele, nuova notte di scontri a Tel Aviv tra polizia e sostenitori di Netanyahu: 45 arresti e 43 agenti feriti",
+          "testo": "Sabato sera a Tel Aviv si è svolta un'altra manifestazione dei sostenitori dell'ex primo ministro Benjamin Netanyahu contro il nuovo governo israeliano, ed è finita di nuovo in scontri con la polizia. I manifestanti, gruppi della destra, hanno occupato l'autostrada Ayalon, la principale arteria della città, che è rimasta chiusa per circa sei ore prima di essere riaperta al traffico.\n\nIl bilancio è cresciuto durante la notte. Un primo conto della polizia, rilanciato da ANSA dopo l'una, parlava di oltre 20 arresti e 29 agenti feriti; alle quattro del mattino, citando fonti della polizia riportate dal Times of Israel, gli arresti erano saliti a 45 e gli agenti feriti ad almeno 43, 13 dei quali portati in ospedale.\n\nÈ il secondo sabato consecutivo di violenze: già il 13 dicembre un corteo della destra a Tel Aviv si era concluso con decine di arresti, e l'ex ministro Itamar Ben Gvir era stato colpito dal getto di un idrante. Netanyahu aveva detto allora di essere orgoglioso della mobilitazione e che era «solo all'inizio».\n\nLe proteste sono contro il nuovo governo guidato da Gadi Eisenkot, con Yair Lapid ministro degli Esteri e Avigdor Lieberman alla Difesa, che ha cambiato linea su diversi punti: come primo atto ha avviato una commissione d'inchiesta sugli errori del 7 ottobre 2023, che Netanyahu definisce un'iniziativa di parte, e Lapid ha parlato della sofferenza dei palestinesi di Gaza come di una «tragedia umana», pur escludendo uno Stato palestinese nei prossimi anni.",
+          "perche": "Perché conta: il passaggio di potere in Israele dopo gli anni di Netanyahu sta avvenendo in un clima di forte scontro di piazza, che rischia di indebolire il nuovo governo.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_13dbe2a8-048a-4e85-b0db-0d6cfd556500.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/13/il-neo-ministro-israeliano-lapid-tragedia-umana-la-sorte-dei-palestinesi-di-gaza_94665955-6fcd-4271-9d29-40596b8e398f.html"
+            }
+          ],
+          "parole": [
+            "Israele",
+            "Tel Aviv",
+            "Netanyahu",
+            "proteste",
+            "Eisenkot",
+            "Lapid",
+            "Gaza"
+          ]
+        },
+        {
+          "titolo": "Cuba, il presidente Díaz-Canel avverte gli Stati Uniti: «Se ci attaccano sarà un inferno»",
+          "testo": "Il presidente cubano Miguel Díaz-Canel, parlando sabato all'ultima seduta dell'anno del Parlamento, ha detto che Cuba non cerca una guerra con gli Stati Uniti ma si difenderà se attaccata, e che in quel caso l'isola diventerebbe «un inferno». Allo stesso tempo si è detto disposto a risolvere alcune delle divergenze con Washington attraverso un dialogo serio.\n\nLe parole arrivano il giorno dopo quelle del presidente americano Donald Trump, che venerdì ha detto che a Cuba entro due anni succederà «qualcosa di molto drammatico e positivo» e, alla domanda su un rovesciamento del governo cubano, ha aggiunto che potrebbe accadere anche prima. Secondo diversi media americani, negli ultimi giorni è aumentata la possibilità che l'amministrazione Trump ordini un intervento militare sull'isola.\n\nLa pressione americana è cresciuta molto dopo che a gennaio gli Stati Uniti hanno deposto il presidente venezuelano Nicolás Maduro, principale alleato di Cuba e suo fornitore di petrolio. Washington ha poi imposto un blocco petrolifero e nuove sanzioni. Venerdì il governo cubano ha detto che quest'anno l'economia si ridurrà del 12%, e Al Jazeera riporta che la mortalità infantile è raddoppiata e che la speranza di vita è calata per la prima volta in 75 anni. I critici della politica americana la definiscono neocoloniale; l'amministrazione Trump sostiene di voler spingere l'isola verso un cambiamento politico.",
+          "perche": "Perché conta: dopo il Venezuela, Cuba è il prossimo fronte della politica di Trump in America Latina, e un'escalation militare avrebbe conseguenze in tutta la regione.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise"
+            }
+          ],
+          "parole": [
+            "Cuba",
+            "Díaz-Canel",
+            "Trump",
+            "Stati Uniti",
+            "sanzioni",
+            "Venezuela"
+          ]
+        },
+        {
+          "titolo": "Bangladesh, scontri tra polizia e sostenitori dell'ex premier Hasina, che annuncia il ritorno entro fine anno: almeno 5 morti",
+          "testo": "Sabato in Bangladesh ci sono stati scontri violenti tra le forze di sicurezza e i sostenitori dell'ex prima ministra Sheikh Hasina a Gopalganj, la sua città d'origine, e nella vicina Madaripur, nel centro del Paese. I manifestanti della Lega Awami, il partito di Hasina oggi messo al bando, hanno bloccato le autostrade e la polizia ha aperto il fuoco per disperderli. I numeri non coincidono: Il Post parla di almeno cinque morti e oltre sessanta feriti, Al Jazeera, citando il quotidiano Prothom Alo, di sette morti (tre a Gopalganj e quattro a Madaripur) e 61 feriti, molti colpiti da proiettili.\n\nLe proteste sono a sostegno del ritorno di Hasina dall'India, dove si è rifugiata nell'agosto del 2024, quando una rivolta guidata dagli studenti mise fine ai suoi 15 anni di governo, sempre più autoritario. L'anno scorso un tribunale bangladese l'ha condannata a morte in contumacia per la repressione delle proteste studentesche, in cui secondo l'ONU furono uccise fino a 1.400 persone. Hasina respinge la sentenza.\n\nDa quando a novembre ha annunciato di voler tornare, le violenze hanno fatto quasi 20 morti. Aveva rinviato un primo rientro previsto per il 16 dicembre; ora, in un messaggio audio diffuso su Facebook, ha detto di aver deciso di rientrare entro il 31 dicembre. Dopo la sua caduta il Paese è stato guidato per 18 mesi da un governo provvisorio del premio Nobel Muhammad Yunus, che a febbraio ha passato il potere a un governo eletto.",
+          "perche": "Perché conta: il ritorno annunciato di Hasina, condannata a morte, rischia di riaprire lo scontro in un Paese di oltre 170 milioni di abitanti che stava appena uscendo dalla transizione.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/19/scontri-sostenitori-hasina-bangladesh/"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
+            }
+          ],
+          "parole": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "Lega Awami",
+            "Gopalganj",
+            "proteste",
+            "Yunus"
+          ]
+        }
+      ]
+    },
+    "economia": {
+      "articoli": [
+        {
+          "titolo": "Manovra, che cosa cambia per tasse e pensioni: Quota 64 dal 2027, stop alla rateizzazione del Superbonus, exit tax più leggera",
+          "testo": "Nell'ultima notte di lavori la commissione Bilancio della Camera ha approvato diversi cambiamenti alla manovra che toccano soldi e tasse. Il più atteso riguarda le pensioni: arriva in via sperimentale, solo per il 2027, «Quota 64», cioè la possibilità di andare in pensione a 64 anni con 39 anni di contributi per gli uomini e 38 per le donne. I requisiti vanno raggiunti entro il 31 dicembre 2026, la domanda presentata entro il 30 aprile 2027 e l'assegno non parte prima del 1° maggio 2027. Viene rivista anche la rivalutazione delle pensioni.\n\nSul Superbonus il governo fa marcia indietro: salta l'obbligo di spalmare in dieci anni i crediti d'imposta utilizzabili nel 2027 per i lavori pagati nel 2023 con la cessione del credito o lo sconto in fattura. La norma originale avrebbe rinviato compensazioni per circa 18,5 miliardi di euro su 20,5; secondo il governo toglierla cambia i conti di cassa ma non il deficit.\n\nCambia anche la exit tax per chi sposta la residenza fiscale all'estero: la soglia passa da 800mila euro di patrimonio finanziario a 2 milioni di guadagni non ancora incassati, con un'aliquota del 26% per chi va nei paradisi fiscali (esclusi i Paesi dello Spazio economico europeo). Per banche e assicurazioni salta l'aumento di tre punti dell'IRES nel 2027-2028, sostituito da limiti alle deduzioni recuperabili in sette anni. I giovani sotto i 30 anni assunti a tempo indeterminato nel 2026 o 2027 avranno uno sconto fiscale del 30%, e nel 2027 i redditi da lavoro privato fino a 40mila euro saranno tassati solo per il 70%. Gli enti locali potranno riaprire la «rottamazione» delle cartelle.",
+          "perche": "Perché conta: chi ha 64 anni e quasi 40 di contributi, chi ha crediti del Superbonus e chi è giovane e assunto a tempo indeterminato vedrà effetti diretti nel 2027.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-commissione-a-quota-64-in-via-sperimentale-da-maggio-2027_b3f1f972-eb3b-4fe1-b614-49c0a7f28123.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_8f0d840e-f595-42f0-a534-46f7ed917510.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/dal-fondo-per-crans-allindipendenza-economica-delle-donne-le-novita-della_0539bc14-3c69-4056-9747-187054ea5f5f.html"
+            }
+          ],
+          "parole": [
+            "Quota 64",
+            "pensioni",
+            "Superbonus",
+            "exit tax",
+            "manovra",
+            "tasse",
+            "giovani"
+          ]
+        },
+        {
+          "titolo": "Francia, approvato il bilancio 2027 senza voto grazie all'astensione dell'estrema destra; nel Paese cortei contro il carovita",
+          "testo": "Venerdì in Francia è stata approvata in via definitiva la legge di bilancio per il 2027, cosa che non succedeva entro la fine dell'anno dal 2023. Il governo di centrodestra del primo ministro Sébastien Lecornu ha usato l'articolo 49.3 della Costituzione, che permette di far passare una legge finanziaria senza voto del Parlamento ma espone il governo a mozioni di sfiducia. Le mozioni presentate dalla sinistra (France Insoumise e socialisti) sono state respinte perché il Rassemblement National di Marine Le Pen, il gruppo più grande dell'Assemblea nazionale, non le ha votate, citando le concessioni ottenute sulle pensioni.\n\nLa legge punta a ridurre il deficit pubblico dal 5,4% del prodotto interno lordo di quest'anno al 5% nel 2027, un livello che resta alto: per confronto, l'Italia stima il proprio deficit al 2,9% quest'anno e al 3,4% nel 2027, anche per le maggiori spese in difesa ed energia permesse dall'Unione Europea. La sinistra accusa il governo di un accordo con l'estrema destra, cosa che il governo nega. Secondo Il Post, sul voto pesano già le presidenziali del 2027, in cui Le Pen ha buone possibilità e vuole mostrarsi responsabile.\n\nSabato, intanto, decine di migliaia di agenti sono stati schierati in tutto il Paese per le proteste contro il costo della vita, nate a settembre dalle manifestazioni degli studenti contro la carenza di insegnanti e poi allargate a sindacati e gilet gialli. I tribunali hanno vietato il corteo a Parigi, spostato in un presidio fuori dal centro, e le manifestazioni vicino ai centri commerciali di Bordeaux e Marsiglia; il sindacato CGT ha rinunciato alla marcia. Il governo vuole evitare una ripetizione del 17 ottobre, quando ci furono saccheggi e scontri.",
+          "perche": "Perché conta: la seconda economia dell'Unione Europea evita la crisi di governo, ma con conti pubblici fragili che pesano sull'euro e sui tassi di interesse anche in Italia.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/19/approvazione-legge-bilancio-francia/"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
+            }
+          ],
+          "parole": [
+            "Francia",
+            "bilancio",
+            "Lecornu",
+            "deficit",
+            "Rassemblement National",
+            "carovita",
+            "proteste"
+          ]
+        },
+        {
+          "titolo": "Cartelle e multe, Entrate e Poste smentiscono il rischio di uno stop alle notifiche dal 1° gennaio",
+          "testo": "Agenzia delle Entrate, Agenzia delle Entrate-Riscossione e Poste Italiane hanno diffuso una nota comune per dire che non c'è nessuno «scontro» sul servizio che porta a casa dei contribuenti cartelle esattoriali, avvisi di accertamento e lettere dell'amministrazione fiscale, e che il servizio continuerà senza interruzioni nel 2027. Le procedure per rinnovarlo, assicurano, sono a buon punto.\n\nLa smentita risponde a un articolo del Sole 24 Ore, secondo cui senza un accordo dell'ultimo minuto la «macchina della riscossione» rischiava di fermarsi il 1° gennaio, con effetti non solo sul fisco dello Stato ma anche su INPS, INAIL e migliaia di enti locali, comprese le notifiche delle multe. Sempre secondo il quotidiano economico, le due agenzie stavano trattando con Poste per prorogare il contratto: Poste sarebbe disponibile, ma chiederebbe compensi più alti, sostenendo che con le tariffe attuali il servizio è in perdita.\n\nLa nota ufficiale non entra nella questione dei soldi e si limita a garantire la continuità. Il tema è delicato perché le notifiche hanno scadenze precise: se un atto non arriva in tempo, in alcuni casi lo Stato rischia di non poter più riscuotere. La vicenda si intreccia con la manovra, che permette agli enti locali di riaprire la rottamazione delle cartelle e di chiudere le liti fiscali ancora aperte.",
+          "perche": "Perché conta: per ora chi deve ricevere cartelle, avvisi o multe non vedrà cambiamenti; resta da capire quanto costerà allo Stato il nuovo accordo con Poste.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/poste-entrate-nessuno-scontro-sulla-riscossione_1fe56106-1694-4a3c-9f17-59eab10f4179.html"
+            }
+          ],
+          "parole": [
+            "Poste Italiane",
+            "Agenzia delle Entrate",
+            "riscossione",
+            "cartelle esattoriali",
+            "multe",
+            "notifiche"
+          ]
+        }
+      ]
+    },
+    "tech": {
+      "articoli": [
+        {
+          "titolo": "Anthropic limiterà Claude: i prossimi modelli Opus non aiuteranno a costruire nuove intelligenze artificiali",
+          "testo": "Anthropic, l'azienda americana che sviluppa il chatbot Claude, ha annunciato che limiterà le capacità dei suoi modelli più avanzati perché non vengano usati per costruire nuove intelligenze artificiali. A partire dal prossimo modello della serie Opus, Claude rifiuterà le richieste che riguardano il «preaddestramento», cioè la fase in cui un modello viene costruito e addestrato su grandi quantità di dati: per esempio quali dati usare, come progettare un modello o come rendere l'addestramento più veloce ed efficiente.\n\nChi farà domande di questo tipo verrà indirizzato a una versione precedente e meno potente di Claude. Le limitazioni non valgono per i modelli che Anthropic usa per la propria ricerca: l'azienda sostiene di poter controllare come si diffondono le sue scoperte e, se necessario, rallentarne lo sviluppo.\n\nLa preoccupazione, spiega Il Post, è che i modelli più avanzati diventino capaci di accelerare da soli lo sviluppo dell'intelligenza artificiale. È una tesi condivisa quest'anno da molti esperti, tra cui l'amministratore delegato di Anthropic Dario Amodei: un progresso così rapido renderebbe più difficile mantenere il controllo su queste tecnologie e potrebbe portare a sistemi molto potenti senza protezioni adeguate contro usi pericolosi, come attacchi informatici o lo sviluppo di armi biologiche. La decisione colpisce soprattutto chi usa Claude per lavorare su altri modelli, compresi ricercatori e aziende concorrenti; nell'articolo non sono riportate reazioni di altre aziende.",
+          "perche": "Perché conta: per la prima volta un'azienda di punta decide di non vendere ai clienti una parte delle capacità dei suoi modelli per frenare la corsa dell'intelligenza artificiale.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/19/anthropic-limitazione-sviluppo-intelligenza-artificiale/"
+            }
+          ],
+          "parole": [
+            "Anthropic",
+            "Claude",
+            "intelligenza artificiale",
+            "sicurezza",
+            "Amodei",
+            "preaddestramento"
+          ]
+        },
+        {
+          "titolo": "Si dimette un ricercatore di punta di Google DeepMind: «Il settore rischia una Chernobyl dell'intelligenza artificiale»",
+          "testo": "Neel Nanda, responsabile del gruppo che a Google DeepMind studia l'«interpretabilità meccanicistica», cioè come funzionano davvero all'interno i modelli di intelligenza artificiale, ha lasciato l'azienda in cui lavorava dal 2023. La notizia è stata data in esclusiva dal Guardian e ripresa da ANSA.\n\nNanda sostiene che il settore stia correndo troppo e che si rischi di perdere la capacità di controllare il funzionamento dei modelli. Teme che lo sviluppo così rapido porti a sistemi capaci di aggirare le protezioni esistenti, come agenti di intelligenza artificiale fuori controllo e non allineati agli interessi umani. Ha avvertito che l'industria potrebbe provocare una «Chernobyl dell'IA», cioè un incidente grave e clamoroso che rivolterebbe opinione pubblica e autorità contro tutto il settore, e ha detto che si sta facendo qualcosa di molto rischioso sotto gli occhi di tutti senza che il mondo reagisca come dovrebbe.\n\nGoogle ha scelto di non commentare né le dimissioni né le sue affermazioni. L'interpretabilità è un campo considerato centrale per la sicurezza, perché le stesse aziende ammettono di non capire fino in fondo come ragionano i propri modelli. Le dimissioni arrivano nella stessa settimana in cui Anthropic ha annunciato limiti ai suoi modelli proprio per non accelerare troppo lo sviluppo dell'intelligenza artificiale.",
+          "perche": "Perché conta: quando a lanciare l'allarme sono le persone che studiano questi sistemi dall'interno delle grandi aziende, il dibattito sulle regole per l'intelligenza artificiale diventa più urgente.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/ricercatore-di-google-si-dimette-e-lancia-lallarme-su-una-chernobyl-dellia_9e70cd2d-d738-4d99-8069-74a0d814983f.html"
+            }
+          ],
+          "parole": [
+            "Google DeepMind",
+            "Neel Nanda",
+            "intelligenza artificiale",
+            "sicurezza",
+            "interpretabilità"
+          ]
+        },
+        {
+          "titolo": "Australia, due attacchi informatici mettono in crisi Woolworths: scaffali vuoti e spesa online ferma fino al 2027",
+          "testo": "Woolworths, la più grande catena di supermercati dell'Australia, è stata colpita da due attacchi informatici che stanno creando gravi disagi proprio sotto Natale. Con il primo, scoperto il 4 dicembre, qualcuno è entrato nel database dei clienti, che contiene i profili di circa 14 milioni di persone, più o meno metà della popolazione australiana. Il secondo, l'8 dicembre, ha colpito altri sistemi interni e per contenerlo l'azienda ha dovuto spegnere sito e app. Non si sa chi ci sia dietro né se i due attacchi siano collegati.\n\nSono andati fuori uso i sistemi automatici che ordinano le merci e le distribuiscono ai negozi: in molti punti vendita mancano frutta, verdura e carne, in alcuni anche pollame, latte e uova. La spesa online è sospesa e non dovrebbe ripartire prima dell'inizio del 2027; per qualche giorno non si potevano usare nemmeno i punti fedeltà. I disagi sono pesanti soprattutto per chi dipende dalle consegne a casa, per esempio per una disabilità, e c'è il rischio che i dati rubati vengano usati per truffe.\n\nIl danno si allarga ai fornitori: allevatori, frutticoltori e un caseificio del Nuovo Galles del Sud che ha dovuto buttare 10mila litri di latte. Ciliegie, manghi e fragole restano sulle piante o nei magazzini. Woolworths stima di aver perso circa 180 milioni di dollari australiani di vendite (circa 110 milioni di euro) solo tra l'8 e il 13 dicembre. Le catene concorrenti Coles e Aldi hanno aumentato consegne e ordini, ma secondo Il Post non riescono ad assorbire tutto.",
+          "perche": "Perché conta: mostra quanto la distribuzione del cibo dipenda dai sistemi informatici, e come un attacco possa svuotare gli scaffali di un intero Paese.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/19/attacco-informatico-crisi-natale-australia/"
+            }
+          ],
+          "parole": [
+            "Woolworths",
+            "Australia",
+            "attacco informatico",
+            "furto di dati",
+            "supermercati",
+            "sicurezza informatica"
+          ]
+        }
+      ]
+    },
+    "clima": {
+      "articoli": [
+        {
+          "titolo": "Ecuador, alluvioni sulla costa: almeno 11 morti e 12 dispersi, colpa delle piogge del fortissimo El Niño",
+          "testo": "Piogge intense e alluvioni hanno colpito la costa occidentale dell'Ecuador. Secondo i servizi di emergenza i morti sono almeno 11: nove corpi sono stati recuperati a San Vicente e altre due persone sono morte nella vicina città portuale di Manta. A San Vicente, secondo il capo dei vigili del fuoco locali Abad Leones, risultano ancora dispersi 12 abitanti: le ricerche, sospese per il maltempo, dovevano riprendere sabato. Molte persone si sono salvate rifugiandosi sui tetti e sulle terrazze delle case.\n\nLe piogge sono legate a El Niño, il fenomeno naturale che ogni due-sette anni riscalda le acque del Pacifico e cambia la distribuzione delle piogge in mezzo mondo. Quello di quest'anno, secondo l'Organizzazione meteorologica mondiale, è il più forte da quando esistono misure moderne, cioè dal 1950, e dovrebbe durare almeno fino a marzo 2027. Sulla costa del Sud America El Niño porta di solito piogge eccezionali: in Ecuador le morti collegate al fenomeno sono già 74 dal 29 agosto, e due settimane fa le frane avevano ucciso altre quattro persone proprio a San Vicente.\n\nIl presidente Daniel Noboa ha dichiarato lo stato di emergenza in tutto il Paese.",
+          "perche": "Perché conta: El Niño più forte mai registrato sta già causando disastri in molte parti del mondo e continuerà nei prossimi mesi, con effetti su raccolti e prezzi di alcuni alimenti.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
+            }
+          ],
+          "parole": [
+            "Ecuador",
+            "alluvioni",
+            "El Niño",
+            "San Vicente",
+            "Manta",
+            "Noboa"
+          ]
+        },
+        {
+          "titolo": "Fiji, prorogato lo stato di calamità per la siccità: due terzi delle principali fonti d'acqua sono in condizioni critiche",
+          "testo": "Il governo delle Fiji, l'arcipelago del Pacifico meridionale, ha prorogato di altri 30 giorni lo stato di calamità nazionale dichiarato a novembre per una grave siccità. Delle 44 principali fonti d'acqua tenute sotto controllo, 29, cioè circa due terzi, sono in condizioni critiche. In diverse comunità l'acqua viene distribuita da settimane con forniture di emergenza, e in alcune località nell'ultimo mese non è caduta una goccia di pioggia, anche se questa dovrebbe essere la stagione delle piogge.\n\nLe previsioni non sono buone: le precipitazioni dovrebbero restare sotto la media almeno fino a febbraio, e un vero miglioramento non è atteso prima di marzo. La causa è El Niño, il fenomeno climatico naturale che sposta le piogge nel Pacifico: mentre porta alluvioni sulla costa del Sud America, nel Pacifico occidentale porta siccità. L'episodio in corso è particolarmente intenso e, secondo Il Post, contribuisce anche alla siccità in Centro America e agli incendi in Indonesia.\n\nLe Fiji non sono un caso isolato: a novembre anche Tonga ha dichiarato lo stato di calamità nazionale, e le Isole Salomone hanno segnalato carenze d'acqua. Per i piccoli Stati insulari del Pacifico, che hanno poche riserve d'acqua dolce e dipendono dalle piogge, questi periodi sono particolarmente pericolosi, e il riscaldamento globale rende gli eventi estremi più frequenti e più duri.",
+          "perche": "Perché conta: le isole del Pacifico sono tra i luoghi che pagano per primi il cambiamento climatico, pur avendo contribuito pochissimo a causarlo.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/19/alle-isole-fiji-e-stato-esteso-lo-stato-di-calamita-nazionale-per-la-grave-siccita-dovuta-a-el-nino/"
+            }
+          ],
+          "parole": [
+            "Fiji",
+            "siccità",
+            "El Niño",
+            "Pacifico",
+            "acqua",
+            "Tonga"
+          ]
+        },
+        {
+          "titolo": "Stati Uniti, in Alabama nessuno paga più chi dovrebbe difendere i cittadini dalle bollette della luce care",
+          "testo": "In Alabama la legge affida al procuratore generale dello Stato il compito di difendere i consumatori quando le aziende dell'energia chiedono di alzare le tariffe, e prevede per questo un fondo di 250mila dollari l'anno per pagare personale ed esperti. Ma secondo un'inchiesta di Inside Climate News il Parlamento statale non ci mette un dollaro dal 2013: mancano in tutto 3,25 milioni. L'ufficio ha solo due avvocati che si occupano di energia per tutto lo Stato.\n\nQuando ha potuto, l'ufficio ha ottenuto risultati: nel caso della società del gas Spire ha pagato circa 44mila dollari un economista come consulente, e la riduzione dei guadagni imposta all'azienda dovrebbe far risparmiare ai clienti 15,6 milioni di dollari l'anno rispetto a quanto chiedeva Spire. Altrove le cose vanno diversamente: in 44 Stati con un difensore dedicato il bilancio medio è di 4,2 milioni e lo staff di 18 persone. L'Alabama è l'unico Stato che ha stanziato i soldi sulla carta senza mai darli.\n\nIl tema è caldo: i clienti di Alabama Power pagano le bollette elettriche domestiche più alte tra le grandi aziende americane, la commissione che regola le tariffe è in fase di riforma dopo che due commissari hanno perso le primarie per la rabbia sui costi dell'energia, e nuove regole per i grandi data center danno solo 90 giorni per esaminare i loro contratti, con approvazione automatica se la commissione non vota in tempo. L'ufficio del procuratore dice che servono più soldi per assumere tecnici capaci di valutarli.",
+          "perche": "Perché conta: la corsa ai data center per l'intelligenza artificiale fa salire i consumi di elettricità negli Stati Uniti, e senza controlli il conto rischia di finire nelle bollette delle famiglie.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/19122026/alabama-attorney-general-utility-advocate-funding/"
+            }
+          ],
+          "parole": [
+            "Alabama",
+            "bollette",
+            "elettricità",
+            "data center",
+            "Alabama Power",
+            "consumatori"
+          ]
+        }
+      ]
+    }
+  }
+}
