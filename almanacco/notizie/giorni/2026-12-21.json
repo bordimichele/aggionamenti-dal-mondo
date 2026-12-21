@@ -1,0 +1,392 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-21",
+  "aggiornamenti": [
+    "07:20"
+  ],
+  "sezioni": {
+    "italia": {
+      "articoli": [
+        {
+          "titolo": "Manovra, il governo mette la fiducia alla Camera: voto finale martedì sera, poi il Senato",
+          "testo": "Domenica sera il ministro per i Rapporti con il Parlamento, Luca Ciriani, ha chiesto la fiducia della Camera sulla legge di bilancio. Il calendario è stretto: oggi, lunedì 21 dicembre, dalle 18 ci sono le dichiarazioni di voto e poi l'appello dei deputati uno per uno per la fiducia; dopo si discutono gli ordini del giorno, anche durante la notte. Il voto finale sul testo è previsto martedì sera, con le dichiarazioni dei gruppi trasmesse in diretta dalle 19. Subito dopo la manovra passerà al Senato, che dovrà approvarla definitivamente prima della fine dell'anno.\n\nPrima di arrivare al voto, domenica pomeriggio il testo è tornato per qualche ora in commissione Bilancio per una correzione tecnica a un emendamento. Tra le ultime modifiche c'è un nuovo fondo presso il ministero dell'Economia, finanziato con i soldi che erano riservati alle modifiche parlamentari: secondo l'ANSA vale quasi 183,6 milioni di euro in tre anni (91 milioni nel 2027, 91 nel 2028 e mezzo milione nel 2029; la somma delle singole cifre non coincide del tutto con il totale indicato).\n\nIl fondo sarà a disposizione dei parlamentari della maggioranza, che potranno indicare come spenderlo attraverso gli ordini del giorno, anche per piccoli interventi sul territorio. È una riedizione di quella che l'anno scorso era stata chiamata «legge mancia». Fratelli d'Italia, secondo quanto riferito, presenterà un ordine del giorno per destinare una parte delle risorse a misure per i giovani.\n\nIl ricorso alla fiducia evita che si votino uno per uno gli emendamenti delle opposizioni e accelera i tempi, ma limita il dibattito in Aula: è una scelta che i governi di ogni colore fanno quasi sempre sulla manovra a ridosso della scadenza di fine anno.",
+          "perche": "Perché conta: la legge di bilancio decide tasse, pensioni e spese dello Stato per il 2027; con la fiducia il testo della Camera è di fatto quello definitivo, perché il Senato avrà pochi giorni per approvarlo senza modifiche.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/flash/2026/12/20/il-governo-pone-la-fiducia-in-aula-alla-camera-sulla-manovra-martedi-il-voto_981cf582-23f6-46f8-a0b3-5b30d52d46c1.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/21/le-prime-pagine-di-oggi-4770"
+            }
+          ],
+          "parole": [
+            "manovra",
+            "legge di bilancio",
+            "fiducia",
+            "Camera",
+            "Ciriani",
+            "legge mancia",
+            "Senato"
+          ]
+        },
+        {
+          "titolo": "Maltempo, frane e fiumi in piena in Emilia-Romagna, Toscana e Liguria; oggi la perturbazione scende al Sud",
+          "testo": "Una grande perturbazione arrivata dall'Atlantico ha attraversato l'Italia nel fine settimana, con i danni maggiori in Emilia-Romagna, Toscana e Liguria. In Emilia-Romagna ci sono state frane e piccole esondazioni, con decine di interventi dei vigili del fuoco: due frane a Gaggio Montano, sull'Appennino bolognese, e a Borgo Panigale, alla periferia di Bologna, circa cento abitanti sono stati invitati a salire ai piani alti per precauzione. I fiumi Reno e Savena sono arrivati a livelli critici e un escursionista è stato soccorso sul Sentiero degli Dei, a Sasso Marconi, bloccato dalla piena del Reno.\n\nIn Toscana sono franate strade e versanti in Val di Bisenzio, vicino a Prato, dove è stato evacuato un edificio e si sono allagate case e aziende; nel Pistoiese il torrente Pescia è uscito dagli argini a Ponte Buggianese e la frazione di Vellano è rimasta isolata da tre smottamenti. A Pisa è stata annullata la maratona, che aveva 6.000 iscritti. A Ventimiglia i vigili del fuoco hanno messo in salvo 15 migranti che si erano rifugiati sotto un cavalcavia sul fiume Roja mentre l'acqua saliva. Sulle Dolomiti è caduta molta neve, fino a 80 centimetri in Alto Adige, con problemi sulle strade del Cadore e sui passi.\n\nL'ANSA non segnala vittime legate direttamente alle piogge, anche se nel Frusinate due ragazze sono morte per il crollo di un muro di contenimento, su cui la Procura sta verificando il ruolo delle piogge dei giorni precedenti (vedi la notizia dedicata).\n\nPer oggi la Protezione civile ha diramato l'allerta arancione in parti di Emilia-Romagna, Friuli Venezia Giulia e Campania, e gialla in Calabria, Molise, Umbria e altre zone. Il maltempo si sposta verso il Sud, con piogge e temporali soprattutto sul versante tirrenico; in Emilia-Romagna le piogge dovrebbero calare nel pomeriggio, ma il Reno potrebbe avvicinarsi alla soglia di allarme più alta nelle pianure di Bologna, Ferrara e Ravenna.",
+          "perche": "Perché conta: chi deve mettersi in viaggio per le feste, soprattutto al Sud e in Emilia-Romagna, farà bene a controllare le allerte regionali; sulle montagne del Nord-est la neve rende difficili strade e passi.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/il-maltempo-sferza-litalia-frane-e-smottamenti-al-nord-_40f5c352-e914-4afa-8ade-da1ebc5c2b57.html"
+            }
+          ],
+          "parole": [
+            "maltempo",
+            "allerta arancione",
+            "frane",
+            "Emilia-Romagna",
+            "Toscana",
+            "Reno",
+            "Protezione civile"
+          ]
+        },
+        {
+          "titolo": "Vallerotonda, crolla un muro sopra un parcheggio: morte due ragazze di 24 e 25 anni chiuse nella loro auto",
+          "testo": "Nella notte tra sabato e domenica a Vallerotonda, un piccolo paese in provincia di Frosinone al confine con il Molise, un terrapieno sostenuto da un vecchio muro di contenimento è crollato su uno spiazzo usato come parcheggio. Sotto terra, rocce e detriti è rimasta sepolta una Fiat 500 con a bordo due amiche: Arianna Giorgio, 25 anni, tecnica di radiologia all'ospedale Umberto I di Roma, e Ornella Niro, 24 anni, stilista che viveva a Parigi ed era tornata a casa per Natale. Erano cresciute insieme.\n\nLe due ragazze rientravano da una serata a Cassino. Verso le 2:45 Arianna aveva parlato al telefono con il padre, dicendogli che erano ferme nel parcheggio davanti a casa; poco dopo i residenti sono stati svegliati da un forte boato. Il corpo di Arianna è stato recuperato quasi subito, quello di Ornella verso le 4:30. Un primo esame parla di morte per schiacciamento.\n\nLe cause non sono ancora chiare. La Procura di Cassino ha sequestrato l'area e vuole capire se il muro, privato e costruito una sessantina di anni fa, sia stato indebolito da infiltrazioni d'acqua o travolto da uno smottamento; le piogge abbondanti dei giorni precedenti sono una delle ipotesi, non ancora confermata. Secondo i residenti il muro non mostrava segni di cedimento. Sono stati chiesti rilievi con un drone e l'autopsia.\n\nUna decina di abitanti è stata allontanata per precauzione e i carabinieri hanno fatto sgomberare la palazzina della famiglia di una delle vittime, perché il resto del muro non è stabile. Il sindaco Giovanni Di Meo ha annullato le iniziative natalizie e proclamato il lutto cittadino.",
+          "perche": "Perché conta: l'indagine dovrà stabilire chi doveva controllare il muro; il caso riporta l'attenzione sui vecchi muri di contenimento privati, spesso senza manutenzione, in un periodo di piogge intense.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/crolla-un-muro-di-contenimento-morte-due-amiche-nellauto-parcheggiata_d896a822-d0e4-4895-8664-648ea11c99b7.html"
+            }
+          ],
+          "parole": [
+            "Vallerotonda",
+            "Frosinone",
+            "crollo muro",
+            "Procura di Cassino",
+            "Arianna Giorgio",
+            "Ornella Niro"
+          ]
+        },
+        {
+          "titolo": "Migranti, il Viminale prepara una missione in Ruanda per valutare un centro per i rimpatri",
+          "testo": "Il ministero dell'Interno sta organizzando una missione in Ruanda: una delegazione di tecnici dovrebbe andare a Kigali all'inizio del nuovo anno per incontri con il governo ruandese e sopralluoghi. Lo scopo è capire se sia possibile aprire lì un centro dove trasferire i migranti che l'Italia ha deciso di espellere ma che non riesce a rimandare nei Paesi d'origine. La notizia è stata anticipata da Repubblica e ripresa dall'ANSA, secondo cui con il Ruanda sono già aperti dei tavoli di confronto. Non ci sono ancora dichiarazioni ufficiali del governo.\n\nL'idea si basa sulle nuove regole europee. Il primo ottobre i governi dell'Unione hanno approvato in via definitiva il regolamento sui rimpatri, parte del Patto europeo su migrazione e asilo, che permette ai singoli Stati di creare «hub di rimpatrio» in Paesi fuori dall'Unione, dopo aver firmato un accordo con quel Paese. Le condizioni: il Paese deve rispettare i diritti umani e il divieto di respingere le persone verso luoghi dove rischiano persecuzioni, e i minori non accompagnati non possono esservi trasferiti. Per ora non ci sono fondi europei dedicati: le spese restano a carico dello Stato che apre il centro.\n\nA metà novembre Germania, Austria, Danimarca, Paesi Bassi e Grecia hanno già firmato un'intesa con il Ruanda per i primi centri di questo tipo, che dovrebbero aprire nel 2027. L'Italia ha già un accordo simile con l'Albania, i cui centri sono stati al centro di lunghe dispute davanti ai giudici.\n\nLa notizia arriva mentre, come riassume Il Post dalle prime pagine di oggi, gli arrivi via mare sono di nuovo in aumento in questi giorni e si indaga sul naufragio di venerdì a Lampedusa, in cui sono morte almeno 19 persone.",
+          "perche": "Perché conta: se il progetto andasse avanti, l'Italia affiancherebbe all'Albania un secondo centro all'estero per i migranti da espellere, con costi a carico dello Stato e probabili nuovi ricorsi.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/migranti-pronta-una-missione-dellitalia-in-ruanda_cc4f792a-b0ec-41b2-af8f-ad340b3159be.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/20/gli-hub-nei-paesi-terzi-permessi-dalla-legge-ue-ma-a-carico-dei_cecee854-59ac-4432-b481-60c4c5a6185d.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/21/le-prime-pagine-di-oggi-4770"
+            }
+          ],
+          "parole": [
+            "migranti",
+            "Ruanda",
+            "rimpatri",
+            "Viminale",
+            "Patto migrazione e asilo",
+            "Lampedusa"
+          ]
+        }
+      ]
+    },
+    "mondo": {
+      "articoli": [
+        {
+          "titolo": "Ucraina, nuovo attacco al ponte di Kerch con più di 200 droni e missili; la Russia colpisce Zaporizhzhia",
+          "testo": "Domenica l'Ucraina ha attaccato di nuovo il ponte di Kerch, che collega la Russia alla Crimea, la penisola ucraina occupata e annessa da Mosca nel 2014. Secondo il governatore della Crimea nominato dalla Russia, Sergei Aksyonov, sono stati lanciati più di 200 tra droni e missili e il traffico sul ponte è stato sospeso. Non è chiaro quanto sia danneggiato: dopo gli attacchi di novembre, che avevano fatto crollare la parte stradale, sul ponte passavano solo i treni, e già venerdì un altro attacco aveva bloccato la ferrovia per alcune ore.\n\nIl ponte è importante per la Russia sia in pratica, perché da lì passano armi, soldati e rifornimenti per il fronte sud, sia come simbolo: Putin lo presenta come il legame tra la Russia e la Crimea, e ha definito gli attacchi un colpo a infrastrutture «esclusivamente civili», promettendo risposte più dure.\n\nNella stessa notte la Russia ha colpito obiettivi in sette regioni ucraine. Secondo il presidente Volodymyr Zelensky gli attacchi su Zaporizhzhia hanno ucciso 4 persone e ne hanno ferite 65; sono stati colpiti anche la ferrovia a Nikopol, le reti telefoniche a Rivne e una sottostazione elettrica. Nella regione di Donetsk, secondo il governatore ucraino, due persone sono morte in 23 attacchi in un giorno. Questa mattina il ministero della Difesa russo ha detto di aver colpito il ponte Vantovy a Zaporizhzhia, sostenendo che servisse a portare armi alle truppe ucraine, e strutture portuali a Chornomorsk e Odessa.\n\nTutto questo avviene a pochi giorni dalle tregue concordate dopo la mediazione degli Stati Uniti: tre giorni dal 24 al 26 dicembre, un'altra a Capodanno e una dal 6 all'8 gennaio, per il Natale ortodosso. Il sindaco di Sloviansk ha invitato le famiglie con bambini ad approfittarne per lasciare la città.",
+          "perche": "Perché conta: gli attacchi reciproci si intensificano proprio prima delle tregue di Natale, che restano l'unico spiraglio concreto verso un cessate il fuoco dopo quasi cinque anni di guerra.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/21/ponte-kerch-bombardato-crimea-occupata/"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/mosca-colpito-il-ponte-vantovy-a-zaporizhzhia_cc584239-eecf-4f99-83fe-16b57fcc1d50.html"
+            }
+          ],
+          "parole": [
+            "Ucraina",
+            "Russia",
+            "ponte di Kerch",
+            "Crimea",
+            "Zaporizhzhia",
+            "tregua di Natale",
+            "Zelensky"
+          ]
+        },
+        {
+          "titolo": "Libano, grande manifestazione di Hezbollah a Beirut contro il governo: un morto in una sparatoria",
+          "testo": "Domenica Hezbollah ha portato in piazza i suoi sostenitori a Beirut, nella piazza Riad al-Solh vicino alla sede del governo, con lo slogan «In difesa dell'esistenza» e contro le «interferenze straniere». Il partito armato sciita ha organizzato pullman dal sud e dall'est del Paese. Sul numero di partecipanti le stime sono molto diverse: Al Jazeera parla di 75.000 persone, una fonte della sicurezza citata dall'agenzia AFP di circa 200.000. Mentre la folla se ne andava, nel quartiere di Kola qualcuno ha sparato: una persona è morta e 23 sono rimaste ferite. L'esercito ha arrestato il presunto autore.\n\nLo scontro nasce da un'indagine su mezza tonnellata di esplosivo contrabbandato, che il governo il primo dicembre ha affidato alla massima corte del Paese. Da allora i sostenitori di Hezbollah protestano ogni giorno: chiedono la liberazione degli arrestati e la fine del divieto, deciso a marzo, delle attività militari del partito. Quel divieto era arrivato dopo che Hezbollah aveva sparato su Israele all'inizio della guerra di Stati Uniti e Israele contro l'Iran, e Israele aveva di nuovo invaso il sud del Libano, dove in parte è ancora presente.\n\nIl segretario di Hezbollah, Naim Qassem, ha detto in tv che le proteste resteranno pacifiche ma non avranno limiti, ha chiesto l'espulsione dell'ambasciatore americano e ha invitato il governo a non fidarsi degli Stati Uniti, assicurando di non volere scontri con l'esercito. Il presidente Joseph Aoun ha respinto l'accusa di agire su pressione di Washington o dell'Arabia Saudita e ha ribadito che solo lo Stato decide su guerra e pace. Il primo ministro Nawaf Salam ha escluso di ritirare le decisioni del governo e ha sfidato Qassem a chiedere un referendum sul divieto. Nelle proteste delle ultime settimane sono stati feriti più di 150 tra soldati e agenti, e i blocchi hanno interessato anche la strada per l'aeroporto.",
+          "perche": "Perché conta: lo scontro tra lo Stato libanese e Hezbollah sul disarmo del partito rischia di riaccendere tensioni tra comunità in un Paese ancora in parte occupato da Israele, dove sono schierati anche i soldati italiani della missione Onu.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+            }
+          ],
+          "parole": [
+            "Libano",
+            "Hezbollah",
+            "Beirut",
+            "Naim Qassem",
+            "Joseph Aoun",
+            "Nawaf Salam"
+          ]
+        },
+        {
+          "titolo": "Israele, il nuovo governo avvia l'esonero dalla leva per gran parte degli studenti religiosi; martedì Eisenkot da Trump",
+          "testo": "Nella sua seconda riunione, il nuovo governo israeliano guidato da Gadi Eisenkot ha approvato all'unanimità il percorso che dovrebbe esonerare dal servizio militare una larga parte degli studenti delle scuole religiose ebraiche (le yeshivot). Entro due mesi dovranno essere fissati i criteri di una nuova Legge fondamentale; tra le proposte ci sono l'allungamento della leva obbligatoria da 32 a 36 mesi e un servizio civile obbligatorio, che riguarderebbe anche i cittadini arabi.\n\nLa questione divide il Paese da anni, perché molti israeliani ritengono ingiusto che gli ultraortodossi non facciano il servizio militare mentre i riservisti sono stati richiamati più volte durante le guerre. L'ex premier Naftali Bennett ha definito l'accordo un «patto marcio», e il ministero delle Finanze ha avvertito che il piano così com'è causerebbe un enorme danno economico.\n\nIntanto restano alte le tensioni in piazza. Sabato sera a Tel Aviv c'è stata la più grande manifestazione dei sostenitori dell'ex premier Benjamin Netanyahu contro il nuovo governo, con blocchi dell'autostrada e dei binari, auto della polizia incendiate e aggressioni ad autisti arabi. I numeri variano: la polizia, citata da Al Jazeera, parla di 45 arresti e 43 agenti feriti; l'ANSA riferisce di 51 fermati, circa metà minorenni. Netanyahu, ora capo dell'opposizione, ha invitato a evitare la violenza ma ha promesso di continuare a lottare «anche nelle strade»; il ministro della Sicurezza interna Yair Golan lo accusa di alimentare odio e caos.\n\nSul piano diplomatico, il ministro degli Esteri Yair Lapid ha ricevuto il collega francese Jean-Noël Barrot, e martedì Eisenkot incontrerà Donald Trump nella sua residenza di Mar-a-Lago, in Florida.",
+          "perche": "Perché conta: la leva degli ultraortodossi è una delle questioni più esplosive della politica israeliana e può mettere in difficoltà il nuovo governo proprio mentre cerca di farsi accreditare da Washington.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/violente-proteste-a-tel-aviv.-golan-no-allintifada-di-bibi_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+            }
+          ],
+          "parole": [
+            "Israele",
+            "Eisenkot",
+            "leva",
+            "ultraortodossi",
+            "Netanyahu",
+            "Tel Aviv",
+            "Trump"
+          ]
+        },
+        {
+          "titolo": "Stati Uniti, il Senato approva in un colpo solo 103 nomine di Trump prima che i democratici prendano la maggioranza",
+          "testo": "Domenica il Senato degli Stati Uniti, ancora a maggioranza repubblicana, ha confermato con 50 voti a favore e 47 contrari un pacchetto di 103 persone scelte dal presidente Donald Trump per incarichi nell'amministrazione. Tra loro ci sono il nuovo capo dell'agenzia che protegge i consumatori nei servizi finanziari (CFPB), due membri della SEC, l'autorità che vigila sulla Borsa, cinque procuratori federali, una ventina di ambasciatori e il nuovo direttore del Centro nazionale antiterrorismo.\n\nI repubblicani hanno fretta: dal 3 gennaio 2027 il Senato passerà ai democratici, che avranno 56 seggi contro 44. Da quel momento ogni nomina di Trump avrà bisogno di almeno una parte dei voti democratici. Il voto in blocco è possibile grazie a una regola adottata nel settembre 2025, che permette di confermare più nomine insieme a maggioranza semplice; prima, i democratici riuscivano a bloccarle quasi tutte, perché bastava un'obiezione per rallentare ogni singola nomina. La regola non vale per i giudici né per i ministri più importanti.\n\nIl capo della maggioranza repubblicana John Thune ha rivendicato che dal 2025 il Senato ha confermato oltre 600 nomine civili di Trump, sostenendo che un presidente deve poter formare la propria squadra. Il futuro capo della maggioranza, il democratico Chuck Schumer, aveva già detto a novembre che i democratici non lasceranno passare candidati di scarsa qualità e che non permetteranno l'arrivo di un giudice di estrema destra alla Corte Suprema, se si liberasse un posto nei prossimi due anni.",
+          "perche": "Perché conta: da gennaio Trump dovrà trattare con un Senato controllato dagli avversari, che potrà bloccare nomine e leggi; per questo i repubblicani stanno riempiendo ora il maggior numero possibile di posti.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority"
+            }
+          ],
+          "parole": [
+            "Stati Uniti",
+            "Senato",
+            "Trump",
+            "nomine",
+            "democratici",
+            "Thune",
+            "Schumer"
+          ]
+        },
+        {
+          "titolo": "Thailandia, più di 120 migranti trovati su un'isola disabitata: si indaga sul traffico di esseri umani",
+          "testo": "La polizia thailandese ha trovato oltre 120 migranti abbandonati su un'isola disabitata al largo della costa meridionale del Paese, nella provincia di Krabi. Vengono dal Bangladesh e dal Myanmar; tra loro ci sono 18 rohingya. Le autorità hanno aperto un'indagine per capire se siano vittime di trafficanti di esseri umani.\n\nLe ricerche sono cominciate venerdì 18 dicembre, quando su un'altra isola della zona è stato scoperto un campo abbandonato circondato da filo spinato. Sabato sono stati trovati i primi 42 migranti, domenica altri 80. Secondo alcune testimonianze raccolte dalle autorità, parte di loro sarebbe stata tenuta prigioniera da trafficanti che chiedevano un riscatto per liberarli.\n\nLa Thailandia è uno dei principali Paesi di passaggio per i rohingya che cercano di raggiungere la Malaysia. I rohingya sono una minoranza musulmana dello stato di Rakhine, nell'ovest del Myanmar, un Paese a maggioranza buddista. Dal 2017, quando l'esercito birmano ha avviato contro di loro una violenta campagna di persecuzione, più di un milione vive nei campi profughi di Cox's Bazar, in Bangladesh, da cui molti partono su barche verso il sud-est asiatico affidandosi a reti di trafficanti.",
+          "perche": "Perché conta: il ritrovamento mostra che le rotte dei trafficanti nel sud-est asiatico restano attive e pericolose, come quelle del Mediterraneo, e che i rohingya continuano a fuggire senza una soluzione politica in vista.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/21/thailandia-migranti-isola-disabitata"
+            }
+          ],
+          "parole": [
+            "Thailandia",
+            "Krabi",
+            "rohingya",
+            "migranti",
+            "traffico di esseri umani",
+            "Myanmar"
+          ]
+        }
+      ]
+    },
+    "economia": {
+      "articoli": [
+        {
+          "titolo": "Parmigiano e Nero d'Avola «made in Usa»: la nuova legge agricola americana preoccupa i produttori italiani",
+          "testo": "Il Senato degli Stati Uniti ha approvato il Farm Bill, la grande legge sull'agricoltura, che ora aspetta solo la firma del presidente Donald Trump. Il testo non parla direttamente delle denominazioni protette europee (DOP e IG), ma inserisce in un elenco di «nomi di uso comune» molti termini italiani: tra i formaggi asiago, burrata, fontina, gorgonzola, grana, mascarpone, parmesan, pecorino, provolone, ricotta e romano; tra i salumi bologna, capocollo, mortadella, pancetta, prosciutto e salame; tra i vitigni aglianico, barbera, fiano, montepulciano e nero d'Avola. In pratica, un formaggio fatto in Wisconsin potrebbe chiamarsi «parmigiano» e un vino californiano «Nero d'Avola», anche per l'esportazione.\n\nIl ministro dell'Agricoltura Francesco Lollobrigida ha scritto al commissario europeo Christophe Hansen per chiedere un impegno a difesa delle denominazioni e annuncia campagne di informazione rivolte ai consumatori americani. La Coldiretti accusa la Commissione europea di immobilismo e ricorda che gli Stati Uniti sono già il primo produttore di falso cibo italiano, con un giro d'affari che stima in oltre 40 miliardi di euro su 120 nel mondo.\n\nIl presidente del Consorzio del Parmigiano Reggiano, Nicola Bertinelli, parla di un nuovo attacco al sistema delle indicazioni geografiche, che gli Stati Uniti considerano una barriera commerciale. Lamberto Frescobaldi, presidente dell'Unione italiana vini, lo definisce un campanello d'allarme, ma invita anche il settore a riflettere sulle proprie responsabilità, per esempio sull'uso di materie prime estere. Il Forum italiano dell'export chiede che la tutela dei nomi diventi una priorità della politica commerciale europea.",
+          "perche": "Perché conta: gli Stati Uniti sono uno dei mercati più importanti per formaggi, salumi e vini italiani, già colpiti dai dazi; prodotti americani con nomi italiani potrebbero togliere spazio e valore a quelli originali.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_terraegusto/notizie/in_breve/2026/12/20/lollobrigida-su-farm-bill-spiegheremo-la-verita-anche-ai-consumatori-usa_009352fa-5bc4-44d0-8f5b-6e74c6ee6dce.html"
+            }
+          ],
+          "parole": [
+            "Farm Bill",
+            "Stati Uniti",
+            "DOP",
+            "Parmigiano",
+            "Lollobrigida",
+            "Coldiretti",
+            "Made in Italy"
+          ]
+        },
+        {
+          "titolo": "Auto e «Made in Europe», oggi a Bruxelles l'ultimo tentativo dell'anno: l'Italia pronta a bloccare l'accordo",
+          "testo": "Oggi a Bruxelles i rappresentanti dei 27 governi dell'Unione europea tornano a discutere insieme due dossier che Germania e Francia hanno deciso di legare: le regole sulle emissioni delle auto nuove e l'Industrial Accelerator Act, la legge che vuole favorire i prodotti fatti in Europa. È l'ultima riunione degli ambasciatori prima delle feste e, salvo sorprese, l'ultima sotto la presidenza irlandese; secondo l'ANSA un accordo è tutt'altro che probabile, e la settimana scorsa non si era trovata una maggioranza.\n\nSulle auto, l'ultima proposta ammorbidisce l'obiettivo del 2035: invece dello stop totale alle emissioni, si chiederebbe un taglio del 90%, senza obbligo per i costruttori di compensare il resto. Dal 2035 nascerebbe anche una nuova categoria di veicoli, chiamati «Veef», alimentati con carburanti ammessi e considerati a emissioni zero come le auto elettriche. I punti ancora aperti sono la data di partenza di questa categoria e il limite alla sua produzione, fissato al 4% nell'ultima bozza. Un gruppo di Paesi guidato dalla Francia, che punta sull'elettrico, vuole farla partire il più tardi possibile e con un tetto basso.\n\nL'Italia chiede invece più spazio per i motori tradizionali dopo il 2035 e, se il compromesso resta questo, è pronta a formare con altri Paesi una minoranza di blocco per farlo saltare. Sul «Made in Europe» la presidenza propone di considerare europei, per i componenti delle auto, anche quelli di Giappone e Corea del Sud, ma solo fino al 2030, con una revisione dopo tre anni; Parigi vuole regole più rigide, Berlino è più aperta. Dal primo gennaio la guida dei lavori passerà alla Lituania.",
+          "perche": "Perché conta: da queste regole dipende che auto si potranno vendere in Europa dopo il 2035 e quanto peseranno le fabbriche europee rispetto a quelle asiatiche, in un momento difficile per Stellantis e per la filiera italiana.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/20/ansastallo-in-ue-su-auto-e-made-in-europa-i-27-allultima-prova-dellanno_a1e030c8-5554-4f95-a7ad-3f043c810a24.html"
+            }
+          ],
+          "parole": [
+            "Unione europea",
+            "auto",
+            "2035",
+            "Made in Europe",
+            "Industrial Accelerator Act",
+            "motore endotermico",
+            "Francia"
+          ]
+        },
+        {
+          "titolo": "La manovra toglie soldi e poteri alle regioni: protestano anche quelle governate dal centrodestra",
+          "testo": "Secondo un'analisi del Post, la legge di bilancio per il 2027 finanzia diverse misure usando risorse che finora gestivano le regioni, che perdono così miliardi di euro e una parte dei loro poteri. Protestano regioni di entrambi gli schieramenti, compresa la Lombardia della Lega, partito che fa parte del governo. Per il Post il governo aveva pochi margini, perché i soldi per il 2027, anno di elezioni, non bastavano.\n\nIl punto più conteso è l'energia idroelettrica. La manovra stanzia 800 milioni per la manutenzione degli impianti, ma obbliga chi li gestisce a vendere gran parte dell'energia a un prezzo fissato dall'autorità ARERA, più basso di quello di mercato, per usare i ricavi contro il caro bollette. Dopo le proteste il governo ha ridotto la quota da vendere a prezzo fisso (tra il 15 e l'80%) e la durata (da 20 a 7 anni), ma il 18 dicembre Lombardia, Veneto, Piemonte, Liguria, Emilia-Romagna, Valle d'Aosta e le province di Trento e Bolzano hanno annunciato un ricorso alla Corte costituzionale.\n\nPer la sanità arrivano 3,4 miliardi in più, di cui uno già previsto: circa la metà di quanto chiedevano le regioni. Il governo ricorda che il Fondo sanitario è passato da 125 miliardi nel 2022 a 146,3 previsti per il 2027; le regioni rispondono che i costi di farmaci, personale e liste d'attesa crescono di più, e nel 2025 hanno speso 3,5 miliardi più di quanto hanno incassato. Il governo ha poi esentato dal bollo nel 2027 auto e moto fino a 80 kW di proprietà di privati, circa il 30% dei mezzi, compensando le regioni con 2,3 miliardi che, secondo la Conferenza delle regioni, potrebbero non bastare.\n\nInfine dal 2027 sparisce il Fondo nazionale trasporti, circa 5,3 miliardi l'anno per autobus e treni locali, sostituito da una quota dell'IRPEF: Emilia-Romagna, Campania, Puglia e Toscana hanno già fatto ricorso alla Corte costituzionale.",
+          "perche": "Perché conta: dalle regioni dipendono ospedali, trasporto locale e bollo auto; meno risorse possono voler dire tasse regionali più alte, servizi ridotti o nuovi tagli, soprattutto nelle regioni con i conti della sanità in rosso.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/20/governo-legge-bilancio-meno-soldi-regioni/?homepagePosition=4.1"
+            }
+          ],
+          "parole": [
+            "manovra",
+            "regioni",
+            "idroelettrico",
+            "sanità",
+            "bollo auto",
+            "trasporto pubblico",
+            "Corte costituzionale"
+          ]
+        },
+        {
+          "titolo": "Siccità a Panama, dal 27 dicembre le navi più grandi dovranno caricare meno merce per passare il Canale",
+          "testo": "L'Autorità del Canale di Panama ridurrà dal 27 dicembre il pescaggio massimo consentito nelle chiuse più grandi, quelle per le navi «neopanamax»: si passa da 15,24 a 14,94 metri. Il pescaggio è la profondità a cui una nave affonda nell'acqua, e un limite più basso significa che le navi devono viaggiare meno cariche. Alla fine della stagione secca il limite potrebbe scendere fino a 13,41 metri. L'amministratrice del Canale, Ilya Espino de Marotta, ha anche previsto che tra gennaio e febbraio 2027 i passaggi giornalieri possano calare da 34 a 32.\n\nIl motivo è la mancanza di pioggia. A novembre nel bacino del Canale sono caduti 75 millimetri d'acqua invece dei 415 di media, l'82% in meno: secondo l'ANSA è stato il novembre più secco da 77 anni. Dall'11 novembre i fiumi che alimentano il Canale non bastano più sia per la navigazione sia per l'acqua potabile di oltre metà della popolazione di Panama, e l'Autorità sta usando le riserve dei laghi. Il 18 dicembre il lago Gatún, il principale, era 63 centimetri sotto il livello di riferimento.\n\nL'istituto meteorologico di Panama prevede che El Niño, il riscaldamento periodico del Pacifico che quest'anno è particolarmente forte, continui nei primi mesi del 2027 e possa allungare la stagione secca. Il Canale funziona con chiuse che usano grandi quantità di acqua dolce a ogni passaggio, e per questo è molto sensibile alla siccità: limitazioni simili, nel 2023 e 2024, avevano creato lunghe code di navi e aumentato i costi delle spedizioni.",
+          "perche": "Perché conta: dal Canale di Panama passa una parte importante del commercio mondiale tra Asia, Americhe ed Europa; meno carico e meno passaggi possono voler dire ritardi e trasporti più cari, che finiscono nei prezzi delle merci.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/siccita-il-canale-di-panama-riduce-il-pescaggio-massimo-delle-navi_af1818e6-0d94-4a6f-a7fa-3b0abbbf12f5.html"
+            }
+          ],
+          "parole": [
+            "Canale di Panama",
+            "siccità",
+            "El Niño",
+            "commercio",
+            "trasporti marittimi",
+            "Gatún"
+          ]
+        },
+        {
+          "titolo": "Natale, il Codacons stima 17,3 miliardi di spesa: meno regali, ma viaggi e cenoni costano di più",
+          "testo": "Secondo una stima dell'associazione di consumatori Codacons, tra la vigilia di Natale e Santo Stefano gli italiani spenderanno circa 17,3 miliardi di euro, in media 645 euro a famiglia. La stima è dell'associazione e l'ANSA non riporta come sia stata calcolata.\n\nLa voce più grande sono i regali, con 9,2 miliardi, ma in calo del 4% rispetto al 2025: secondo il Codacons pesano i bilanci familiari più stretti e il fatto che molti abbiano comprato in anticipo durante gli sconti del Black Friday. Per cibo e bevande di cenone, pranzo di Natale e Santo Stefano la spesa stimata è di 3,2 miliardi, 100 milioni in più dell'anno scorso, per effetto dei rincari nei negozi che l'associazione collega anche alla guerra in Medio Oriente. Al ristorante andranno circa 470 milioni, con più di 5 milioni di italiani che mangeranno fuori a Natale.\n\nLa voce che cresce di più sono i viaggi: 4,5 miliardi, il 12,5% in più, per l'aumento dei prezzi di trasporti, carburanti e servizi turistici. Il Codacons sottolinea il paradosso di una spesa per i regali in calo mentre il costo complessivo delle feste sale.\n\nSul fronte dei carburanti, intanto, i prezzi continuano a scendere un po': secondo i dati del ministero delle Imprese, domenica il prezzo medio al self era di 1,868 euro al litro per la benzina e 2,129 per il gasolio, che restano comunque livelli alti; in autostrada 1,911 e 2,165.",
+          "perche": "Perché conta: le stime mostrano famiglie che risparmiano sui regali ma pagano di più per spostarsi e mangiare, segno che l'inflazione continua a pesare sui bilanci anche durante le feste.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/20/codacons-per-natale-spesa-da-173-miliardi-di-euro_77afff51-af1b-4497-b6c8-da81a085e261.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_motori/notizie/mondo_motori/2026/12/20/mimit-cala-ancora-prezzo-medio-self-benzina-a-1868-euro-gasolio_a8de3be4-2b17-4209-ac49-ef94be41c48c.html"
+            }
+          ],
+          "parole": [
+            "Natale",
+            "Codacons",
+            "consumi",
+            "regali",
+            "viaggi",
+            "carburanti",
+            "prezzi"
+          ]
+        }
+      ]
+    },
+    "tech": {
+      "articoli": [
+        {
+          "titolo": "L'Iran vieta il videogioco GTA 6: troppa violenza e scene di nudo",
+          "testo": "L'Iran ha vietato Grand Theft Auto 6, il nuovo capitolo di una delle serie di videogiochi più vendute di sempre. La decisione è del comitato che individua i contenuti illeciti all'interno della Fondazione iraniana per i videogiochi, l'ente pubblico che controlla il settore. L'ha annunciata domenica il vicedirettore responsabile della vigilanza, Reza Ahmadi, sul sito della fondazione: il comitato ha proibito l'uscita e la diffusione del gioco sia online sia nei negozi.\n\nAhmadi ha spiegato che la decisione è stata presa dopo le verifiche del caso e tenendo conto della natura dei contenuti; secondo l'ANSA, i motivi sono le scene di violenza e di nudo. GTA è una serie in cui il giocatore interpreta criminali in grandi città immaginarie ispirate a quelle americane, ed è da sempre al centro di polemiche per la violenza e i temi trattati.\n\nIn Iran film, libri, musica e videogiochi devono passare il controllo delle autorità prima di poter essere venduti, e diversi prodotti occidentali vengono vietati o modificati per ragioni morali o politiche. L'ANSA non indica la data di uscita del gioco, né se altri Paesi abbiano preso decisioni simili, né se in passato lo stesso ente avesse già vietato altri capitoli della serie.",
+          "perche": "Perché conta: il caso mostra quanto lo Stato iraniano controlli ancora la cultura e l'intrattenimento, anche in un momento di guerra e di forte tensione interna.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/violenza-e-scene-di-nudo-liran-vieta-gta-6_48196486-901a-40c6-b569-e73d52a03475.html"
+            }
+          ],
+          "parole": [
+            "Iran",
+            "GTA 6",
+            "Grand Theft Auto",
+            "videogiochi",
+            "censura"
+          ]
+        },
+        {
+          "titolo": "Giocattoli con l'intelligenza artificiale e auguri falsi: i consigli del Garante della privacy per Natale",
+          "testo": "Il Garante per la protezione dei dati personali ha diffuso una serie di raccomandazioni per le feste, dedicate soprattutto ai regali tecnologici. Al centro ci sono i giocattoli «intelligenti» e con intelligenza artificiale (bambole, peluche, robot, giochi educativi) e i baby monitor: oggetti che possono registrare la voce, scattare foto, girare video e collegarsi a Internet e ai social. Secondo una stima della società Mordor Intelligence citata dall'ANSA, il mercato mondiale dei giocattoli interattivi vale quest'anno circa 24 miliardi di dollari.\n\nPer questi giochi il Garante consiglia di fornire solo le informazioni strettamente necessarie, spegnere la localizzazione, usare password complesse e scollegarli da Internet quando non servono, oltre a seguire i bambini mentre li usano e, se possibile, limitarne il tempo.\n\nLe altre raccomandazioni riguardano le truffe tipiche delle feste: buoni regalo e auguri virtuali via email, social o chat, false notifiche di spedizione e app per promozioni, che possono nascondere virus o tentativi di rubare dati e password. Il consiglio è non cliccare d'istinto, diffidare di messaggi strani anche quando sembrano arrivare da conoscenti e di sconti troppo convenienti, usare carte prepagate e attivare gli avvisi sui pagamenti. In viaggio è meglio non accedere a conti e servizi protetti da password usando il Wi-Fi pubblico di bar e hotel, e sui social conviene non far sapere per quanto tempo si starà lontani da casa.\n\nIl tema è concreto: secondo l'Osservatorio Cyber di Crif, l'Italia è terza al mondo per numero di account rubati con programmi malevoli e sesta per indirizzi email compromessi.",
+          "perche": "Perché conta: i regali connessi a Internet entrano nelle case e nelle camerette dei bambini; poche precauzioni semplici riducono molto il rischio che voci, immagini e dati finiscano in mani sbagliate.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/20/ansagiocattoli-con-lia-gift-card-e-auguri-virtuali-a-natale-occhio-alla_98904c37-ac28-477d-8b14-ccfda6e26483.html"
+            }
+          ],
+          "parole": [
+            "Garante privacy",
+            "giocattoli intelligenti",
+            "intelligenza artificiale",
+            "truffe online",
+            "Natale",
+            "bambini"
+          ]
+        }
+      ]
+    },
+    "clima": {
+      "articoli": [
+        {
+          "titolo": "Texas, le industrie del petrolio e del gas dichiarano molte meno emissioni fuori dalle regole: è il primo calo in dieci anni",
+          "testo": "In Texas le aziende del petrolio, del gas e della chimica hanno segnalato molte meno emissioni inquinanti «non autorizzate», cioè quelle dovute a guasti o malfunzionamenti degli impianti, fuori dai limiti dei loro permessi. Lo dice un rapporto dell'associazione ambientalista Environment Texas, raccontato da Inside Climate News: nell'ultimo anno fiscale i casi segnalati all'agenzia ambientale dello Stato sono stati quasi 1.800, meno della metà dei 3.400 del 2015. È il primo calo da quando l'associazione segue questi dati, circa dieci anni.\n\nPiù della metà delle segnalazioni recenti arriva dai pozzi del bacino Permiano, nell'ovest del Texas, e circa il 30% dalle raffinerie, dagli impianti chimici e dai terminal di esportazione della costa del Golfo. Il caso più grave è l'avvio di un nuovo impianto di gas liquefatto della società Cheniere a Corpus Christi, durato un anno, con circa 10 milioni di libbre di inquinanti (circa 4.500 tonnellate), soprattutto monossido di carbonio e ossidi di azoto.\n\nIl direttore di Environment Texas, Luke Metzger, attribuisce il miglioramento alle cause intentate dai cittadini, alla pressione pubblica e a controlli statali più attenti: diverse cause contro grandi impianti, come quelli di Shell e ExxonMobil, si sono chiuse con accordi che imponevano lavori di ammodernamento. Altri sono più cauti: un ex ispettore dell'agenzia ambientale sostiene che molti impianti hanno ancora bisogno di manutenzione, e un'attivista che filma da anni le emissioni dice che nessuna di quelle che ha ripreso è mai stata dichiarata.\n\nIl rapporto ricorda che il calo non significa che l'inquinamento complessivo scenda: le aziende continuano a emettere grandi quantità di sostanze entro i loro permessi. Inoltre queste segnalazioni non comprendono il metano, il principale componente del gas naturale, che non è regolato e in vent'anni riscalda il clima circa 86 volte più dell'anidride carbonica.",
+          "perche": "Perché conta: il Texas è il cuore dell'industria petrolifera americana; il dato mostra che cause e controlli possono ridurre i guasti più inquinanti, ma anche quanto resti fuori dai conti, a partire dal metano.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/"
+            }
+          ],
+          "parole": [
+            "Texas",
+            "inquinamento",
+            "petrolio e gas",
+            "metano",
+            "Environment Texas",
+            "Stati Uniti"
+          ]
+        }
+      ]
+    }
+  }
+}
