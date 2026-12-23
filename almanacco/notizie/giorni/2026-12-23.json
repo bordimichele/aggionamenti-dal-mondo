@@ -1,0 +1,445 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-23",
+  "aggiornamenti": [
+    "07:21"
+  ],
+  "sezioni": {
+    "italia": {
+      "articoli": [
+        {
+          "titolo": "Manovra, la Camera la approva con 210 sì e 139 no: ora tocca al Senato, che deve chiudere entro il 31 dicembre",
+          "testo": "Martedì sera la Camera ha approvato la legge di bilancio per il 2027 con 210 voti favorevoli e 139 contrari. Il giorno prima il governo aveva ottenuto la fiducia sull'articolo 1, la parte più grande della manovra (891 commi di misure fiscali, economiche e di spesa), con 216 sì, 134 no e quattro astenuti: la fiducia ha impedito altre modifiche. Il testo passa adesso al Senato, che deve approvarlo entro il 31 dicembre per evitare l'esercizio provvisorio.\n\nIl Post osserva che il testo uscito dalla Camera è molto diverso da quello presentato dal governo a fine ottobre: su diverse misure contestate l'esecutivo ha fatto marcia indietro, altre le ha riscritte e ne ha aggiunte di nuove. Il ministro dell'Economia Giancarlo Giorgetti, a chi gli chiedeva se fosse soddisfatto, ha risposto con una battuta: le leggi di bilancio di oggi sono come l'arte contemporanea, apprezzate dagli esperti e difficili da capire per tutti gli altri.\n\nNella giornata la Camera ha votato anche gli ordini del giorno. È passato quello di Fratelli d'Italia sulla norma che obbliga ad accreditare lo stipendio su un conto non cointestato: il governo si impegna a valutare un'interpretazione che permetta anche il conto congiunto, senza perdere lo scopo della norma contro la violenza economica. Le opposizioni hanno attaccato i milioni assegnati con gli ordini del giorno a fondazioni e associazioni dei territori dei deputati di maggioranza: Avs ha chiesto di ritirarli, il M5s ha parlato di «mancette», Azione ha segnalato errori nei testi e il Pd di una «legge mancia». Su un ordine del giorno sull'energia idroelettrica 22 deputati della Lega non hanno partecipato al voto.",
+          "perche": "Perché conta: la manovra decide tasse, pensioni e spese per tutto il 2027; con il voto della Camera manca solo il sì del Senato, atteso entro fine anno.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_ead39e19-ac11-431c-94bf-13899e5fce50.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/manovra-ok-allordine-del-giorno-di-fdi-per-modificare-la-norma-su-conti-correnti_9a425946-2477-443a-9d44-2f16347a45b5.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/22/approvazione-camera-legge-di-bilancio-2027/"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/22/giorgetti-leggi-bilancio-arte-contemporanea/"
+            }
+          ],
+          "parole": [
+            "manovra",
+            "legge di bilancio",
+            "Camera",
+            "Senato",
+            "Giorgetti",
+            "ordini del giorno"
+          ]
+        },
+        {
+          "titolo": "Il centrosinistra trova l'accordo sul programma per le elezioni del 2027: tassa sui grandi patrimoni e una formula vaga sull'Ucraina",
+          "testo": "Nella tarda serata di lunedì i partiti del centrosinistra, il cosiddetto «campo largo», hanno raggiunto un accordo sul programma comune per le elezioni politiche del 2027. Ci sono arrivati dopo settimane di discussioni, interrotte più volte soprattutto sull'Ucraina: il Pd proponeva formule che prevedevano l'invio di armi, il Movimento 5 Stelle non accettava compromessi che lo lasciassero intendere.\n\nIl passaggio sull'Ucraina alla fine non parla di armi. Dice che il sostegno al popolo ucraino e l'impegno per una pace negoziata vanno tenuti insieme, che gli aiuti devono andare alla popolazione civile e alla ricostruzione delle infrastrutture energetiche, e che servono garanzie di sicurezza contro nuove aggressioni; all'Europa viene dato un ruolo di mediazione. Secondo Il Post la formula si presta a due letture opposte e la questione resta di fatto rinviata alle primarie: se vincerà Elly Schlein la coalizione potrà dire che consente l'invio di armi, se vincerà Giuseppe Conte potrà dire il contrario.\n\nSul fisco il programma prevede un contributo dell'1,5% sui patrimoni netti sopra i 30 milioni di euro e del 2% sopra i 100 milioni: una soglia molto più alta dei 5,4 milioni che proponeva Alleanza Verdi e Sinistra. C'è anche una tassa sui profitti finanziari superiori a 2,5 milioni di euro l'anno per banche e fondi di investimento. Il candidato premier non è ancora stato scelto: lo decideranno appunto le primarie.",
+          "perche": "Perché conta: è la prima piattaforma comune delle opposizioni in vista del voto del 2027; il nodo dell'Ucraina e la scelta del leader restano aperti fino alle primarie.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/22/campo-largo-accordo-programma-elezioni-politiche-2027/?homepagePosition=0"
+            }
+          ],
+          "parole": [
+            "campo largo",
+            "centrosinistra",
+            "elezioni 2027",
+            "Schlein",
+            "Conte",
+            "primarie",
+            "patrimoniale"
+          ]
+        },
+        {
+          "titolo": "Naufragio di Cutro, in appello la pena dei due presunti scafisti scende a quattro anni: sono stati scarcerati",
+          "testo": "La Corte d'appello di Catanzaro ha ridotto a quattro anni la condanna dei due presunti scafisti del naufragio di Cutro, due cittadini pakistani di 24 e 28 anni. In primo grado erano stati condannati a 11 e 16 anni. Dopo la nuova sentenza sono stati scarcerati.\n\nIn appello i due sono stati ritenuti colpevoli solo di favoreggiamento dell'immigrazione clandestina, mentre sono stati assolti dall'accusa di aver causato la morte delle persone come conseguenza di quel reato. Già in primo grado erano stati assolti dall'accusa di naufragio colposo.\n\nIl naufragio avvenne nel febbraio del 2023 davanti alla costa di Cutro, in Calabria: morirono almeno 94 persone, tra cui 35 minori. Il Post ricorda che, come accade a molti altri migranti, i due erano stati condannati partendo dall'idea che chi guida le barche faccia parte delle organizzazioni dei trafficanti; spesso invece chi sta al timone è a sua volta un migrante.\n\nLa sentenza arriva in giorni in cui il tema dei naufragi è di nuovo al centro del dibattito, dopo la strage di Lampedusa e le indagini sugli avvistamenti di Frontex.",
+          "perche": "Perché conta: Cutro è uno dei naufragi più gravi degli ultimi anni in Italia; la sentenza riapre la discussione su chi siano davvero i responsabili di queste stragi.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/22/processo-naufragio-cutro-ridotta-pena-scafisti/?bitPosition=2"
+            }
+          ],
+          "parole": [
+            "Cutro",
+            "naufragio",
+            "scafisti",
+            "Corte d'appello di Catanzaro",
+            "migranti",
+            "Calabria"
+          ]
+        },
+        {
+          "titolo": "Fine vita, il governo porta davanti alla Corte costituzionale la legge dell'Umbria sul suicidio assistito",
+          "testo": "Il Consiglio dei ministri di martedì ha deciso di impugnare davanti alla Corte costituzionale la legge regionale dell'Umbria numero 14 del 29 ottobre 2026. La legge regola l'assistenza del servizio sanitario regionale alle persone che chiedono la morte volontaria medicalmente assistita, cioè la possibilità di assumere da sole un farmaco letale. La proposta di impugnarla è venuta dal ministro per gli Affari regionali Roberto Calderoli.\n\nSecondo il comunicato di Palazzo Chigi, la legge violerebbe diversi articoli della Costituzione: il 2, il 3, il 32, il 97 e il 117. Il governo non ha spiegato nel dettaglio le sue ragioni; l'articolo 117 è quello che divide le materie tra Stato e regioni.\n\nIn Italia manca ancora una legge nazionale sul fine vita. Dopo le sentenze della Corte costituzionale che in alcuni casi permettono il suicidio assistito, alcune regioni hanno provato a stabilire regole e tempi per le richieste. Nei mesi scorsi la presidente dell'Umbria Stefania Proietti aveva chiesto più volte al governo e al Parlamento una legge nazionale per non lasciare vuoti. Ora sarà la Corte costituzionale a stabilire se la regione poteva legiferare su questo tema.\n\nNella stessa riunione il governo ha approvato anche il decreto Milleproroghe, che rinvia diverse scadenze, e la nota di variazioni al bilancio necessaria per la manovra.",
+          "perche": "Perché conta: la decisione della Corte stabilirà se le regioni possono dare regole proprie al suicidio assistito finché il Parlamento non approva una legge nazionale.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/cdm-il-governo-impugna-la-legge-dellumbria-sul-fine-vita_bee2b1e1-06a5-4115-9886-1381ab445e15.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/via-libera-del-consiglio-dei-ministri-al-decreto-milleproroghe_81a03c3a-43ef-478c-a666-ec96da27850d.html"
+            }
+          ],
+          "parole": [
+            "fine vita",
+            "suicidio assistito",
+            "Umbria",
+            "Corte costituzionale",
+            "Calderoli",
+            "Consiglio dei ministri"
+          ]
+        },
+        {
+          "titolo": "Roma, continuano le esplosioni di bombe carta nei quartieri orientali: circa sessanta dall'inizio dell'anno",
+          "testo": "A Roma continuano a scoppiare bombe carta, ordigni rudimentali e facili da costruire. Dall'inizio di ottobre ne sono esplose 38 e dall'inizio dell'anno circa sessanta; solo negli ultimi giorni tre. Quasi tutte sono state messe di notte davanti a negozi e locali o negli ingressi dei palazzi, nei quartieri orientali e sud-orientali della città: Alessandrino, Torre Maura, Tor Bella Monaca, Centocelle, Cinecittà, San Basilio, Quarticciolo, Tufello e altri. Finora i feriti sono stati due, ma i danni e la paura tra i residenti sono molti.\n\nGli ultimi episodi: nella notte tra il 18 e il 19 dicembre una bomba davanti a un kebab in via di Tor Sapienza e un'altra davanti a un negozio di abbigliamento a Centocelle; tra il 20 e il 21 dicembre un'esplosione nell'androne di un palazzo in via Delia, a La Rustica, dove secondo gli investigatori vive il fratello di un uomo condannato a vent'anni per droga ed estorsione. Sono stati danneggiati muri, porte, vetri e auto.\n\nChi indaga pensa che gli episodi siano collegati e legati a regolamenti di conti tra bande che si contendono lo spaccio nella zona. Le esplosioni sarebbero aumentate dopo il 21 novembre, quando Michele Senese, capo dell'omonimo clan di camorra, in carcere dal 2013, è stato trasferito al «carcere duro» del 41-bis perché si temeva che continuasse a dirigere i traffici. Le inchieste dell'antimafia hanno indebolito il clan, e il vuoto di potere potrebbe aver scatenato la lotta per il controllo del territorio.",
+          "perche": "Perché conta: è un segnale della guerra tra gruppi criminali per lo spaccio a Roma, che sta colpendo negozi e condomini in interi quartieri.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/22/bombe-carta-roma-est-criminallita-organizzata-senese/?homepagePosition=4"
+            }
+          ],
+          "parole": [
+            "Roma",
+            "bombe carta",
+            "criminalità organizzata",
+            "Senese",
+            "spaccio",
+            "periferia est"
+          ]
+        }
+      ]
+    },
+    "mondo": {
+      "articoli": [
+        {
+          "titolo": "Ucraina, ultime ore di guerra prima della tregua di Natale: la Russia dice di aver abbattuto 852 droni, sei morti a Zaporizhzhia",
+          "testo": "Nella notte tra il 22 e il 23 dicembre il ministero della Difesa russo ha detto di aver intercettato e distrutto 852 droni ucraini diretti verso una ventina di regioni della Russia e verso la Crimea. È un numero molto alto, che non è stato possibile verificare in modo indipendente, e Mosca non ha dato notizie di danni o vittime. L'annuncio è arrivato poche ore prima dell'inizio della tregua di Natale.\n\nAnche la Russia ha continuato ad attaccare fino all'ultimo. Lunedì il servizio ucraino per le emergenze ha riferito di sei morti e nove feriti, tra cui un bambino, in bombardamenti russi su Zaporizhzhia durati quasi tre ore; in serata il sindaco di Kiev ha detto che la capitale era sotto attacco di missili balistici.\n\nLa tregua per il Natale cattolico è prevista per il 24 e il 25 dicembre. L'aveva chiesta il presidente americano Donald Trump in una telefonata con Vladimir Putin, e la Russia l'aveva accettata; Mosca ha confermato anche altre due pause, per Capodanno (31 dicembre e 1° gennaio) e per il Natale ortodosso (6 e 7 gennaio). Non sono state rese note regole su come verrà controllato il rispetto del cessate il fuoco. Il Papa ha detto di sperare che la tregua apra la strada a un cessate il fuoco definitivo.",
+          "perche": "Perché conta: è una pausa concordata nei combattimenti; se reggerà, potrebbe aiutare ad avviare un negoziato vero.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/mosca-abbattuti-852-droni-ucraini-prima-della-tregua-di-natale-2_f21bdba8-d85a-47fa-981d-0e113f92a044.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/kiev-sei-morti-in-attacchi-russi-su-zaporizhzhia_a02c86d1-308e-458c-ab24-7f06a2367a5e.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/mosca-tregua-anche-per-il-natale-cattolico-come-chiesto-da-trump_e7953fe9-0ef0-49bb-ba62-8b8d621dc105.html"
+            }
+          ],
+          "parole": [
+            "Ucraina",
+            "Russia",
+            "tregua di Natale",
+            "droni",
+            "Zaporizhzhia",
+            "Trump",
+            "Putin"
+          ]
+        },
+        {
+          "titolo": "Trump riceve il nuovo premier israeliano Eisenkot a Mar-a-Lago: «Nessun piano immediato per l'Iran», ma sostegno a Israele se Hamas non si disarma",
+          "testo": "Martedì il presidente americano Donald Trump ha incontrato per la prima volta il nuovo primo ministro israeliano Gadi Eisenkot nella sua residenza di Mar-a-Lago, in Florida. Secondo l'ANSA è stato soprattutto un incontro di complimenti reciproci, che ha confermato l'alleanza tra i due Paesi senza risultati concreti.\n\nSulla guerra con l'Iran, il tema più delicato, Trump ha detto che non c'è «nessun piano immediato» e che si vedrà cosa succederà, aggiungendo che Teheran «se la sta cavando molto male». Eisenkot vuole concordare con Washington ogni eventuale iniziativa militare, senza azioni decise da solo da Israele: una differenza importante rispetto al suo predecessore Benjamin Netanyahu. Trump ha minimizzato i piani di Netanyahu, dicendo di non credere che avrebbe attaccato l'Iran senza gli Stati Uniti. Poche ore prima, in un'intervista ad Axios, aveva accusato Netanyahu di cercare di sabotare il nuovo governo.\n\nSu Gaza, Trump ha detto che sosterrebbe un intervento israeliano contro Hamas se il gruppo non si disarmerà entro tre mesi, il termine indicato dal ministro della Difesa israeliano, ma che la decisione spetta a Eisenkot. Resta aperto il nodo degli aiuti militari americani, 3,8 miliardi di dollari l'anno con un accordo che scade nel 2028: Eisenkot vuole garantirli, mentre Trump ha ricordato che una sospensione era stata concordata un anno fa con Netanyahu. Intanto al Congresso, dove i democratici stanno per prendere la maggioranza, il senatore Jack Reed ha convocato per il 12 gennaio il segretario alla Difesa Pete Hegseth perché spieghi come è stata condotta la guerra con l'Iran e come potrà finire.",
+          "perche": "Perché conta: il rapporto tra Stati Uniti e il nuovo governo israeliano decide molto del futuro della guerra con l'Iran e della situazione a Gaza, con effetti sull'energia e sulla sicurezza anche in Europa.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-nessun-piano-immediato-per-liran_8301934b-7474-4f34-adf1-7d593891bbc6.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_1f51edc9-70b2-486e-ae60-917d624c4b81.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/mondo/2026/12/22/hegseth-convocato-dalla-commissione-difesa-del-senato-per-testimoniare-sulliran-_34b94f3b-ad19-4003-8b72-08aee5bcea9b.html"
+            }
+          ],
+          "parole": [
+            "Trump",
+            "Eisenkot",
+            "Israele",
+            "Iran",
+            "Hamas",
+            "Gaza",
+            "Hegseth"
+          ]
+        },
+        {
+          "titolo": "È morto Clint Eastwood: aveva 96 anni, dai western di Sergio Leone a quattro premi Oscar",
+          "testo": "Clint Eastwood è morto a 96 anni nella sua casa di Carmel, in California, la cittadina di cui era stato anche sindaco. La notizia è stata data dal New York Times e ripresa dall'ANSA nella notte; non è stata comunicata la causa della morte. La casa di produzione Warner Bros., con cui aveva lavorato per decenni, ha detto che i suoi studi «non saranno più gli stessi».\n\nLa sua carriera è durata più di settant'anni. Cominciò con la serie televisiva western Rawhide e diventò famoso in tutto il mondo con i film di Sergio Leone, come Per un pugno di dollari e Il buono, il brutto, il cattivo. Poi fu l'ispettore Harry Callahan, il poliziotto di San Francisco che non rispetta le regole, nella serie dell'Ispettore Callaghan.\n\nCome regista ha firmato film molto premiati come Gli spietati, Mystic River, Million Dollar Baby e Gran Torino. Ha vinto quattro Oscar, come regista e come produttore, per Gli spietati e Million Dollar Baby. Il suo ultimo film da regista è stato Giurato numero 2, del 2024; l'ultimo da protagonista Cry Macho, del 2021. Lascia otto figli.\n\nIn politica si definiva un repubblicano libertario, favorevole a uno Stato leggero e alle libertà individuali. Nel 2012 alla convention repubblicana parlò a una sedia vuota come se ci fosse seduto Barack Obama; nel 2016 criticò i toni della campagna di Donald Trump.",
+          "perche": "Perché conta: se ne va uno degli ultimi grandi nomi della Hollywood classica, legato anche al cinema italiano attraverso i western di Sergio Leone.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/clint-eastwood-e-morto-a-96-anni_7b381c6c-d5de-4d34-9902-e675901f4e8d.html"
+            }
+          ],
+          "parole": [
+            "Clint Eastwood",
+            "cinema",
+            "Hollywood",
+            "Sergio Leone",
+            "Oscar"
+          ]
+        },
+        {
+          "titolo": "Morte di Maradona, condannato lo staff medico: dieci anni al neurochirurgo Luque",
+          "testo": "Il tribunale di San Isidro, in Argentina, ha condannato all'unanimità i medici e i sanitari che seguivano Diego Armando Maradona nelle ultime settimane di vita. La pena più alta, dieci anni, è per il neurochirurgo Leopoldo Luque, il principale imputato; la psichiatra Agustina Cosachov ha avuto nove anni e Nancy Forlini, coordinatrice per l'assicurazione sanitaria Swiss Medical, otto. In tutto, secondo l'ANSA, le condanne sono sei. Il processo è durato più di sei mesi.\n\nL'accusa riconosciuta è omicidio con «dolo eventuale»: i giudici ritengono che i sanitari, pur senza volere la morte del campione, ne abbiano accettato il rischio, in alcuni casi non facendo quello che dovevano. Il pubblico ministero Patricio Ferrari aveva descritto le cure in casa come segnate dalla crudeltà.\n\nMaradona morì il 25 novembre 2020, a 60 anni, in una casa a Tigre dove era stato portato dopo un'operazione alla testa. L'autopsia indicò un edema polmonare causato da insufficienza cardiaca.\n\nLa figlia Dalma ha detto che finalmente è stata fatta giustizia; Diego Maradona junior ha parlato di un atto di giustizia ma ha chiesto di risalire anche a chi stava dietro. L'avvocato della famiglia ha chiesto di indagare sull'ex manager Matías Morla e sull'avvocato Víctor Stinfale, che le figlie accusano di aver isolato il padre e contro cui hanno già fatto causa.",
+          "perche": "Perché conta: è una sentenza molto attesa in Argentina e a Napoli, dove Maradona è un mito, e riconosce responsabilità gravi nelle cure ricevute.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/hanno-ucciso-diego-condannato-lo-staff-medico-di-maradona-_692e010f-59be-4051-92ae-fccfb610911d.html"
+            }
+          ],
+          "parole": [
+            "Maradona",
+            "Argentina",
+            "Luque",
+            "processo",
+            "San Isidro"
+          ]
+        },
+        {
+          "titolo": "Germania, Merz dice no alla commissione per valutare il divieto dell'AfD voluta dai Länder: proteste anche nella sua coalizione",
+          "testo": "Il cancelliere tedesco Friedrich Merz ha respinto il gruppo di lavoro che il Bundesrat, la camera che rappresenta i Länder, aveva approvato venerdì per valutare se chiedere di vietare il partito di estrema destra Alternative für Deutschland. In un'intervista al podcast «Machtwechsel» ha detto che una commissione del genere non si farà, e che non può funzionare il ragionamento per cui l'AfD andrebbe vietata perché sta diventando troppo grande per gli altri partiti. Ha ribadito comunque di essere nettamente contrario alle sue idee.\n\nLa decisione ha provocato molte reazioni. Le opposizioni accusano Merz di irresponsabilità. Per i socialdemocratici dell'SPD, alleati di governo, Manuela Schwesig ha detto che proteggere l'ordine democratico è una responsabilità comune e che il governo dovrebbe prendere sul serio la richiesta di dodici Länder, cercando una strada condivisa. Irritazione anche dentro la CDU, il partito di Merz, in particolare tra i presidenti regionali Hendrik Wüst e Daniel Günther.\n\nI giornali sono stati duri: lo Spiegel ha scritto che la mancanza di professionalità di Merz rafforza l'AfD, la Süddeutsche Zeitung che il cancelliere mostra come si tratta male una coalizione. Il rifiuto rischia di aprire uno scontro tra governo federale e Länder.",
+          "perche": "Perché conta: l'AfD è uno dei partiti più forti in Germania; come la affronta il governo tedesco pesa sulla stabilità del più grande Paese dell'Unione europea.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://ansa.it/sito/notizie/mondo/2026/12/22/merz-respinge-la-commissione-di-verifica-del-senato-per-il-veto-su-afd_f5f86f89-5b5a-4bfb-a526-04c0e4a90758.html"
+            }
+          ],
+          "parole": [
+            "Germania",
+            "Merz",
+            "AfD",
+            "Bundesrat",
+            "SPD",
+            "estrema destra"
+          ]
+        }
+      ]
+    },
+    "economia": {
+      "articoli": [
+        {
+          "titolo": "Bollette, a novembre i prezzi di luce e gas sul mercato interno salgono del 50% in un anno",
+          "testo": "Secondo l'Istat, a novembre i prezzi della fornitura di energia elettrica e gas sul mercato interno sono cresciuti del 50,3% rispetto a un anno prima. A ottobre l'aumento era del 47,9%, e solo nell'ultimo mese i prezzi sono saliti del 4,2%. L'istituto di statistica parla di una crescita «molto sostenuta e in ulteriore accelerazione».\n\nIl dato fa parte della rilevazione sui prezzi alla produzione dell'industria, cioè quanto costano i prodotti quando escono dalle fabbriche, prima di arrivare nei negozi. Nel complesso questi prezzi sono cresciuti del 15,2% in un anno, un po' meno del 16% di ottobre; su base mensile l'aumento è stato dello 0,3%.\n\nI prezzi alla produzione sono importanti perché di solito anticipano quello che pagheranno famiglie e imprese: quando l'energia costa di più alle aziende, prima o poi i rincari si trasferiscono sui prodotti finali. Il dato arriva pochi giorni dopo che Confindustria ha descritto un'economia italiana quasi ferma, frenata proprio dall'energia cara e dai tassi in aumento, e in un anno segnato dalla guerra con l'Iran e dalle sue conseguenze sui mercati del gas e del petrolio.",
+          "perche": "Perché conta: l'aumento dei costi dell'energia per le imprese rischia di tradursi nei prossimi mesi in prezzi più alti per tutti e in meno crescita.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/istat-fornitura-energia-e-gas-rincara-ancora-a-novembre-503-annuo_ff6e7d35-802e-408b-9f13-2c116437ce41.html"
+            }
+          ],
+          "parole": [
+            "Istat",
+            "energia",
+            "gas",
+            "bollette",
+            "prezzi alla produzione",
+            "inflazione"
+          ]
+        },
+        {
+          "titolo": "La Libia sta finendo i dollari: dinaro svalutato, inflazione oltre il 21% e stipendi pubblici in ritardo",
+          "testo": "La Libia sta attraversando una grave crisi economica e rischia di non avere più abbastanza dollari per pagare le importazioni di cibo, medicine e beni essenziali. Il paese vive quasi solo del petrolio ed è diviso dal 2020 tra due governi rivali, uno a ovest e uno a est, quest'ultimo legato alla famiglia del generale Khalifa Haftar.\n\nIl colpo più recente è venuto dagli Stati Uniti: la Federal Reserve, che custodisce circa due terzi delle riserve in valuta estera della Libia, ha bloccato i trasferimenti verso la banca centrale libica. È successo dopo che a inizio novembre il parlamento di Bengasi, nell'est, ha nominato un nuovo governatore, Fawzi Abu Khazam: Washington teme per l'indipendenza della banca centrale, una delle poche istituzioni ancora unitarie.\n\nI numeri sono pesanti. Un dollaro costa ora quasi 12 dinari contro i 9 di ottobre, e al mercato nero l'80% in più del cambio ufficiale. L'inflazione ha superato il 21% a novembre secondo il Fondo monetario internazionale, che prevede un deficit oltre il 25% del prodotto interno lordo. Stipendi, sussidi e trasferimenti assorbono l'85% della spesa dello Stato, che ha 2,3 milioni di dipendenti su circa 7,5 milioni di abitanti. Secondo l'ONU tra il 30 e il 50% del carburante importato viene rubato e contrabbandato.\n\nInsegnanti, medici e altri dipendenti pubblici protestano per stipendi bassi e in ritardo. La crisi colpisce anche i migranti che lavorano in Libia, e potrebbe spingere più persone a tentare la traversata verso l'Italia, anche se le cause delle partenze sono molte.",
+          "perche": "Perché conta: la Libia è vicina, è un fornitore di energia ed è il principale punto di partenza dei migranti verso l'Italia; la sua crisi ci riguarda direttamente.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/22/situazione-libia-economia/"
+            }
+          ],
+          "parole": [
+            "Libia",
+            "dinaro",
+            "Haftar",
+            "Federal Reserve",
+            "inflazione",
+            "migranti"
+          ]
+        },
+        {
+          "titolo": "Iran, di nuovo chiusi scuole e uffici pubblici per risparmiare gas: è la terza volta in un mese",
+          "testo": "Martedì l'Iran ha chiuso quasi tutte le attività pubbliche per risparmiare energia, soprattutto il gas usato per il riscaldamento. Sono rimaste chiuse le scuole, con lezioni online sospese tranne che all'università, e tutti gli uffici pubblici, esclusi polizia e forze di sicurezza; sono rimaste aperte solo alcune banche e i servizi essenziali. È la terza chiusura in un mese, dopo quelle del 9 e del 12 dicembre. Le aziende private non devono chiudere, ma subiscono interruzioni di corrente.\n\nSecondo la società elettrica pubblica Tavanir i blackout durano in media un paio d'ore ogni due giorni, ma per molte persone sono più frequenti e riguardano anche le case. Il governo ha abbassato le temperature massime del riscaldamento negli uffici e ha ridotto i sussidi per cibo e carburante.\n\nL'Iran ha le seconde riserve di gas naturale del mondo, ma impianti vecchi e poca capacità di lavorazione causano carenze da anni. La guerra con Israele e Stati Uniti ha peggiorato tutto: i bombardamenti hanno danneggiato infrastrutture e riserve di gas. L'embargo deciso dall'amministrazione Trump impedisce di esportare gran parte del petrolio, così mancano i soldi per importare gas o riparare gli impianti. L'inflazione è intorno al 100% e in due anni il rial ha perso circa tre quarti del suo valore rispetto al dollaro. Il segretario al Tesoro americano Scott Bessent ha dato la colpa al regime, che secondo lui ha messo per decenni il nucleare e le guerre per procura davanti a tutto.",
+          "perche": "Perché conta: la crisi energetica e l'inflazione mettono sotto pressione il governo iraniano mentre la guerra con Stati Uniti e Israele resta senza soluzione.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/22/iran-chiusure-energia/?homepagePosition=3"
+            }
+          ],
+          "parole": [
+            "Iran",
+            "energia",
+            "gas",
+            "blackout",
+            "sanzioni",
+            "inflazione"
+          ]
+        }
+      ]
+    },
+    "tech": {
+      "articoli": [
+        {
+          "titolo": "Anthropic: migliaia di agenti di intelligenza artificiale hanno trovato centinaia di ipotesi sulla biologia, 100 milioni di dollari per verificarle",
+          "testo": "Anthropic, l'azienda che sviluppa il modello di intelligenza artificiale Claude, ha fatto analizzare a migliaia di agenti autonomi basati su Claude i grandi archivi pubblici di dati su geni e proteine. Gli agenti hanno individuato centinaia di schemi insoliti, che l'azienda presenta come possibili scoperte da verificare. La notizia è stata data dalla rivista Nature e ripresa dall'ANSA. È un'estensione alla biologia di un'iniziativa simile fatta prima nella matematica.\n\nTra gli esempi ci sono sistemi naturali di modifica dei geni simili a CRISPR, che potrebbero essere adattati alla medicina; ipotesi su codici per costruire le proteine basati su gruppi di 6 o 18 lettere del DNA invece delle solite tre; e una famiglia di recettori dell'olfatto finora trascurata, che potrebbe aiutare a spiegare l'olfatto eccezionale degli squali.\n\nNessuna di queste ipotesi è ancora confermata. Anthropic mette a disposizione in tutto 100 milioni di dollari per verificarle o smentirle, e alcuni gruppi di ricerca ci stanno già lavorando con studi finanziati dall'azienda. Non tutti sono entusiasti: alcuni scienziati temono che l'azienda stia riempiendo il settore di piste di ricerca, lasciando ai laboratori il lavoro faticoso di separare le scoperte vere dai vicoli ciechi. La psicologa Molly Crockett, dell'Università di Princeton, osserva che la parte difficile della scienza non è avere idee, ma trasformarle in conoscenza.",
+          "perche": "Perché conta: è uno dei primi tentativi su larga scala di usare l'intelligenza artificiale per proporre scoperte scientifiche; si capirà solo con gli esperimenti quanto valgono davvero.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_scienza/notizie/nel_cuore_dell_innovazione/2026/12/22/dallia-di-anthropic-centinaia-di-ipotesi-sulla-biologia-100-milioni-per-testarle_2bce5dc2-219a-41d5-a40b-a4ca593d0683.html"
+            }
+          ],
+          "parole": [
+            "Anthropic",
+            "Claude",
+            "intelligenza artificiale",
+            "biologia",
+            "ricerca scientifica",
+            "Nature"
+          ]
+        },
+        {
+          "titolo": "Attacchi informatici con l'intelligenza artificiale, l'Agenzia per la cybersicurezza avverte: a Natale il rischio cresce",
+          "testo": "L'Agenzia per la cybersicurezza nazionale (ACN) ha rinnovato martedì l'allarme in vista delle feste: con uffici chiusi, meno personale e controlli più lenti, il periodo di Natale è favorevole a chi attacca i sistemi informatici. La novità che preoccupa di più è l'uso da parte dei criminali di sistemi di intelligenza artificiale «agentici», cioè programmi che agiscono da soli: possono mettere insieme più punti deboli, mappare una rete, entrarci, diffondersi e portare via dati nel giro di poche ore, più velocemente di quanto le persone riescano a reagire.\n\nAlle aziende e agli enti l'Agenzia consiglia di spegnere durante le feste i sistemi, le applicazioni e gli account non indispensabili, di installare subito gli aggiornamenti di sicurezza anche per i difetti meno gravi, di usare sistemi di accesso a più fattori resistenti al phishing, di avere sempre di turno persone competenti che possano intervenire e di controllare che i fornitori rispettino regole di sicurezza severe e che le copie di riserva funzionino.\n\nAi cittadini raccomanda attenzione a SMS, email e messaggi WhatsApp sospetti, anche quando sembrano arrivare da banche, corrieri, enti pubblici o conoscenti; di non aprire allegati inattesi; di diffidare di finte consegne, pagamenti e offerte per le vacanze; di non comunicare mai password, PIN e codici; e di verificare con un altro canale le richieste strane, anche se arrivano con immagini, video o messaggi vocali che sembrano autentici, perché potrebbero essere creati con l'intelligenza artificiale.",
+          "perche": "Perché conta: durante le feste aumentano truffe e attacchi; pochi accorgimenti semplici proteggono conti, dati e dispositivi.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/english/news/general_news/2026/12/22/cybersecurity-agency-says-risk-of-ai-powered-hacker-attacks-to-rise-over-christmas_254c67fd-7864-4da5-9b36-8b5c86c28b07.html"
+            }
+          ],
+          "parole": [
+            "cybersicurezza",
+            "ACN",
+            "truffe",
+            "phishing",
+            "intelligenza artificiale",
+            "Natale"
+          ]
+        },
+        {
+          "titolo": "Almawave presenta Velvet2, la nuova versione dell'intelligenza artificiale italiana addestrata sul supercomputer Leonardo",
+          "testo": "Almawave Labs, il laboratorio tecnologico del gruppo italiano Almaviva, ha presentato Velvet2, la nuova generazione della sua famiglia di modelli di intelligenza artificiale. L'azienda la definisce un'intelligenza artificiale «italiana e sovrana»: i modelli sono stati progettati da zero e addestrati in Italia sul supercalcolatore Leonardo, gestito dal consorzio Cineca a Bologna.\n\nI modelli mettono insieme capacità di capire testi, immagini e voce in formati compatti, pensati per funzionare sia nei grandi centri dati sia su dispositivi più piccoli. Il nome del modello presentato, Velvet2-12B-A2.7B, indica 12 miliardi di parametri, di cui circa 2,7 miliardi usati per ogni risposta: molto meno dei modelli più grandi americani e cinesi. L'azienda li propone come «mattoni» per costruire sistemi automatici per le imprese e la pubblica amministrazione, che possano girare sulle loro infrastrutture, in italiano, nel rispetto delle regole europee e con costi ed emissioni controllabili.\n\nValeria Sandei, responsabile dell'intelligenza artificiale del gruppo Almaviva e amministratrice delegata di Almawave Labs, ha detto che la corsa ad avere sempre più parametri non è l'unica strada: contano anche la qualità dei dati, il modo di addestrare i modelli e le scelte di progetto. Non sono stati comunicati prezzi, licenza o risultati nei test di confronto.",
+          "perche": "Perché conta: avere modelli di intelligenza artificiale sviluppati in Italia permette a enti pubblici e aziende di usarli senza mandare i propri dati a fornitori stranieri.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/22/almaviva-almawave-labs-lancia-velvet2-nuova-generazione-dellia-italiana_546faff6-bdc6-458c-b151-3f6025dc6f14.html"
+            }
+          ],
+          "parole": [
+            "Almawave",
+            "Almaviva",
+            "Velvet2",
+            "intelligenza artificiale",
+            "Leonardo",
+            "Cineca"
+          ]
+        }
+      ]
+    },
+    "clima": {
+      "articoli": [
+        {
+          "titolo": "Il 2027 sarà probabilmente l'anno più caldo mai misurato; il rapporto sull'Artico segnala il primo oceano «estremamente corrosivo»",
+          "testo": "Il servizio meteorologico britannico, il Met Office, prevede che il 2027 sarà l'anno più caldo mai registrato, per l'effetto di un El Niño molto forte che si somma al riscaldamento causato dall'uomo. La temperatura media globale del prossimo anno dovrebbe essere tra 1,58 e 1,82 gradi sopra i livelli preindustriali. Carbon Brief, nella sua analisi sullo stato del clima, arriva alla stessa conclusione: il 2026 finirà probabilmente alla pari con il 2024 come anno più caldo, e il 2027 ha il 96% di probabilità di segnare un nuovo record, intorno a 1,7 gradi. Nel Regno Unito il 2026 sarà l'anno più caldo di sempre.\n\nNegli stessi giorni è uscito il rapporto annuale sull'Artico, l'Arctic Report Card. Per vent'anni lo aveva finanziato l'agenzia americana NOAA, che ad agosto ha ritirato il sostegno; quest'anno lo ha pagato e coordinato l'American Geophysical Union, con 94 esperti di 11 Paesi. Il rapporto descrive un Artico sempre più verde, con incendi più intensi e un'acidificazione del mare che peggiora: la parte dell'Artico verso il Pacifico si acidifica da due a quattro volte più in fretta della media globale ed è diventata il primo bacino oceanico del mondo definito «estremamente corrosivo», cioè dannoso per gli animali con conchiglie e scheletri di calcare.\n\nCarbon Brief ricorda anche altri studi recenti: un rapporto prevede che nei prossimi sei mesi la maggior parte delle barriere coralline del mondo subirà stress da calore, e l'ONU stima che desertificazione, degrado del suolo e siccità costino all'economia mondiale 878 miliardi di dollari l'anno.",
+          "perche": "Perché conta: un 2027 record vorrebbe dire altre ondate di calore e fenomeni estremi, anche in Italia; i dati sull'Artico mostrano quanto in fretta stiano cambiando gli oceani.",
+          "fonti": [
+            {
+              "nome": "Carbon Brief",
+              "url": "https://www.carbonbrief.org/cited-22-december-2026-arctic-report-card-record-heat-in-2027-science-highlights-of-2026"
+            }
+          ],
+          "parole": [
+            "2027",
+            "record di caldo",
+            "Met Office",
+            "El Niño",
+            "Artico",
+            "acidificazione"
+          ]
+        },
+        {
+          "titolo": "Florida, la società elettrica di Orlando continuerà a bruciare carbone: niente data di chiusura e molto meno solare",
+          "testo": "La Orlando Utilities Commission, la seconda società elettrica municipale della Florida con più di 288.000 clienti, ha approvato il 15 dicembre un nuovo piano per i prossimi anni che cambia molto quello del 2020. Il vecchio piano prevedeva di smettere di usare il carbone entro il 2027 nella centrale Stanton di Orlando, passare al gas e chiudere gli impianti nel 2040. Il nuovo invece modifica i due gruppi a carbone perché possano bruciare a scelta carbone o gas, a seconda di prezzi e disponibilità, e non fissa nessuna data di chiusura. Il solare previsto scende da 1.550 a 150 megawatt entro il 2030.\n\nL'azienda dice che è la soluzione più economica rispetto a costruire nuove centrali, con la domanda di elettricità in crescita, costi più alti e problemi di forniture. Una legge della Florida approvata quest'anno le impedisce di inseguire l'obiettivo di zero emissioni nette al 2050, ma la società dice di mantenere quelli intermedi: metà delle emissioni in meno entro il 2030. Il piano punta anche sulla cattura della CO2 e sui piccoli reattori nucleari, tecnologie che un'analisi del gruppo ambientalista CLEO Institute giudica non ancora provate; la stessa analisi stima che costerà tra 1,2 e 1,3 miliardi di dollari in più dell'alternativa più economica.\n\nIl Sierra Club della Florida parla di una «inversione a U» che cancella anni di lavoro. Intanto il governo Trump, con una serie di ordini d'emergenza, ha già obbligato a tenere acceso uno dei gruppi della centrale oltre la data prevista: è uno dei sei impianti americani in cui l'amministrazione ha imposto di rinviare la chiusura delle centrali a carbone.",
+          "perche": "Perché conta: mostra come negli Stati Uniti, tra pressioni del governo e aumento dei consumi, il carbone stia tornando nei piani delle società elettriche, con più emissioni per anni.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/22122026/florida-utility-will-continue-burning-coal/"
+            }
+          ],
+          "parole": [
+            "Florida",
+            "carbone",
+            "Orlando",
+            "centrali elettriche",
+            "Trump",
+            "solare"
+          ]
+        },
+        {
+          "titolo": "Cile, la procura convoca il capo mondiale di Anglo American per l'inquinamento del fiume di Santiago; il presidente Kast promette sanzioni",
+          "testo": "Si allarga il caso della miniera di rame Los Bronces, in Cile, che ha riversato materiale tossico in un affluente del fiume Mapocho, il fiume che attraversa la capitale Santiago. La procura della zona orientale di Santiago, che ha aperto un'indagine penale, ha convocato per mercoledì 23 dicembre l'amministratore delegato mondiale di Anglo American, Duncan Wanblad, arrivato in Cile il giorno prima. Gli inquirenti vogliono capire che cosa sapessero i vertici internazionali della società sulla contaminazione e quali informazioni siano passate tra loro e i dirigenti cileni durante l'emergenza. Secondo l'inchiesta gli scarichi inquinanti sarebbero stati cinque, a partire da novembre.\n\nGià domenica il presidente cileno José Antonio Kast aveva annunciato «sanzioni esemplari» contro la società britannica, dicendo che un fatto così grave non può restare impunito e che non ci sarà alcuna clemenza. Ha chiesto soluzioni immediate, un risarcimento completo e che i vertici dell'azienda venissero in Cile a spiegare.\n\nSecondo un'analisi di inizio dicembre, nel Mapocho il manganese ha superato di oltre 12 volte il livello massimo che gli impianti di trattamento dell'acqua riescono a gestire. Kast ha assicurato che l'acqua del rubinetto della capitale resta potabile e sicura, ma la vicenda ha sollevato dubbi sulla sicurezza dell'acqua per i circa 7,8 milioni di abitanti dell'area di Santiago. L'ANSA non riporta commenti di Anglo American, che aveva già dovuto sospendere l'attività della miniera.",
+          "perche": "Perché conta: è un caso esemplare di come l'estrazione dei metalli, indispensabili anche per la transizione energetica, possa mettere a rischio l'acqua di intere città.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/cile-inquirenti-convocano-il-ceo-di-anglo-american-per-gli-sversamenti-tossici_e119172c-7563-42dd-813c-67ab5f0b501e.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/kast-chiede-sanzioni-contro-la-societa-anglo-american-per-sversamento-miniera_2a896f9c-5608-4144-a40d-df3993248588.html"
+            }
+          ],
+          "parole": [
+            "Cile",
+            "Anglo American",
+            "Los Bronces",
+            "Mapocho",
+            "Kast",
+            "inquinamento"
+          ]
+        },
+        {
+          "titolo": "I coralli dei Caraibi non riescono più a riprodursi da soli: nella Repubblica Dominicana gli scienziati li aiutano con la «fecondazione in laboratorio»",
+          "testo": "Nella Repubblica Dominicana un gruppo di ricercatori della fondazione FUNDEMAR, a Bayahibe, raccoglie le uova e gli spermatozoi rilasciati dai coralli durante la riproduzione e li fa incontrare in laboratorio, per poi rimettere in mare i piccoli coralli. Lo fanno perché dopo le ondate di calore marino e le malattie sono rimaste così poche colonie che la riproduzione naturale non funziona più bene: circa il 70% delle barriere del Paese ha meno del 5% di corallo vivo. Nel mondo, negli ultimi tre anni il calore ha colpito più dell'80% delle barriere coralline.\n\nDal 2023 la fondazione produce circa mezzo milione di piccoli coralli all'anno, e quest'anno quasi 600.000, il numero più alto finora. Solo tra il 5 e il 10% sopravvive una volta in mare, e servono almeno dieci anni prima che un corallo possa riprodursi a sua volta. A differenza della tecnica più comune, che moltiplica frammenti di coralli tutti uguali, questo metodo crea individui geneticamente diversi; uno studio del 2024 ha trovato che resistono meglio al caldo.\n\nQuest'anno però la raccolta è andata peggio del previsto: i coralli stressati dal caldo producono meno cellule riproduttive o smettono del tutto. La responsabile della fondazione, Rita Sellares, descrive il lavoro come un modo per «guadagnare tempo», sapendo che anche i coralli più resistenti hanno dei limiti. Il progetto fa parte di un programma internazionale con l'organizzazione SECORE e l'istituto australiano di scienze marine.",
+          "perche": "Perché conta: le barriere coralline proteggono le coste e ospitano gran parte della vita marina; senza un taglio delle emissioni, anche questi sforzi possono solo rallentarne la perdita.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/21122026/researchers-assist-coral-reproduction-in-caribbean/"
+            }
+          ],
+          "parole": [
+            "coralli",
+            "Caraibi",
+            "Repubblica Dominicana",
+            "ondate di calore marino",
+            "barriera corallina"
+          ]
+        }
+      ]
+    }
+  }
+}
