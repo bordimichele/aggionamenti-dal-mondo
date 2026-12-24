@@ -1,0 +1,456 @@
+{
+  "tipo": "giorno",
+  "periodo": "2026-12-24",
+  "aggiornamenti": [
+    "07:22"
+  ],
+  "sezioni": {
+    "italia": {
+      "articoli": [
+        {
+          "titolo": "Femminicidio a Città Sant'Angelo: un uomo uccide la figlia di 22 anni in strada, prima aveva ucciso la moglie in Liguria",
+          "testo": "Mercoledì mattina, nel centro storico di Città Sant'Angelo, in provincia di Pescara, un uomo ha ucciso a coltellate la figlia di 22 anni, Fatiha El Haouzi, sul corso principale del paese, mentre c'era il mercato e davanti a molte persone. La ragazza viveva da poco lì e lavorava in un albergo del centro. Dopo l'aggressione l'uomo ha gettato il coltello, ha chiesto ai presenti di chiamare i carabinieri e li ha aspettati senza opporre resistenza: ora è in stato di fermo. Nelle prime ore si era detto che l'autore fosse il compagno della giovane (lo aveva scritto anche Il Post), ma la procura ha poi chiarito che si tratta del padre.\n\nPoco dopo è emerso che l'uomo aveva ucciso anche la moglie, in Liguria, dove la famiglia viveva, nell'entroterra della Spezia. Il corpo della donna è stato trovato lungo la strada che da Brugnato, in Val di Vara, sale verso Rocchetta; lo ha confermato la procuratrice della Spezia Enrica Gabetta. Secondo le prime ricostruzioni l'uomo sarebbe arrivato in Abruzzo apposta per raggiungere la figlia.\n\nIl procuratore di Pescara Giuseppe Bellelli ha parlato di femminicidio, il reato introdotto di recente nel codice penale. Contro il padre era già aperto un fascicolo per maltrattamenti, di tipo verbale, con un'udienza davanti al giudice già fissata, ma non erano state prese misure per allontanarlo; si parla anche di una causa legale in corso in famiglia, senza altri dettagli. Testimoni e il sindaco Matteo Perazzetti descrivono un uomo lucido, che avrebbe detto di aver fatto «quello che era venuto a fare». Saranno fatte le autopsie su entrambe le vittime e il movente è ancora da chiarire.",
+          "perche": "Perché conta: le due donne erano già al centro di un procedimento per maltrattamenti, e il caso riapre la domanda su come vengono protette le persone che denunciano violenze in famiglia.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/uccide-figlia-22-enne-a-pescara-prima-ha-ammazzato-la-moglie-in-liguria_5461ce06-7856-46e8-afa9-259e27fc67eb.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/23/citta-santangelo-donna-uccisa-femminicidio/"
+            }
+          ],
+          "parole": [
+            "femminicidio",
+            "Città Sant'Angelo",
+            "Pescara",
+            "La Spezia",
+            "Val di Vara",
+            "violenza sulle donne"
+          ]
+        },
+        {
+          "titolo": "Cabiate, incendio in una residenza per anziani: tre morti e due feriti gravi",
+          "testo": "Un incendio scoppiato prima delle 5 del mattino di mercoledì in una struttura che accoglie anziani e persone in difficoltà a Cabiate, in provincia di Como, ha causato la morte di tre ospiti. Sul posto sono intervenuti i vigili del fuoco, i mezzi del 118 e i carabinieri di Cantù. Le vittime sono morte in ospedale, come hanno confermato i vigili del fuoco. Altre persone sono rimaste ferite, due in modo grave, secondo Il Post.\n\nI primi lanci di agenzia parlavano di due morti e tre feriti; nel corso della mattina il numero delle vittime è salito a tre. I giornali non concordano del tutto su chi siano: Il Post scrive di tre donne anziane, mentre l'ANSA, nell'aggiornamento più recente, parla di due donne di 80 anni e di un uomo, di cui non è indicata l'età.\n\nLe cause non sono ancora state stabilite, ma l'ipotesi principale è che l'incendio sia stato accidentale: l'ANSA cita la possibilità di un cortocircuito o del malfunzionamento di una coperta termica elettrica. Non sono state rese note dichiarazioni dei gestori della struttura né delle autorità locali, e i rilievi dei vigili del fuoco dovranno chiarire come le fiamme si siano sviluppate e se le misure di sicurezza fossero adeguate.",
+          "perche": "Perché conta: le strutture che ospitano persone anziane e fragili sono tra i luoghi dove un incendio notturno è più pericoloso, e casi come questo portano di solito a controlli sulla sicurezza degli impianti.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-residenza-per-anziani-nel-comasco-salite-a-tre-le-vittime_4150d9d7-6d6b-492d-9510-f14f82675f8f.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/23/incendio-como-casa-anziani-morti"
+            }
+          ],
+          "parole": [
+            "Cabiate",
+            "Como",
+            "incendio",
+            "anziani",
+            "residenza",
+            "vigili del fuoco"
+          ]
+        },
+        {
+          "titolo": "Caregiver familiari, la legge è approvata: tutele per chi assiste un parente, le opposizioni votano contro",
+          "testo": "Il Senato ha approvato in via definitiva, con 86 voti favorevoli e 53 contrari, la legge che riconosce e tutela i caregiver familiari, cioè le persone che si prendono cura di un parente malato, anziano o con disabilità. La Camera l'aveva già approvata il 14 ottobre. La proposta era della ministra per le Disabilità Alessandra Locatelli (Lega).\n\nLa legge riconosce sia chi vive con la persona assistita sia chi non ci vive, con tutele diverse a seconda di quanto è pesante l'impegno: chi assiste a tempo pieno ha diritto al sostegno più alto, che si può sommare ad altri aiuti locali, regionali e nazionali. Sono previsti strumenti per conciliare lavoro e assistenza, come part-time e lavoro da casa; per i caregiver più giovani, l'esenzione dalle tasse universitarie; sostegno psicologico; visite a domicilio, televisite e accesso preferenziale ad alcune prestazioni sanitarie; e la possibilità di farsi sostituire nell'assistenza per avere momenti di sollievo, anche in caso di emergenza.\n\nLocatelli parla di «una grande svolta» e di 330 milioni di euro di risorse (260 milioni più 70 previsti dalla manovra), contro i 25 milioni di oggi distribuiti con criteri diversi da regione a regione; ha ricordato che la prima proposta di legge sul tema risale al 2015. Tutte le opposizioni hanno votato contro, compresa Azione: il suo senatore Marco Lombardo ha comunque riconosciuto come positivo il fatto che ci sia finalmente un riconoscimento giuridico uguale in tutta Italia. Ora serviranno i decreti per rendere operative le misure.",
+          "perche": "Perché conta: in Italia milioni di persone assistono un familiare senza tutele specifiche; la legge dà loro per la prima volta un riconoscimento nazionale, anche se l'efficacia dipenderà da fondi e decreti attuativi.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/23/locatelli-legge-sui-caregiver-e-una-svolta-da-fondi-certi-e-risposte_cf32189d-d4f7-456e-a53d-edf2a570ea51.html"
+            }
+          ],
+          "parole": [
+            "caregiver",
+            "Locatelli",
+            "Senato",
+            "disabilità",
+            "assistenza familiare",
+            "welfare"
+          ]
+        },
+        {
+          "titolo": "Esplosione di Calenzano, sei dirigenti dell'Eni patteggiano: pene fino a due anni e nove mesi",
+          "testo": "Il tribunale di Prato ha accolto martedì le richieste di patteggiamento di sei dirigenti dell'Eni accusati per l'esplosione del 9 dicembre 2024 nel deposito di carburanti di Calenzano, vicino a Firenze, in cui morirono cinque lavoratori e altre 25 persone rimasero ferite. Le pene concordate vanno da due anni a due anni e nove mesi di reclusione. Per cinque di loro il carcere è stato sostituito con lavori di pubblica utilità; per un sesto, Elio Ferrara, è stata decisa la sospensione condizionale della pena.\n\nSecondo la ricostruzione della procura, l'esplosione fu causata da una fuoriuscita di benzina durante lavori di manutenzione nel deposito. Per gli inquirenti il rischio di incendio ed esplosione era conosciuto e le procedure di sicurezza erano state gestite in modo superficiale. Il patteggiamento è un accordo sulla pena tra accusa e difesa che evita il processo; non equivale a una piena ammissione di colpa ma ha effetti simili a una condanna.\n\nNon tutto è chiuso: un altro dipendente dell'Eni e due dipendenti della Sergen, la società che si occupava della manutenzione dell'impianto, hanno scelto il processo ordinario. Per loro l'udienza preliminare è fissata per il 19 gennaio.",
+          "perche": "Perché conta: Calenzano è stata una delle peggiori tragedie sul lavoro degli ultimi anni in Italia, e questa è la prima risposta giudiziaria per chi aveva responsabilità sulla sicurezza del deposito.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/23/calenzano-esplosione-patteggiamento"
+            }
+          ],
+          "parole": [
+            "Calenzano",
+            "Eni",
+            "patteggiamento",
+            "sicurezza sul lavoro",
+            "Prato",
+            "esplosione"
+          ]
+        }
+      ]
+    },
+    "mondo": {
+      "articoli": [
+        {
+          "titolo": "Golfo, si allarga la guerra del petrolio: petroliere in fiamme a Hormuz, l'Iraq ferma l'export da Bassora, gli Houthi attaccano l'Arabia Saudita",
+          "testo": "Nelle ultime 24 ore la guerra che coinvolge Iran, Stati Uniti e Israele ha colpito di nuovo il traffico del petrolio nel Golfo. L'Iran ha detto che almeno quattro petroliere sono finite su mine marine e hanno preso fuoco mentre attraversavano lo Stretto di Hormuz; secondo Teleborsa, sul sito dell'ANSA, i Guardiani della rivoluzione hanno rivendicato l'esplosione di tre petroliere che, a loro dire, erano scortate da aerei americani e seguivano «rotte false». Nel sud dell'Iraq, vicino al porto di Bassora, tre petroliere sono state colpite da droni: per questo mercoledì l'Iraq non ha potuto esportare petrolio. È l'ultimo di una serie di attacchi nelle stesse acque iniziata a metà dicembre.\n\nIl governo iracheno, che dal petrolio ricava circa il 90 per cento delle entrate e lo esporta quasi tutto da Bassora, ha parlato di violazione della sovranità e minaccia diretta alla sua economia. Il consiglio provinciale di Bassora dice che gli attacchi non sono partiti dal territorio iracheno. Il primo ministro Ali al-Zaidi ha mandato una delegazione in Iran e ha chiesto un rapporto entro 24 ore, anche perché lunedì alcuni membri dei Guardiani della rivoluzione iraniani sono stati uccisi in Iraq e Teheran ha accusato gli Stati Uniti.\n\nIntanto gli Houthi dello Yemen, alleati dell'Iran, hanno rivendicato tre attacchi contro l'Arabia Saudita: una centrale elettrica a Riad e le raffinerie di Riad e di Yanbu, dove dicono di aver provocato un incendio; li presentano come risposta ai bombardamenti sauditi su Sanaa. La coalizione guidata dai sauditi dice di aver abbattuto quattro droni diretti verso Riad. Non ci sono conferme indipendenti sui danni. Sul mercato, per ora, ha pesato di più la frase di Trump secondo cui non ci sono piani immediati per riprendere gli attacchi all'Iran: il Brent è sceso a circa 91 dollari.",
+          "perche": "Perché conta: Hormuz e Bassora sono passaggi chiave per il petrolio mondiale, e ogni blocco si riflette sui prezzi di carburanti, gas e bollette anche in Italia.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_5d6e978f-693e-47eb-9acc-c195d1bff8bc.html"
+            },
+            {
+              "nome": "ANSA – Teleborsa",
+              "url": "https://teleborsa.ansa.it/notiziario/finanza/petrolio-continua-a-calare-nonostante-nuove-esplosioni-nello-stretto-di-hormuz/"
+            }
+          ],
+          "parole": [
+            "Hormuz",
+            "Iraq",
+            "Bassora",
+            "Houthi",
+            "Arabia Saudita",
+            "Iran",
+            "petrolio"
+          ]
+        },
+        {
+          "titolo": "Ucraina, è iniziata la tregua di Natale di 48 ore: prima, l'ultimo grande attacco russo con almeno 19 morti",
+          "testo": "Alle 22 di mercoledì, ora italiana (la mezzanotte di Mosca), è entrata in vigore la tregua di 48 ore tra Russia e Ucraina proposta e negoziata dagli Stati Uniti e annunciata da Donald Trump: copre il 24 e il 25 dicembre. Ne sono previste altre due, sempre di 48 ore, a Capodanno e il 6-7 gennaio, quando la Russia festeggia il Natale ortodosso. Il Cremlino, con il portavoce Peskov, ha detto di fidarsi di Kiev ma ha avvertito che risponderà subito e in modo massiccio a eventuali violazioni; un avvertimento simile è arrivato da Zelensky.\n\nNelle ore prima, la Russia ha lanciato uno dei suoi attacchi più pesanti contro Kiev, Zaporizhzhia e la regione di Dnipropetrovsk. Le autorità ucraine contano almeno 19 morti e decine di feriti: a Kiev cinque persone sono morte in una strada dove hanno preso fuoco 14 auto; a Zaporizhzhia sono state uccise una donna e le sue due figlie di 11 e 13 anni. Zelensky ha parlato di 36 missili balistici, 40 missili da crociera e più di 240 droni in sei ondate; 330mila persone sono rimaste senza corrente. È stata danneggiata anche una sede della Croce Rossa internazionale a Kiev, senza vittime, e il ministro degli Esteri Sybiha ha accusato la Russia di aver cercato di colpire la diga della centrale idroelettrica di Kiev. Mosca dice di aver colpito solo obiettivi militari e accusa l'Ucraina di aver lanciato oltre mille droni sul suo territorio.\n\nIl papa Leone ha telefonato a Zelensky augurandosi che la tregua apra la strada a un vero cessate il fuoco. Il Post ricorda che le tregue precedenti del 2026 sono state segnate da accuse reciproche di violazioni al fronte, mentre gli attacchi contro le città di solito diminuiscono; sui negoziati per la fine della guerra non ci sono progressi.",
+          "perche": "Perché conta: se la tregua tiene sarebbe il risultato più concreto della mediazione americana, e un banco di prova per accordi più ampi.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/23/tregua-natale-ucraina-russia/"
+            },
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/23/attacchi-russi-citta-ucraine-kyiv-zaporizhzhia/"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/scatta-la-tregua-di-natale-di-48-ore.-prima-missili-e-sangue-in-ucraina.-il-papa-sente_82994d48-e6a9-429e-b652-5c7d024d4189.html"
+            }
+          ],
+          "parole": [
+            "Ucraina",
+            "Russia",
+            "tregua di Natale",
+            "Kiev",
+            "Zaporizhzhia",
+            "Zelensky",
+            "papa Leone"
+          ]
+        },
+        {
+          "titolo": "La Finlandia abbatte per la prima volta un oggetto volante entrato da est: forse un drone o un missile",
+          "testo": "Mercoledì mattina due caccia dell'aeronautica finlandese hanno abbattuto un velivolo senza pilota entrato nello spazio aereo del Paese dal confine orientale, quello con la Russia. I radar l'avevano individuato mentre arrivava da sud-est; i caccia lo hanno seguito per più di mezz'ora e hanno aperto il fuoco alle 11.55 ora locale sopra Havukkamäki, una zona poco abitata del centro della Finlandia, scelta per ridurre i rischi per le persone. Non ci sono feriti. La polizia sta cercando i resti e non si sa ancora se l'oggetto fosse un drone o un missile, né se trasportasse esplosivo.\n\nIl comandante dell'aeronautica Timo Herranen ha detto che è probabilmente la prima volta dalla Seconda guerra mondiale che la Finlandia spara contro un bersaglio ostile nei propri confini. Il ministro della Difesa Antti Häkkänen ha parlato di sospetta violazione della sovranità; la guardia di frontiera è in contatto con la controparte russa. Il presidente Alexander Stubb ha lodato la rapidità della risposta e ha detto che la guerra in Ucraina «si combatte vicino ai nostri confini». Dalla Russia non sono arrivati commenti immediati.\n\nLe autorità non hanno detto da dove sia partito l'oggetto. Il Post ricorda che negli ultimi anni nei paesi baltici e in Finlandia sono caduti sia droni e missili russi sia droni ucraini usciti di rotta, anche per le interferenze elettroniche russe. Proprio martedì la Finlandia, entrata nella Nato nel 2023, aveva annunciato l'adesione alla difesa aerea integrata dell'alleanza, con le prime operazioni all'inizio del 2027.",
+          "perche": "Perché conta: è un salto di qualità nella tensione sul fianco orientale della Nato, l'alleanza di cui fa parte anche l'Italia.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/23/finlandia-abbattuto-drone-missile-russia/"
+            },
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/scatta-la-tregua-di-natale-di-48-ore.-prima-missili-e-sangue-in-ucraina.-il-papa-sente_82994d48-e6a9-429e-b652-5c7d024d4189.html"
+            }
+          ],
+          "parole": [
+            "Finlandia",
+            "Russia",
+            "Nato",
+            "drone",
+            "Stubb",
+            "spazio aereo"
+          ]
+        },
+        {
+          "titolo": "Gaza, la forza internazionale di stabilizzazione dovrebbe arrivare entro febbraio: prima condizione, il disarmo di Hamas",
+          "testo": "La forza internazionale di stabilizzazione prevista dal piano americano per Gaza dovrebbe schierarsi sul terreno tra metà gennaio e febbraio. Lo ha detto ad Al Jazeera Josh Gruenbaum, consigliere del «Board of Peace», l'organismo voluto da Trump per gestire il dopoguerra nella Striscia. Secondo Gruenbaum i tempi sono quelli annunciati dal generale americano Jasper Jeffers (60 giorni) e la ricostruzione «comincia e finisce» con il disarmo di Hamas; il Board ha scritto che Hamas sarà disarmato «in un modo o nell'altro».\n\nHanno firmato accordi per partecipare alla forza il Marocco, il Kosovo e l'Albania, e altri paesi sono in trattativa; l'Egitto addestrerà una polizia civile per Gaza che lavorerà accanto ai soldati. La forza dovrebbe collaborare con il comitato tecnico nominato dal Board per prendere il posto di Hamas nell'amministrazione. I paesi della regione hanno promesso più di 10 miliardi di dollari per la ricostruzione. Non è stato detto quanti soldati saranno.\n\nGruenbaum sostiene che il nuovo governo israeliano di Gadi Eisenkot appoggia il piano e che, se il disarmo fallisse, Israele dovrebbe essere libero di agire, in linea con quanto detto da Trump a Mar-a-Lago. Hamas, con il portavoce Hazem Qasem, accusa il Board di aver fatto propria la posizione israeliana e di guardare solo alle armi palestinesi ignorando le uccisioni quotidiane: secondo Al Jazeera dal cessate il fuoco dell'ottobre 2025 sono stati uccisi almeno 1.700 palestinesi, 60 dei quali da quando Eisenkot è in carica.",
+          "perche": "Perché conta: lo schieramento della forza internazionale è il passaggio da cui dipendono la tenuta della tregua e l'avvio della ricostruzione di Gaza.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+            }
+          ],
+          "parole": [
+            "Gaza",
+            "Hamas",
+            "Board of Peace",
+            "forza di stabilizzazione",
+            "Israele",
+            "Eisenkot"
+          ]
+        },
+        {
+          "titolo": "Pakistan, nuovi raid aerei in Afghanistan: almeno otto civili uccisi secondo l'Onu",
+          "testo": "Nella notte tra martedì e mercoledì aerei pakistani hanno bombardato il distretto di Barmal, nella provincia afghana di Paktika, vicino al confine. I numeri delle vittime sono molto diversi a seconda di chi li fornisce: il vice portavoce del governo talebano Hamdullah Fitrat parla di almeno 12 morti e 20 feriti, per lo più donne e bambini; il portavoce del governatore di Paktika di nove morti; la missione dell'Onu in Afghanistan di almeno otto civili uccisi e 19 feriti, tra cui bambini. Il Pakistan sostiene invece di aver ucciso 19 combattenti, compresi alcuni comandanti ricercati, in due nascondigli.\n\nIl ministro dell'Informazione pakistano Attaullah Tarar ha detto che gli attacchi erano mirati contro basi di gruppi armati e che è stata presa ogni precauzione per evitare vittime civili; Islamabad accusa da tempo l'Afghanistan di ospitare i militanti che compiono attentati in Pakistan. I talebani hanno definito i raid un'atrocità e hanno promesso che i responsabili ne risponderanno; negano di sostenere quei gruppi.\n\nÈ l'ultimo episodio di uno scontro che va avanti da oltre un anno, con il confine quasi sempre chiuso. Il Pakistan dice che l'attacco del 4 dicembre alla miniera di Reko Diq, in cui morirono otto persone, fu organizzato in Afghanistan; nelle settimane successive ci sono stati altri raid e un attacco di droni afghani. L'Onu ha chiesto di fermare l'escalation e di aprire un dialogo, mentre finora le mediazioni di vari paesi non hanno portato a un accordo duraturo.",
+          "perche": "Perché conta: lo scontro tra due paesi confinanti, uno dei quali ha l'arma atomica, rischia di destabilizzare ancora di più una regione già fragile.",
+          "fonti": [
+            {
+              "nome": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+            }
+          ],
+          "parole": [
+            "Pakistan",
+            "Afghanistan",
+            "talebani",
+            "Paktika",
+            "raid aerei",
+            "Onu"
+          ]
+        }
+      ]
+    },
+    "economia": {
+      "articoli": [
+        {
+          "titolo": "Bollette, il decreto è legge: dal 2027 un tetto al prezzo del gas usato per produrre elettricità",
+          "testo": "Con il voto finale della Camera, dopo quello del Senato, il cosiddetto decreto Bollette è diventato legge. La misura principale è un tetto di 59,8 euro al megawattora sul prezzo del gas usato nelle centrali per produrre elettricità, valido per 18 mesi a partire dal 1° gennaio 2027. Per confronto, il prezzo di riferimento del gas in Italia era intorno a 70 euro nel giorno dell'approvazione.\n\nL'idea è che un gas meno caro per le centrali faccia scendere il prezzo all'ingrosso dell'elettricità. La differenza tra il tetto e il prezzo di mercato verrà però rimborsata ai produttori con una voce in bolletta, pagata dai clienti con tariffa variabile; per chi ha un contratto a prezzo fisso non cambia nulla. La legge contiene anche garanzie dello Stato sui contratti di fornitura elettrica di lungo periodo, utili soprattutto alle imprese che consumano molta energia, e norme per accelerare le autorizzazioni degli impianti rinnovabili.\n\nIl decreto era nato per abbassare le tariffe salite con il rincaro del gas legato alla guerra in Iran. La prima versione voleva togliere dalle bollette il costo dei permessi europei sulle emissioni, ma la Commissione europea ha detto no; si è arrivati così al tetto, già concesso nel 2022 a Spagna e Portogallo, con un accordo tra Meloni e von der Leyen a ottobre. Sui risparmi le stime sono molto diverse: associazioni dei consumatori e centri studi parlano di 7-23 euro l'anno per una famiglia con tariffa variabile, il ministro Pichetto Fratin aveva indicato uno sconto del 4-5 per cento. L'ANSA osserva che l'effetto reale in bolletta non è ancora chiaro.",
+          "perche": "Perché conta: chi ha un contratto della luce a prezzo variabile potrebbe pagare un po' meno dal 2027, ma il risparmio stimato per le famiglie è piccolo.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/il-decreto-bollette-e-legge-price-cap-al-gas-per-la-produzione-elettrica_11c0b634-e0df-4ef5-92a2-08c519c74f6e.html"
+            }
+          ],
+          "parole": [
+            "bollette",
+            "gas",
+            "price cap",
+            "elettricità",
+            "Pichetto Fratin",
+            "energia"
+          ]
+        },
+        {
+          "titolo": "Borsa, Milano chiude l'ultima seduta prima di Natale a +1,1%: nel 2026 guadagna quasi il 14%. Il petrolio scende",
+          "testo": "Piazza Affari ha chiuso mercoledì l'ultima seduta prima della pausa di Natale con un rialzo dell'1,1%, su scambi ridotti (circa 2,2 miliardi di euro). A trainare è stata Stellantis (+2,9%), che continua a recuperare dopo il calo del 16 dicembre, dovuto ai timori sui pagamenti ai fornitori poi chiariti dall'azienda; sono salite anche Unipol, Fincantieri, Brunello Cucinelli, Prysmian e le banche, mentre BFF ha perso quasi il 9% dopo il forte rialzo dei giorni scorsi. Lo spread tra i titoli di Stato italiani e quelli tedeschi è salito a 106 punti.\n\nCon questa seduta l'indice principale di Milano porta il guadagno da inizio anno a circa il 13,9%. In Europa fanno meglio solo Stoccolma (circa +19%) e poco altro: Zurigo +13,7%, Madrid +12,4%, Londra +9,8%, Francoforte +7,4%, Parigi appena +2,5%. A Wall Street l'S&P 500 guadagna il 7%, mentre in Asia Tokyo sale di quasi il 20% e Hong Kong perde quasi il 12%. Il bilancio definitivo si farà dopo le ultime sedute di dicembre, che di solito sono poco movimentate.\n\nPetrolio e gas sono calati dopo che Trump ha escluso nuove iniziative militari imminenti contro l'Iran, nonostante le nuove esplosioni di petroliere nello Stretto di Hormuz: il Brent è sceso del 3,5% a circa 91 dollari al barile. Il greggio resta comunque molto più caro di un anno fa, dopo i picchi oltre i 115-120 dollari di marzo, all'inizio della guerra.",
+          "perche": "Perché conta: per chi ha risparmi investiti in Borsa il 2026 si chiude in positivo, mentre l'andamento del petrolio continua a dipendere dalla guerra nel Golfo.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/nellultima-seduta-prenatalizia-piazza-affari-porta-a-14-i-guadagni-del-2026_ae60216f-91f1-4ac7-aa97-21a9cf7646df.html"
+            },
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/borsa-rialzo-pre-natalizio-a-milano-11-balzo-di-stellantis_e81e9d98-79cd-4629-bac7-09ea406c26d0.html"
+            },
+            {
+              "nome": "ANSA – Teleborsa",
+              "url": "https://teleborsa.ansa.it/notiziario/finanza/petrolio-continua-a-calare-nonostante-nuove-esplosioni-nello-stretto-di-hormuz/"
+            }
+          ],
+          "parole": [
+            "Borsa",
+            "Piazza Affari",
+            "Stellantis",
+            "spread",
+            "petrolio",
+            "Brent"
+          ]
+        },
+        {
+          "titolo": "Una quarantina di giornali locali del Nord-Ovest non escono più: 300 persone senza stipendio dopo il fallimento dell'editore",
+          "testo": "Da inizio dicembre una quarantina di settimanali locali di Lombardia, Piemonte e Liguria non sono più in edicola, e una cinquantina di siti collegati, quasi tutti con il marchio «Prima» seguito dal nome della città (Prima Bergamo, Prima Brescia e così via), non vengono quasi più aggiornati. Tra le testate ci sono il Giornale di Lecco, il Giornale di Monza e La nuova periferia di Chivasso; per molte è la prima interruzione in decenni. Lo racconta Il Post.\n\nI giornali appartengono al gruppo Ops Media, controllato dalla società quotata Ops Retail (l'ex Netweek). Le società editrici hanno accumulato debiti e a settembre è stata chiesta la loro liquidazione giudiziale; a ottobre le testate erano state affittate alla società che pubblica Il Cittadino, ma a fine novembre il contratto è stato interrotto e con lui stipendi e collaborazioni. In parallelo la procura di Milano indaga 35 persone per presunte frodi finanziarie e per l'uso di prestiti garantiti dallo Stato per scopi diversi da quelli dichiarati: a settembre sono stati arrestati l'amministratore delegato Ciro di Meglio e il direttore generale Luca Carleo, e a novembre la procura ha chiesto la liquidazione anche di Ops Retail.\n\nSono coinvolte circa 300 persone: 56 giornalisti dipendenti e circa 240 collaboratori, molti dei quali di fatto lavoravano come dipendenti. Non ricevono lo stipendio e non hanno diritto alla disoccupazione, che spetta solo a chi viene licenziato o si dimette per giusta causa. Ora i curatori dovranno mettere in vendita le testate; il sindacato Figec dice che ci sono investitori interessati e spera in una soluzione entro metà gennaio, ma se le offerte non arrivassero alcuni giornali potrebbero non tornare.",
+          "perche": "Perché conta: in molte città del Nord i settimanali locali sono l'unica fonte di notizie sul territorio, e la loro chiusura lascia un vuoto di informazione.",
+          "fonti": [
+            {
+              "nome": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/23/giornali-locali-nord-ovest-crisi-ops-retail/"
+            }
+          ],
+          "parole": [
+            "giornali locali",
+            "Ops Retail",
+            "editoria",
+            "Lombardia",
+            "Piemonte",
+            "lavoro"
+          ]
+        },
+        {
+          "titolo": "Mirafiori al centro del tavolo sull'auto del 22 gennaio; la Regione Piemonte chiede di salvare 330 interinali",
+          "testo": "Il futuro dello stabilimento Stellantis di Mirafiori, a Torino, sarà uno dei temi principali del tavolo sul settore dell'auto convocato al ministero delle Imprese per il 22 gennaio. Lo ha annunciato il presidente della Regione Piemonte Alberto Cirio, dopo averlo concordato con il ministro Adolfo Urso. Per Cirio il rilancio di Mirafiori è centrale per tutto il settore dell'auto in Italia e in Europa.\n\nLa Regione chiede a Stellantis chiarezza sul piano industriale per la fabbrica. In particolare vuole capire perché in altri stabilimenti italiani del gruppo siano state avviate collaborazioni con altri costruttori, mentre a Mirafiori, dove secondo la Regione sono arrivate diverse manifestazioni di interesse, questa strada non sia stata seguita. I volumi di produzione dello stabilimento sono inferiori a quelli previsti dall'azienda.\n\nC'è poi la questione dei 330 lavoratori interinali a cui Stellantis ha deciso di non rinnovare il contratto. Cirio ha chiesto al ministro, come aveva già fatto con l'azienda, di rivedere la decisione o di ricollocarli in altri stabilimenti del gruppo, e la Regione si è detta pronta a finanziare corsi di riqualificazione. L'assessore al Lavoro Maurizio Marrone ha riunito agenzie per il lavoro, Unione Industriali di Torino e responsabili di Stellantis per cercare soluzioni. L'ANSA non riporta una risposta dell'azienda.",
+          "perche": "Perché conta: Mirafiori è il simbolo dell'industria dell'auto italiana, e il suo futuro pesa sull'occupazione di Torino e dell'indotto.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/cirio-il-futuro-di-mirafiori-sara-al-centro-del-tavolo-automotive-del-22-gennaio_87403dc8-6b60-487d-bab7-9d91ddc398c9.html"
+            }
+          ],
+          "parole": [
+            "Mirafiori",
+            "Stellantis",
+            "Torino",
+            "Cirio",
+            "Urso",
+            "interinali"
+          ]
+        },
+        {
+          "titolo": "Contratti a termine, verso un'altra proroga: fino a 24 mesi con una causale concordata anche per tutto il 2027",
+          "testo": "Una nuova bozza del decreto Milleproroghe, il provvedimento di fine anno che sposta in avanti molte scadenze, prolunga di un anno la possibilità per le aziende private di fare contratti a tempo determinato più lunghi di 12 mesi, fino a un massimo di 24, indicando una motivazione (la «causale») concordata direttamente tra datore di lavoro e lavoratore. La regola, che sarebbe scaduta a fine anno, resterebbe valida fino al 31 dicembre 2027. Lo riporta l'ANSA.\n\nRestano possibili anche i contratti a termine con le causali previste dai contratti collettivi di categoria, sempre entro il limite complessivo di due anni.\n\nIl testo è ancora una bozza e potrebbe cambiare prima dell'approvazione in Consiglio dei ministri. È una norma che divide da anni: le imprese chiedono più flessibilità, mentre i sindacati temono che contratti a termine più lunghi e più facili rendano il lavoro più precario. Nell'articolo l'ANSA non riporta le reazioni delle parti.",
+          "perche": "Perché conta: riguarda molti lavoratori assunti a tempo determinato, che per un altro anno potranno restare con contratti a termine fino a due anni.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/contratti-a-termine-fino-a-24-mesi-con-causale-individuale-arriva-la-proroga_71fcdb14-ada7-40e3-965d-87b84703721a.html"
+            }
+          ],
+          "parole": [
+            "contratti a termine",
+            "Milleproroghe",
+            "lavoro",
+            "causale",
+            "precariato"
+          ]
+        }
+      ]
+    },
+    "tech": {
+      "articoli": [
+        {
+          "titolo": "La Cina prepara la sua prima legge nazionale sull'intelligenza artificiale: esame in Parlamento dal 28 dicembre",
+          "testo": "La Cina si prepara a darsi una legge generale sull'intelligenza artificiale. Secondo il giornale economico cinese Caixin, ripreso dall'ANSA, il progetto di legge preparato dal Consiglio di Stato, cioè il governo, sarà esaminato dal Comitato permanente dell'Assemblea nazionale del popolo nella sessione in programma a Pechino dal 28 al 31 dicembre.\n\nFinora in Cina l'intelligenza artificiale è stata regolata da norme specifiche e separate: quelle sugli algoritmi che consigliano i contenuti, quelle sui contenuti generati dall'IA e quelle sui servizi di IA generativa, come i chatbot. La nuova legge dovrebbe creare un quadro unico per un settore che cresce molto in fretta. Il programma legislativo del governo per il 2026 indicava già la volontà di accelerare, con attenzione ai dati, alla capacità di calcolo, agli algoritmi e alla sicurezza delle catene di fornitura.\n\nIl testo non è ancora pubblico e non si conoscono le singole regole. La notizia arriva mentre anche altri grandi Paesi discutono come regolare l'IA: l'Unione europea ha già il suo regolamento, mentre negli Stati Uniti il Congresso ha appena stretto le esportazioni di chip per l'IA. L'ANSA non riporta per ora reazioni di aziende o esperti.",
+          "perche": "Perché conta: la Cina è uno dei due grandi poli dell'intelligenza artificiale, e le sue regole influenzeranno prodotti e servizi usati in tutto il mondo.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/23/la-cina-verso-una-legge-nazionale-sullia-esame-dal-28-dicembre_336003b4-d8db-4908-9314-506e13b1146b.html"
+            }
+          ],
+          "parole": [
+            "Cina",
+            "intelligenza artificiale",
+            "legge",
+            "regolamentazione",
+            "Pechino"
+          ]
+        },
+        {
+          "titolo": "LG e Google insieme per il software delle auto: Gemini e grafica 3D nei sistemi di bordo, debutto al CES 2027",
+          "testo": "LG Electronics ha allargato la collaborazione con Google per sviluppare il software delle automobili. L'accordo prevede di integrare e provare le tecnologie di Google sulle piattaforme per auto di LG: in particolare l'assistente di intelligenza artificiale Gemini e la grafica in 3D sui sistemi basati su Android Automotive, il sistema operativo di Google pensato per i cruscotti delle auto, compresa la sua versione per i cosiddetti veicoli «definiti dal software».\n\nLa divisione dei compiti è semplice: Google fornisce il supporto tecnico per usare i suoi programmi e servizi, LG mette la sua esperienza nell'integrare hardware e software a bordo. Il lavoro comprende prove di compatibilità e di prestazioni sui sistemi delle auto. L'obiettivo dichiarato è semplificare il lavoro delle case automobilistiche, che potranno adattare le funzioni ai singoli modelli invece di svilupparle da zero.\n\nLe soluzioni saranno mostrate ai costruttori al CES di Las Vegas di gennaio 2027, la grande fiera dell'elettronica. Il progetto fa parte di una tendenza più ampia: nelle auto nuove sempre più funzioni, dalla navigazione all'intrattenimento all'assistenza alla guida, dipendono dal software e possono essere aggiornate a distanza, come avviene per i telefoni. Non sono stati resi noti valori economici dell'accordo.",
+          "perche": "Perché conta: chi comprerà un'auto nei prossimi anni troverà sempre più spesso a bordo assistenti di intelligenza artificiale come Gemini, sviluppati da aziende tecnologiche e non dalle case automobilistiche.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/canale_motori/notizie/new_tech/2026/12/23/lg-e-google-rafforzano-la-collaborazione-per-le-auto-software-defined_b6e51ff1-f426-4c8b-b7b3-3f928252ad60.html"
+            }
+          ],
+          "parole": [
+            "LG",
+            "Google",
+            "Gemini",
+            "Android Automotive",
+            "auto",
+            "CES 2027"
+          ]
+        },
+        {
+          "titolo": "Trenord controlla i treni con laser e intelligenza artificiale: in pochi secondi le verifiche che a mano richiedono ore",
+          "testo": "Trenord, la società che gestisce i treni regionali in Lombardia, usa un sistema chiamato TrainScanner che con telecamere, laser e intelligenza artificiale controlla ruote, freni e pantografi (i bracci sul tetto che prendono la corrente dalla linea elettrica). I treni vengono esaminati automaticamente mentre entrano ed escono dai depositi e le anomalie vengono segnalate subito ai tecnici. Secondo l'azienda, controlli che a mano richiederebbero ore si fanno in pochi secondi, più spesso e con più precisione.\n\nGli apparecchi sono installati negli impianti di Novate, Milano Fiorenza, Cremona, Lecco e Iseo; il prossimo arriverà a Camnago nel 2027, ha spiegato il responsabile del progetto Daniele Rodighiero. Solo nell'officina di Novate Milanese si fanno ogni giorno 90 controlli, che riguardano 180 pantografi, 2.800 ruote e altrettanti freni.\n\nL'obiettivo dichiarato è ridurre il tempo che i treni passano in manutenzione e scoprire prima i problemi che si presentano durante il servizio. L'azienda non indica quanto sia costato il sistema né quale effetto concreto abbia su ritardi e cancellazioni.",
+          "perche": "Perché conta: è un esempio concreto di intelligenza artificiale usata nei servizi di tutti i giorni; se funziona, può voler dire meno guasti improvvisi sui treni regionali.",
+          "fonti": [
+            {
+              "nome": "ANSA",
+              "url": "https://www.ansa.it/lombardia/notizie/2026/12/23/trenord-fa-la-tac-ai-treni-con-laser-e-intelligenza-artificiale_d2653d8d-7244-4f56-a2f0-e5838c50be2d.html"
+            }
+          ],
+          "parole": [
+            "Trenord",
+            "treni",
+            "intelligenza artificiale",
+            "Lombardia",
+            "manutenzione",
+            "pendolari"
+          ]
+        }
+      ]
+    },
+    "clima": {
+      "articoli": [
+        {
+          "titolo": "Il 2026 del clima secondo Inside Climate News: oltre 1,5 gradi, la conferenza Onu senza accordo e la svolta elettorale negli Usa",
+          "testo": "Inside Climate News ha messo in fila i fatti principali dell'anno per il clima. Il primo è il riscaldamento: l'Onu ha confermato che la temperatura media del pianeta ha superato la soglia di 1,5 gradi rispetto all'epoca preindustriale, novembre 2026 è stato per tutto il mese oltre i 2 gradi e, con un El Niño molto forte, a metà dicembre le temperature della superficie degli oceani erano da più di 190 giorni ai massimi mai registrati. Secondo il climatologo James Hansen il 2026 e il 2027 saranno gli anni più caldi mai misurati, e uno studio di dicembre indica che i modelli sottovalutano le ondate di calore tra 1,5 e 2 gradi.\n\nIl secondo è lo stallo dei negoziati. Alla COP31 di Antalya, in Turchia, per la prima volta dal 2009 non si è trovato un accordo su un documento finale: oltre cento Paesi chiedevano di uscire da carbone, petrolio e gas, ma il riferimento ai combustibili fossili è sparito dal testo. Più di 50 Paesi, circa un terzo dell'economia mondiale, hanno però creato un forum separato per la transizione, e la Francia ha presentato un calendario per abbandonare il carbone entro il 2030, il petrolio entro il 2045 e il gas entro il 2050.\n\nNegli Stati Uniti l'amministrazione Trump ha cancellato la base legale delle regole federali sulle emissioni e quelle sulle auto, e ha avviato l'abolizione dei limiti per centrali e metano; ma a novembre gli elettori hanno dato ai democratici la maggioranza in Camera e Senato, anche per il caro prezzi e l'espansione dei centri dati. Sullo sfondo, la guerra con l'Iran iniziata a febbraio e la chiusura di Hormuz hanno provocato uno shock petrolifero che, secondo l'Agenzia internazionale dell'energia, sta accelerando l'elettrificazione: le auto elettriche dovrebbero arrivare al 28% delle vendite mondiali nel 2026.",
+          "perche": "Perché conta: è un riassunto utile per capire dove si trova il mondo sul clima alla fine dell'anno: più caldo, meno accordi internazionali, ma una transizione energetica che va avanti.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/"
+            }
+          ],
+          "parole": [
+            "clima 2026",
+            "riscaldamento globale",
+            "COP31",
+            "El Niño",
+            "Stati Uniti",
+            "auto elettriche"
+          ]
+        },
+        {
+          "titolo": "Guatemala sommerso dalla plastica: rifiuti in aumento, importazioni di scarti e la falsa promessa del riciclo",
+          "testo": "Inside Climate News ha pubblicato la terza puntata di un'inchiesta sulla plastica nei Paesi poveri, dedicata al Guatemala. Il Paese fatica a gestire una quantità crescente di rifiuti di plastica e intanto continua a importarne: secondo i dati commerciali dell'Onu, tra il 2015 e il 2025 ha importato oltre 1,4 milioni di tonnellate di prodotti di plastica, e nell'ultimo anno più di 17.400 tonnellate di scarti di plastica da una dozzina di Paesi, in parte dagli Stati Uniti. Arrivano anche in media 130mila tonnellate l'anno di vestiti usati americani. Una ricercatrice dell'Università della California parla di un «vuoto di regole»: nessuno controlla se gli scarti importati siano davvero riciclabili.\n\nIl reportage parte dalla discarica di Jalapa, che riceve 40-50 tonnellate di rifiuti al giorno: l'ingegnere che la gestisce cerca di contenere l'inquinamento ma non ha i soldi per impianti più moderni. I raccoglitori che vivono del recupero dei materiali guadagnano l'equivalente di 8-13 dollari al giorno. Nei villaggi di montagna vicini, dove la raccolta è affidata a pochi camion privati a pagamento, molte famiglie bruciano la plastica in casa, con danni per la salute.\n\nIl problema di fondo, spiega l'inchiesta, è che gran parte della plastica non si può riciclare, nonostante le promesse dell'industria. La più alta corte del Guatemala ha anche annullato la legge nazionale sulla raccolta differenziata; alcuni comuni hanno fatto regole proprie. Le associazioni ambientaliste chiedono di ridurre la produzione di plastica alla fonte invece di puntare su inceneritori costosi, mentre progetti locali cercano fondi per alternative ai roghi.",
+          "perche": "Perché conta: mostra dove finisce una parte della plastica che i Paesi ricchi considerano «riciclata», e perché ridurne l'uso conta più del riciclo.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/"
+            }
+          ],
+          "parole": [
+            "plastica",
+            "riciclo",
+            "Guatemala",
+            "rifiuti",
+            "inquinamento"
+          ]
+        },
+        {
+          "titolo": "Montana, la fondazione di una miniera di carbone ha fatto pressione per una legge che favorisce la miniera",
+          "testo": "Inside Climate News racconta il caso della miniera di carbone Bull Mountains, nella contea di Musselshell, in Montana, gestita dalla società Signal Peak Energy (circa 235 dipendenti). La fondazione privata della società, finanziata quasi solo dall'azienda, ha distribuito circa 3,6 milioni di dollari di contributi alla comunità dal 2011. Secondo l'inchiesta, alcuni membri del suo consiglio si sono spesi pubblicamente per una legge federale voluta dalla miniera: un articolo su un giornale locale invitava i cittadini a scrivere ai parlamentari, e in un incontro con chi riceve i contributi un consigliere avrebbe detto che la fondazione poteva «rallentare» le erogazioni senza il sostegno della comunità.\n\nLa legge, presentata dal deputato Troy Downing e dal senatore Steve Daines, è uno scambio di terreni: una famiglia cederebbe alla tribù Crow giacimenti di carbone dentro la sua riserva e in cambio riceverebbe giacimenti federali che la miniera ha già il permesso di sfruttare, per poi affittarli alla società. Così sparirebbero le royalty federali, una parte delle quali va a Stato e contea: i commissari della contea stimano una perdita di circa 11,6 milioni di dollari in dieci anni, più di tre volte quanto la fondazione ha donato in tutto. La società dice di aver pagato 21,3 milioni tra tasse e royalty nel 2026.\n\nDue esperti di diritto tributario sentiti dal giornale sostengono che le leggi americane vietano alle fondazioni private di fare pressione politica e che quelle iniziative potrebbero mettere a rischio le agevolazioni fiscali. I dirigenti della fondazione negano di aver legato i contributi alla politica. La legge è stata approvata nelle commissioni ma non è ancora stata votata in aula; il Congresso riprende a gennaio.",
+          "perche": "Perché conta: è un esempio di come le aziende dei combustibili fossili usano la beneficenza locale per influenzare le leggi, un tema che riguarda anche il dibattito sulla trasparenza delle lobby.",
+          "fonti": [
+            {
+              "nome": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support/"
+            }
+          ],
+          "parole": [
+            "carbone",
+            "Montana",
+            "lobby",
+            "miniera",
+            "tribù Crow",
+            "Stati Uniti"
+          ]
+        }
+      ]
+    }
+  }
+}
